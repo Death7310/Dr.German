@@ -1,0 +1,151 @@
+{
+  "note": "Hand-maintained curriculum plan. tools/build.mjs merges it with the unit files into content/index.json. A unit is 'ready' when content/<dir>/<id>.json exists.",
+  "levels": [
+    {
+      "id": "A1", "track": "general", "dir": "a1",
+      "title": { "ar": "A1 — مبتدئ", "de": "Anfänger" },
+      "tagline": { "ar": "أول خطوة: تعرّف بنفسك وتتعامل في المواقف البسيطة" },
+      "summary": { "ar": "تفهم وتستخدم جمل يومية بسيطة جداً: تعرّف بنفسك، تسأل وتجاوب عن اسمك وبلدك وشغلك، وتتفاهم لو اللي قدامك اتكلم بالراحة." },
+      "exam": "Goethe-Zertifikat A1: Start Deutsch 1 · telc Deutsch A1",
+      "facts": ["حوالي 650 كلمة.", "ده أقل مستوى في المقياس.", "مطلوب لتأشيرة لمّ الشمل."],
+      "units": [
+        { "id": "a1-01", "title": { "de": "Hallo! Sich vorstellen", "ar": "أهلاً! التعارف" }, "focus": "{{sein}}، الضمائر، {{du}} و {{Sie}}، مكان الفعل" },
+        { "id": "a1-02", "title": { "de": "Zahlen, Alter, Beruf", "ar": "الأرقام والسن والشغل" }, "focus": "تصريف الفعل في المضارع، {{haben}}، أسئلة آه/لأ" },
+        { "id": "a1-03", "title": { "de": "Meine Familie", "ar": "عيلتي" }, "focus": "{{der/die/das}}، {{ein/eine/kein}}، {{mein/dein}}، الجمع" },
+        { "id": "a1-04", "title": { "de": "Essen und Trinken", "ar": "الأكل والشرب" }, "focus": "المفعول به (Akkusativ)، {{möchten}}، النفي بـ {{nicht}} و {{kein}}" },
+        { "id": "a1-05", "title": { "de": "Uhrzeit und Tagesablauf", "ar": "الساعة واليوم العادي" }, "focus": "الأفعال المنفصلة، {{um/am}}، الفعل في المكان التاني" },
+        { "id": "a1-06", "title": { "de": "Wohnen", "ar": "السكن والبيت" }, "focus": "{{es gibt}}، الصفات، {{wo?}} مع {{in/auf}}" },
+        { "id": "a1-07", "title": { "de": "Einkaufen", "ar": "الشرا والأسعار" }, "focus": "الأمر بصيغة {{Sie}}، ضمائر المفعول ({{ihn/sie/es}})، {{welch-}}" },
+        { "id": "a1-08", "title": { "de": "In der Stadt unterwegs", "ar": "في المدينة والمواصلات" }, "focus": "Dativ بعد {{mit/zu/bei/nach}}، وصف الطريق" },
+        { "id": "a1-09", "title": { "de": "Freizeit und Verabredungen", "ar": "وقت الفراغ والمواعيد" }, "focus": "{{können/wollen/müssen}} وقوس الجملة" },
+        { "id": "a1-10", "title": { "de": "Körper und Gesundheit", "ar": "الجسم والصحة" }, "focus": "{{sollen/dürfen}}، الأمر بصيغة {{du}}، {{sein/ihr}}" },
+        { "id": "a1-11", "title": { "de": "Was hast du gestern gemacht?", "ar": "عملت إيه إمبارح؟" }, "focus": "الماضي Perfekt مع {{haben}} و {{sein}}، {{war/hatte}}" },
+        { "id": "a1-12", "title": { "de": "Termine, Formulare, Reisen", "ar": "مواعيد واستمارات وسفر" }, "focus": "{{seit/vor/ab}}، {{mir/dir/Ihnen}}، مراجعة لامتحان A1" }
+      ]
+    },
+    {
+      "id": "A2", "track": "general", "dir": "a2",
+      "title": { "ar": "A2 — أساسي", "de": "Grundlagen" },
+      "tagline": { "ar": "تتعامل في الحياة اليومية وتحكي عن اللي حصل" },
+      "summary": { "ar": "تفهم الجمل الشائعة عن حياتك وشغلك ومحيطك، وتتفاهم في المواقف المتكررة، وتوصف بكلام بسيط خلفيتك واحتياجاتك." },
+      "exam": "Goethe-Zertifikat A2 · telc Deutsch A2",
+      "facts": ["حوالي 1300 كلمة في المجموع."],
+      "units": [
+        { "id": "a2-01", "title": { "de": "Kennenlernen und Lebenslauf", "ar": "التعارف والسيرة الذاتية" }, "focus": "مراجعة Perfekt، ماضي الأفعال الناقصة، {{weil}}" },
+        { "id": "a2-02", "title": { "de": "Wohnen und Umziehen", "ar": "السكن والنقل" }, "focus": "حروف الجر المزدوجة: {{stellen/stehen}}، {{legen/liegen}}" },
+        { "id": "a2-03", "title": { "de": "Arbeit und Beruf", "ar": "الشغل والمهنة" }, "focus": "جمل {{dass}} و {{wenn}}، الفعل في آخر الجملة" },
+        { "id": "a2-04", "title": { "de": "Kleidung und Einkaufen", "ar": "اللبس والتسوق" }, "focus": "نهايات الصفات، المقارنة والتفضيل" },
+        { "id": "a2-05", "title": { "de": "Gesundheit und Arztbesuch", "ar": "الصحة وزيارة الدكتور" }, "focus": "الأفعال المنعكسة، {{sollte}}، النصايح" },
+        { "id": "a2-06", "title": { "de": "Reisen und Verkehr", "ar": "السفر والمواصلات" }, "focus": "Präteritum لـ {{sein/haben}} والأفعال الناقصة، المستقبل بـ {{werden}}" },
+        { "id": "a2-07", "title": { "de": "Feste und Einladungen", "ar": "المناسبات والعزومات" }, "focus": "أفعال بمفعولين (Dativ + Akkusativ)، التاريخ" },
+        { "id": "a2-08", "title": { "de": "Schule und Lernen", "ar": "المدرسة والتعلّم" }, "focus": "{{als}} و {{wenn}}، الأسئلة غير المباشرة بـ {{ob}}" },
+        { "id": "a2-09", "title": { "de": "Medien und Kommunikation", "ar": "الإعلام والتواصل" }, "focus": "جمل الصلة (Relativsätze) في Nominativ و Akkusativ" },
+        { "id": "a2-10", "title": { "de": "Ämter und Behörden", "ar": "المصالح الحكومية" }, "focus": "الطلب المهذب: {{könnten/würden}}، {{lassen}}" },
+        { "id": "a2-11", "title": { "de": "Im Restaurant", "ar": "في المطعم" }, "focus": "{{hätte gern}}، {{deshalb}} و {{trotzdem}}" },
+        { "id": "a2-12", "title": { "de": "Natur und Wetter", "ar": "الطبيعة والجو" }, "focus": "مراجعة لامتحان A2" }
+      ]
+    },
+    {
+      "id": "B1", "track": "general", "dir": "b1",
+      "title": { "ar": "B1 — متوسط", "de": "Mittelstufe" },
+      "tagline": { "ar": "تعتمد على نفسك: تحكي، توصف، وتقول رأيك" },
+      "summary": { "ar": "تفهم النقط الأساسية في الكلام الواضح عن الشغل والدراسة والحياة، وتتصرف في أغلب مواقف السفر، وتحكي عن تجاربك وخططك وتبرر رأيك باختصار." },
+      "exam": "Goethe-Zertifikat B1 · telc Deutsch B1 · DTZ",
+      "facts": ["حوالي 2400 كلمة في المجموع.", "مطلوب للإقامة الدايمة والجنسية."],
+      "units": [
+        { "id": "b1-01", "title": { "de": "Beziehungen und Biografien", "ar": "العلاقات والسير" }, "focus": "Präteritum، {{nachdem}} و Plusquamperfekt" },
+        { "id": "b1-02", "title": { "de": "Bewerbung und Vorstellungsgespräch", "ar": "التقديم على شغل والمقابلة" }, "focus": "المصدر مع {{zu}}، {{um … zu}} و {{damit}}" },
+        { "id": "b1-03", "title": { "de": "Gesundheit und Ernährung", "ar": "الصحة والتغذية" }, "focus": "Konjunktiv II للنصايح، {{obwohl}}" },
+        { "id": "b1-04", "title": { "de": "Wohnen und Nachbarschaft", "ar": "السكن والجيران" }, "focus": "المبني للمجهول (Passiv)" },
+        { "id": "b1-05", "title": { "de": "Konsum und Geld", "ar": "الاستهلاك والفلوس" }, "focus": "جمل الصلة مع Dativ وحروف الجر، n-Deklination" },
+        { "id": "b1-06", "title": { "de": "Medien und Technik", "ar": "الإعلام والتكنولوجيا" }, "focus": "أفعال بحروف جر، {{darauf/worauf}}" },
+        { "id": "b1-07", "title": { "de": "Reisen und Mobilität", "ar": "السفر والتنقل" }, "focus": "Genitiv، {{wegen/trotz/während}}" },
+        { "id": "b1-08", "title": { "de": "Bildung und Zukunft", "ar": "التعليم والمستقبل" }, "focus": "Futur I، {{je … desto}}، الروابط المزدوجة" },
+        { "id": "b1-09", "title": { "de": "Umwelt und Gesellschaft", "ar": "البيئة والمجتمع" }, "focus": "Passiv مع الأفعال الناقصة، اسم الفاعل والمفعول كصفة" },
+        { "id": "b1-10", "title": { "de": "Leben in Deutschland", "ar": "الحياة في ألمانيا" }, "focus": "Konjunktiv II في الماضي، الشرط غير الحقيقي" },
+        { "id": "b1-11", "title": { "de": "Meinungen und Diskussionen", "ar": "الآراء والنقاش" }, "focus": "عبارات النقاش، الإيميل الرسمي" },
+        { "id": "b1-12", "title": { "de": "Prüfungstraining B1", "ar": "تدريب على امتحان B1" }, "focus": "كل أجزاء الامتحان" }
+      ]
+    },
+    {
+      "id": "B2", "track": "general", "dir": "b2",
+      "title": { "ar": "B2 — فوق المتوسط", "de": "Obere Mittelstufe" },
+      "tagline": { "ar": "المستوى المطلوب من الدكاترة في اللغة العامة" },
+      "summary": { "ar": "تفهم الأفكار الأساسية في النصوص المعقدة، وتتكلم بطلاقة مع أهل اللغة من غير مجهود كبير من الطرفين، وتكتب نص واضح ومفصّل وتدافع عن وجهة نظرك." },
+      "exam": "Goethe-Zertifikat B2 · telc Deutsch B2",
+      "facts": ["ده المستوى العام المطلوب قبل امتحان اللغة الطبية."],
+      "units": [
+        { "id": "b2-01", "title": { "de": "Sprache und Kommunikation", "ar": "اللغة والتواصل" }, "focus": "تكوين الكلمات، بداية الأسلوب الاسمي" },
+        { "id": "b2-02", "title": { "de": "Arbeitswelt", "ar": "عالم الشغل" }, "focus": "{{indem/sodass/anstatt}}، من الفعلي للاسمي" },
+        { "id": "b2-03", "title": { "de": "Gesundheit und Medizin", "ar": "الصحة والطب" }, "focus": "بدايل المبني للمجهول: {{sich lassen}}، {{sein + zu}}، {{-bar}}" },
+        { "id": "b2-04", "title": { "de": "Wissenschaft und Technik", "ar": "العلم والتكنولوجيا" }, "focus": "الصفات الممتدة قبل الاسم (Partizipialattribute)" },
+        { "id": "b2-05", "title": { "de": "Gesellschaft und Zusammenleben", "ar": "المجتمع والعيش المشترك" }, "focus": "Konjunktiv I والكلام المنقول" },
+        { "id": "b2-06", "title": { "de": "Wirtschaft und Konsum", "ar": "الاقتصاد والاستهلاك" }, "focus": "حروف الجر مع Genitiv، تراكيب الاسم والفعل" },
+        { "id": "b2-07", "title": { "de": "Medien und Meinung", "ar": "الإعلام والرأي" }, "focus": "أدوات الكلام ({{doch/mal/ja/eben}})" },
+        { "id": "b2-08", "title": { "de": "Umwelt und Zukunft", "ar": "البيئة والمستقبل" }, "focus": "Futur II، جمل التمني" },
+        { "id": "b2-09", "title": { "de": "Kultur und Geschichte", "ar": "الثقافة والتاريخ" }, "focus": "جمل الصلة بـ {{wer/was/wo-}}، ترابط النص" },
+        { "id": "b2-10", "title": { "de": "Prüfungstraining B2", "ar": "تدريب على امتحان B2" }, "focus": "النقاش، إبداء الرأي، العرض" }
+      ]
+    },
+    {
+      "id": "C1", "track": "general", "dir": "c1",
+      "title": { "ar": "C1 — متقدم", "de": "Fortgeschritten" },
+      "tagline": { "ar": "لغة الجامعة والشغل الاحترافي" },
+      "summary": { "ar": "تفهم نصوص طويلة وصعبة وتلقط المعاني اللي بين السطور، وتتكلم بطلاقة وتلقائية، وتستخدم اللغة بمرونة في الشغل والدراسة." },
+      "exam": "Goethe-Zertifikat C1 · telc Deutsch C1 · TestDaF · DSH",
+      "facts": ["مطلوب للدراسة في الجامعة بالألماني."],
+      "units": [
+        { "id": "c1-01", "title": { "de": "Wissenschaftssprache", "ar": "لغة العلم" }, "focus": "الأسلوب الاسمي، Funktionsverbgefüge" },
+        { "id": "c1-02", "title": { "de": "Argumentieren", "ar": "الحِجاج والإقناع" }, "focus": "الروابط الرسمية" },
+        { "id": "c1-03", "title": { "de": "Vermutungen und Distanz", "ar": "التخمين والتحفّظ" }, "focus": "الأفعال الناقصة بمعناها الذاتي ({{soll/will/dürfte}})" },
+        { "id": "c1-04", "title": { "de": "Redewiedergabe", "ar": "نقل الكلام" }, "focus": "Konjunktiv I و II" },
+        { "id": "c1-05", "title": { "de": "Komplexe Attribute", "ar": "التراكيب الوصفية المعقدة" }, "focus": "Partizipialkonstruktionen، Gerundiv" },
+        { "id": "c1-06", "title": { "de": "Register und Stil", "ar": "مستويات اللغة والأسلوب" }, "focus": "العامية والفصحى والتعبيرات الاصطلاحية" },
+        { "id": "c1-07", "title": { "de": "Präsentieren und Verhandeln", "ar": "العرض والتفاوض" }, "focus": "لغة الاجتماعات والمحاضر" },
+        { "id": "c1-08", "title": { "de": "Prüfungstraining C1", "ar": "تدريب على امتحان C1" }, "focus": "Goethe C1 و TestDaF" }
+      ]
+    },
+    {
+      "id": "C2", "track": "general", "dir": "c2",
+      "title": { "ar": "C2 — إتقان", "de": "Annähernd muttersprachlich" },
+      "tagline": { "ar": "أعلى مستوى في المقياس" },
+      "summary": { "ar": "تفهم تقريباً كل اللي تسمعه وتقراه من غير مجهود، وتعبّر عن نفسك بتلقائية ودقة وتفرّق بين الفروق الدقيقة في المعنى." },
+      "exam": "Goethe-Zertifikat C2: Großes Deutsches Sprachdiplom",
+      "facts": ["أعلى من المطلوب لأي ترخيص مهني."],
+      "units": [
+        { "id": "c2-01", "title": { "de": "Idiomatik und Kollokationen", "ar": "التعبيرات والمتلازمات" }, "focus": "الدقة في اختيار الكلمة" },
+        { "id": "c2-02", "title": { "de": "Essay, Kommentar, Rezension", "ar": "المقال والتعليق والنقد" }, "focus": "أنواع النصوص والأساليب البلاغية" },
+        { "id": "c2-03", "title": { "de": "Varietäten des Deutschen", "ar": "تنوّعات الألماني" }, "focus": "اللهجات، النمسا وسويسرا، لغة المصالح" },
+        { "id": "c2-04", "title": { "de": "Mediation und Prüfungstraining C2", "ar": "التلخيص والوساطة وتدريب C2" }, "focus": "تلخيص نصوص معقدة" }
+      ]
+    },
+    {
+      "id": "MED", "track": "medical", "dir": "med", "badge": "🩺",
+      "title": { "ar": "الألماني الطبي", "de": "Medizinische Fachsprache" },
+      "tagline": { "ar": "لغة المريض ولغة الدكتور — تحضير لامتحان Fachsprachprüfung" },
+      "summary": { "ar": "القسم ده للدكاترة. إنت عارف الطب وعارف المصطلحات باللاتيني والإنجليزي؛ اللي ناقصك هو الألماني البسيط اللي بيتكلمه المريض، وطريقة الدكاترة الألمان في أخذ التاريخ المرضي وكتابة التقرير وعرض الحالة." },
+      "exam": "Fachsprachprüfung (Landesärztekammer) · telc Deutsch B2·C1 Medizin",
+      "facts": ["ابدأه بجد لما توصل B1 على الأقل في الألماني العام.", "كل مصطلح معاه: الكلمة اللي بيقولها المريض، المصطلح الطبي، الإنجليزي، والعربي.", "الامتحان بيختبر اللغة مش المعلومات الطبية."],
+      "units": [
+        { "id": "med-01", "title": { "de": "Im Krankenhaus: Menschen und Stationen", "ar": "في المستشفى: الناس والأقسام" }, "focus": "الوظايف والأقسام واليوم على القسم" },
+        { "id": "med-02", "title": { "de": "Körper und Organe", "ar": "الجسم والأعضاء" }, "focus": "الاسم الألماني العادي مقابل اللاتيني" },
+        { "id": "med-03", "title": { "de": "Anamnese I: Beschwerden und Schmerzen", "ar": "التاريخ المرضي ١: الشكوى والألم" }, "focus": "أسئلة الألم، {{seit}} + Dativ، لغة المريض" },
+        { "id": "med-04", "title": { "de": "Anamnese II: Vegetative Anamnese", "ar": "التاريخ المرضي ٢: الوظايف الحيوية" }, "focus": "الشهية، الوزن، النوم، الإخراج" },
+        { "id": "med-05", "title": { "de": "Anamnese III: Vorgeschichte, Medikamente, Allergien", "ar": "التاريخ المرضي ٣: السوابق والأدوية والحساسية" }, "focus": "Perfekt في أسئلة السوابق" },
+        { "id": "med-06", "title": { "de": "Anamnese IV: Noxen, Familie, Soziales", "ar": "التاريخ المرضي ٤: العادات والعيلة والحياة الاجتماعية" }, "focus": "أسئلة حساسة بأدب" },
+        { "id": "med-07", "title": { "de": "Herz und Kreislauf", "ar": "القلب والدورة الدموية" }, "focus": "أعراض وأمراض ومصطلحات" },
+        { "id": "med-08", "title": { "de": "Atemwege und Lunge", "ar": "الجهاز التنفسي" }, "focus": "أعراض وأمراض ومصطلحات" },
+        { "id": "med-09", "title": { "de": "Magen, Darm, Leber, Galle", "ar": "الجهاز الهضمي والكبد والمرارة" }, "focus": "أعراض وأمراض ومصطلحات" },
+        { "id": "med-10", "title": { "de": "Niere, Harnwege, Stoffwechsel", "ar": "الكلى والمسالك والغدد" }, "focus": "السكر والغدة الدرقية والكلى" },
+        { "id": "med-11", "title": { "de": "Nervensystem und Psyche", "ar": "الأعصاب والنفسية" }, "focus": "أعراض وأمراض ومصطلحات" },
+        { "id": "med-12", "title": { "de": "Bewegungsapparat, Unfälle, Chirurgie", "ar": "العظام والحوادث والجراحة" }, "focus": "الكسور والإصابات والعمليات" },
+        { "id": "med-13", "title": { "de": "Körperliche Untersuchung", "ar": "الكشف" }, "focus": "تعليمات للمريض وصياغة نتيجة الكشف" },
+        { "id": "med-14", "title": { "de": "Diagnostik und Aufklärung", "ar": "الفحوصات وشرحها للمريض" }, "focus": "شرح الإجراء والمخاطر بلغة بسيطة" },
+        { "id": "med-15", "title": { "de": "Medikamente und Therapie", "ar": "الأدوية والعلاج" }, "focus": "مجموعات الأدوية بلغة المريض، الجرعات" },
+        { "id": "med-16", "title": { "de": "Arztbrief und Dokumentation", "ar": "التقرير الطبي والتوثيق" }, "focus": "الاختصارات، Konjunktiv I، الصيغ الثابتة" },
+        { "id": "med-17", "title": { "de": "Fallvorstellung: das Arzt-Arzt-Gespräch", "ar": "عرض الحالة على زميل" }, "focus": "التشخيص المبدئي والتفريقي وخطة التصرف" },
+        { "id": "med-18", "title": { "de": "FSP-Simulation: komplette Fälle", "ar": "محاكاة الامتحان: حالات كاملة" }, "focus": "من أول الترحيب لحد عرض الحالة" }
+      ]
+    }
+  ]
+}

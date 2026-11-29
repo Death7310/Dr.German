@@ -1,0 +1,155 @@
+{
+  "id": "med-03",
+  "track": "medical",
+  "level": "MED",
+  "title": { "de": "Anamnese I: Beschwerden und Schmerzen", "ar": "التاريخ المرضي ١: الشكوى والألم", "en": "History taking I: presenting complaint and pain" },
+  "goals": [
+    { "ar": "ترحّب بالمريض وتعرّف نفسك وتسأله عن شكوته." },
+    { "ar": "تاخد تاريخ الألم كامل: المكان، النوع، الشدة، البداية، الانتشار، واللي بيزوّده أو بيخففه." },
+    { "ar": "تقول العرض للمريض بألماني بسيط، وتكتبه للزميل بالمصطلح الطبي." }
+  ],
+  "vocab": [
+    { "id": "med-03-v01", "de": "die Beschwerden", "pos": "n", "g": "pl", "ar": "الشكوى / الأعراض", "en": "complaints, symptoms", "ex": { "de": "Welche Beschwerden haben Sie?", "ar": "بتشتكي من إيه؟", "en": "What symptoms do you have?" } },
+    { "id": "med-03-v02", "de": "der Schmerz", "pos": "n", "g": "m", "pl": "die Schmerzen", "ar": "وجع / ألم", "en": "pain", "ex": { "de": "Wo haben Sie Schmerzen?", "ar": "الوجع فين؟", "en": "Where do you have pain?" }, "note": "غالباً بنستخدم الجمع: {{Schmerzen haben}}." },
+    { "id": "med-03-v03", "de": "die Bauchschmerzen", "fach": "die Abdominalschmerzen", "pos": "n", "g": "pl", "ar": "وجع بطن", "ar_tech": "ألم بالبطن", "en": "abdominal pain", "ex": { "de": "Seit wann haben Sie Bauchschmerzen?", "ar": "وجع البطن ده من إمتى؟", "en": "Since when have you had abdominal pain?" }, "ex_fach": { "de": "Die Patientin klagt über Abdominalschmerzen.", "ar": "المريضة بتشتكي من ألم بالبطن." } },
+    { "id": "med-03-v04", "de": "die Kopfschmerzen", "fach": "die Cephalgie", "pos": "n", "g": "pl", "ar": "صداع", "ar_tech": "صداع", "en": "headache", "ex": { "de": "Haben Sie oft Kopfschmerzen?", "ar": "بيجيلك صداع كتير؟", "en": "Do you often have headaches?" } },
+    { "id": "med-03-v05", "de": "die Brustschmerzen", "fach": "die Thoraxschmerzen", "pos": "n", "g": "pl", "ar": "وجع في الصدر", "ar_tech": "ألم بالصدر", "en": "chest pain", "ex": { "de": "Die Brustschmerzen strahlen in den linken Arm aus.", "ar": "وجع الصدر بيسمّع في الدراع الشمال.", "en": "The chest pain radiates into the left arm." } },
+    { "id": "med-03-v06", "de": "die Übelkeit", "fach": "die Nausea", "pos": "n", "g": "f", "pl": "-", "ar": "غممان نفس / غثيان", "ar_tech": "غثيان", "en": "nausea", "ex": { "de": "Ist Ihnen übel?", "ar": "حاسس إن نفسك غامّة عليك؟", "en": "Do you feel nauseous?" } },
+    { "id": "med-03-v07", "de": "das Erbrechen", "fach": "die Emesis", "pos": "n", "g": "n", "pl": "-", "ar": "ترجيع", "ar_tech": "قيء", "en": "vomiting", "ex": { "de": "Haben Sie erbrochen?", "ar": "رجّعت؟", "en": "Have you vomited?" } },
+    { "id": "med-03-v08", "de": "der Durchfall", "fach": "die Diarrhö", "pos": "n", "g": "m", "pl": "die Durchfälle", "ar": "إسهال", "ar_tech": "إسهال", "en": "diarrhoea", "ex": { "de": "Haben Sie Durchfall?", "ar": "عندك إسهال؟", "en": "Do you have diarrhoea?" } },
+    { "id": "med-03-v09", "de": "die Verstopfung", "fach": "die Obstipation", "pos": "n", "g": "f", "pl": "die Verstopfungen", "ar": "إمساك", "ar_tech": "إمساك", "en": "constipation", "ex": { "de": "Leiden Sie unter Verstopfung?", "ar": "بتعاني من إمساك؟", "en": "Do you suffer from constipation?" } },
+    { "id": "med-03-v10", "de": "die Atemnot", "fach": "die Dyspnoe", "pos": "n", "g": "f", "pl": "-", "ar": "نهجان / ضيق نفس", "ar_tech": "ضيق التنفس", "en": "shortness of breath", "ex": { "de": "Bekommen Sie beim Treppensteigen Atemnot?", "ar": "بتنهج وإنت طالع السلم؟", "en": "Do you get short of breath climbing stairs?" } },
+    { "id": "med-03-v11", "de": "der Schwindel", "fach": "die Vertigo", "pos": "n", "g": "m", "pl": "-", "ar": "دوخة", "ar_tech": "دوار", "en": "dizziness, vertigo", "ex": { "de": "Ist Ihnen schwindelig?", "ar": "حاسس بدوخة؟", "en": "Do you feel dizzy?" } },
+    { "id": "med-03-v12", "de": "das Herzrasen", "fach": "die Tachykardie", "pos": "n", "g": "n", "pl": "-", "ar": "دقات قلب سريعة", "ar_tech": "تسارع ضربات القلب", "en": "racing heart, tachycardia", "ex": { "de": "Haben Sie manchmal Herzrasen?", "ar": "ساعات بتحس إن قلبك بيدق بسرعة؟", "en": "Do you sometimes have a racing heart?" } },
+    { "id": "med-03-v13", "de": "die Ohnmacht", "fach": "die Synkope", "pos": "n", "g": "f", "pl": "die Ohnmachten", "ar": "إغماء", "ar_tech": "إغماء", "en": "fainting, syncope", "ex": { "de": "Sind Sie in Ohnmacht gefallen?", "ar": "أُغمى عليك؟", "en": "Did you faint?" } },
+    { "id": "med-03-v14", "de": "das Sodbrennen", "fach": "die Pyrosis", "pos": "n", "g": "n", "pl": "-", "ar": "حموضة / حرقان في المعدة", "ar_tech": "حرقة الفؤاد", "en": "heartburn", "ex": { "de": "Haben Sie nach dem Essen Sodbrennen?", "ar": "بتجيلك حموضة بعد الأكل؟", "en": "Do you get heartburn after eating?" } },
+    { "id": "med-03-v15", "de": "die Schluckbeschwerden", "fach": "die Dysphagie", "pos": "n", "g": "pl", "ar": "صعوبة في البلع", "ar_tech": "عسر البلع", "en": "difficulty swallowing", "ex": { "de": "Haben Sie Schluckbeschwerden?", "ar": "عندك صعوبة في البلع؟", "en": "Do you have difficulty swallowing?" } },
+    { "id": "med-03-v16", "de": "die Gelbsucht", "fach": "der Ikterus", "pos": "n", "g": "f", "pl": "-", "ar": "الصفرا", "ar_tech": "يرقان", "en": "jaundice", "ex": { "de": "Hatten Sie schon einmal Gelbsucht?", "ar": "جالك صفرا قبل كده؟", "en": "Have you ever had jaundice?" } },
+    { "id": "med-03-v17", "de": "der Juckreiz", "fach": "der Pruritus", "pos": "n", "g": "m", "pl": "-", "ar": "هرش", "ar_tech": "حكة", "en": "itching", "ex": { "de": "Haben Sie Juckreiz am ganzen Körper?", "ar": "عندك هرش في جسمك كله؟", "en": "Do you have itching all over your body?" } },
+    { "id": "med-03-v18", "de": "der Ausschlag", "fach": "das Exanthem", "pos": "n", "g": "m", "pl": "die Ausschläge", "ar": "طفح جلدي", "ar_tech": "طفح جلدي", "en": "rash", "ex": { "de": "Seit wann haben Sie den Ausschlag?", "ar": "الطفح ده من إمتى؟", "en": "Since when have you had the rash?" } },
+    { "id": "med-03-v19", "de": "das Nasenbluten", "fach": "die Epistaxis", "pos": "n", "g": "n", "pl": "-", "ar": "نزيف من المناخير", "ar_tech": "رعاف", "en": "nosebleed", "ex": { "de": "Haben Sie häufig Nasenbluten?", "ar": "مناخيرك بتنزف كتير؟", "en": "Do you often have nosebleeds?" } },
+    { "id": "med-03-v20", "de": "die Müdigkeit", "fach": "die Fatigue", "pos": "n", "g": "f", "pl": "-", "ar": "تعب / إرهاق", "ar_tech": "إعياء", "en": "tiredness, fatigue", "ex": { "de": "Fühlen Sie sich in letzter Zeit müde?", "ar": "حاسس بتعب الفترة الأخيرة؟", "en": "Have you been feeling tired lately?" } },
+    { "id": "med-03-v21", "de": "stechend", "pos": "adj", "ar": "زي النغز / زي السكينة", "en": "stabbing", "ex": { "de": "Der Schmerz ist stechend.", "ar": "الوجع زي النغز.", "en": "The pain is stabbing." } },
+    { "id": "med-03-v22", "de": "drückend", "pos": "adj", "ar": "ضاغط / كاتم", "en": "pressing", "ex": { "de": "Ich habe einen drückenden Schmerz in der Brust.", "ar": "عندي وجع كاتم في صدري.", "en": "I have a pressing pain in my chest." } },
+    { "id": "med-03-v23", "de": "brennend", "pos": "adj", "ar": "حرقان", "en": "burning", "ex": { "de": "Der Schmerz ist brennend.", "ar": "الوجع زي الحرقان.", "en": "The pain is burning." } },
+    { "id": "med-03-v24", "de": "krampfartig", "pos": "adj", "ar": "زي المغص / تقلصات", "en": "cramping, colicky", "ex": { "de": "Die Schmerzen sind krampfartig und kommen in Wellen.", "ar": "الوجع زي المغص وبييجي على موجات.", "en": "The pain is cramping and comes in waves." } },
+    { "id": "med-03-v25", "de": "dumpf", "pos": "adj", "ar": "مكتوم / تقيل", "en": "dull", "ex": { "de": "Es ist ein dumpfer Schmerz.", "ar": "هو وجع مكتوم.", "en": "It is a dull pain." } },
+    { "id": "med-03-v26", "de": "ausstrahlen", "pos": "v", "forms": "er strahlt aus · hat ausgestrahlt", "ar": "يسمّع / ينتشر", "en": "to radiate", "ex": { "de": "Strahlen die Schmerzen aus?", "ar": "الوجع بيسمّع في حتة تانية؟", "en": "Does the pain radiate?" } },
+    { "id": "med-03-v27", "de": "plötzlich", "pos": "adv", "ar": "فجأة", "en": "suddenly", "ex": { "de": "Die Schmerzen haben plötzlich begonnen.", "ar": "الوجع بدأ فجأة.", "en": "The pain started suddenly." } },
+    { "id": "med-03-v28", "de": "allmählich", "pos": "adv", "ar": "بالتدريج / واحدة واحدة", "en": "gradually", "ex": { "de": "Die Beschwerden sind allmählich schlimmer geworden.", "ar": "الأعراض زادت واحدة واحدة.", "en": "The symptoms gradually got worse." } },
+    { "id": "med-03-v29", "de": "lindern", "pos": "v", "forms": "er lindert · hat gelindert", "ar": "يخفّف", "en": "to relieve", "ex": { "de": "Wärme lindert die Schmerzen.", "ar": "الدفا بيخفف الوجع.", "en": "Warmth relieves the pain." } },
+    { "id": "med-03-v30", "de": "verstärken", "pos": "v", "forms": "er verstärkt · hat verstärkt", "ar": "يزوّد", "en": "to make worse, intensify", "ex": { "de": "Bewegung verstärkt die Schmerzen.", "ar": "الحركة بتزوّد الوجع.", "en": "Movement makes the pain worse." } }
+  ],
+  "phrases": [
+    { "id": "med-03-p01", "de": "Guten Tag, mein Name ist Hassan. Ich bin der diensthabende Arzt.", "ar": "نهارك سعيد، أنا اسمي حسن. أنا الدكتور النبطشي.", "en": "Good day, my name is Hassan. I am the doctor on duty." },
+    { "id": "med-03-p02", "de": "Was führt Sie zu uns?", "ar": "إيه اللي جابك لينا النهارده؟", "en": "What brings you to us?" },
+    { "id": "med-03-p03", "de": "Wo genau haben Sie Schmerzen?", "ar": "الوجع فين بالظبط؟", "en": "Where exactly do you have pain?" },
+    { "id": "med-03-p04", "de": "Können Sie mir die Stelle zeigen?", "ar": "ممكن تشاورلي على المكان؟", "en": "Can you show me the spot?" },
+    { "id": "med-03-p05", "de": "Seit wann haben Sie die Schmerzen?", "ar": "الوجع ده من إمتى؟", "en": "Since when have you had the pain?" },
+    { "id": "med-03-p06", "de": "Haben die Schmerzen plötzlich oder allmählich begonnen?", "ar": "الوجع بدأ فجأة ولا بالتدريج؟", "en": "Did the pain start suddenly or gradually?" },
+    { "id": "med-03-p07", "de": "Wie würden Sie die Schmerzen beschreiben?", "ar": "توصف الوجع إزاي؟", "en": "How would you describe the pain?" },
+    { "id": "med-03-p08", "de": "Strahlen die Schmerzen irgendwohin aus?", "ar": "الوجع بيسمّع في حتة تانية؟", "en": "Does the pain radiate anywhere?" },
+    { "id": "med-03-p09", "de": "Wie stark sind die Schmerzen auf einer Skala von eins bis zehn?", "ar": "الوجع شدته أد إيه من واحد لعشرة؟", "en": "How severe is the pain on a scale from one to ten?" },
+    { "id": "med-03-p10", "de": "Sind die Schmerzen dauerhaft da oder kommen und gehen sie?", "ar": "الوجع موجود على طول ولا بييجي ويروح؟", "en": "Is the pain constant or does it come and go?" },
+    { "id": "med-03-p11", "de": "Gibt es etwas, das die Schmerzen lindert oder verstärkt?", "ar": "في حاجة بتخفف الوجع أو بتزوّده؟", "en": "Is there anything that relieves or worsens the pain?" },
+    { "id": "med-03-p12", "de": "Hatten Sie solche Beschwerden schon einmal?", "ar": "جالك حاجة زي كده قبل كده؟", "en": "Have you had symptoms like this before?" },
+    { "id": "med-03-p13", "de": "Haben Sie noch andere Beschwerden?", "ar": "عندك شكوى تانية؟", "en": "Do you have any other symptoms?" },
+    { "id": "med-03-p14", "de": "Haben Sie Fieber gemessen?", "ar": "قست حرارتك؟", "en": "Have you taken your temperature?" },
+    { "id": "med-03-p15", "de": "Darf ich kurz zusammenfassen?", "ar": "ممكن ألخّص بسرعة؟", "en": "May I briefly summarise?" },
+    { "id": "med-03-p16", "de": "Gute Besserung!", "ar": "ألف سلامة!", "en": "Get well soon!" }
+  ],
+  "grammar": [
+    {
+      "id": "med-03-g01",
+      "title": { "de": "Patientensprache und Fachsprache", "ar": "لغة المريض ولغة الدكتور" },
+      "explain": [
+        "في الألماني أغلب الأعراض والأمراض ليها اسمين: اسم ألماني عادي بيفهمه المريض، ومصطلح لاتيني أو يوناني بيستخدمه الدكاترة مع بعض.",
+        "مع المريض: استخدم الكلمة الألمانية العادية بس. لو قلت للمريض {{Dyspnoe}} مش هيفهمك، وفي الامتحان هتخسر درجات.",
+        "مع الزميل وفي التقرير: استخدم المصطلح. {{Der Patient klagt über Dyspnoe}}.",
+        "إنت عارف المصطلح من الإنجليزي أصلاً. الشغل الحقيقي هو إنك تحفظ الكلمة الألمانية العادية المقابلة ليه."
+      ],
+      "table": { "head": ["Patient", "Arzt"], "rows": [["die Atemnot", "die Dyspnoe"], ["die Übelkeit", "die Nausea"], ["das Erbrechen", "die Emesis"], ["der Durchfall", "die Diarrhö"], ["die Gelbsucht", "der Ikterus"], ["der Schwindel", "die Vertigo"]] },
+      "contrast": "في مصر الدكاترة بيقولوا المصطلح الإنجليزي والمريض بيقول الكلمة العامية. في ألمانيا نفس الفكرة، بس لازم إنت تتكلم باللغتين وتحوّل بينهم بسرعة.",
+      "examples": [
+        { "de": "Haben Sie Atemnot?", "ar": "عندك نهجان؟ (للمريض)", "en": "Are you short of breath? (to the patient)" },
+        { "de": "Der Patient klagt über Dyspnoe.", "ar": "المريض بيشتكي من ضيق تنفس. (للزميل)", "en": "The patient complains of dyspnoea. (to a colleague)" },
+        { "de": "Ist Ihnen übel?", "ar": "نفسك غامّة عليك؟ (للمريض)", "en": "Do you feel sick? (to the patient)" },
+        { "de": "Die Patientin berichtet über Nausea und Emesis.", "ar": "المريضة بتقول إن عندها غثيان وقيء. (للزميل)", "en": "The patient reports nausea and vomiting. (to a colleague)" }
+      ]
+    },
+    {
+      "id": "med-03-g02",
+      "title": { "de": "seit + Dativ", "ar": "«من إمتى؟» بـ seit" },
+      "explain": [
+        "لما العرض بدأ في الماضي ولسه موجود، الألماني بيستخدم المضارع مع {{seit}}: {{Seit wann haben Sie Schmerzen?}}",
+        "الإجابة برضه بـ {{seit}} وبعدها Dativ: {{seit zwei Tagen}}، {{seit einer Woche}}، {{seit gestern}}.",
+        "خد بالك من الجمع في Dativ: بيزيد حرف {{-n}}. {{zwei Tage}} بتبقى {{seit zwei Tagen}}."
+      ],
+      "table": { "head": ["", "seit …"], "rows": [["1 Tag", "seit einem Tag"], ["3 Tage", "seit drei Tagen"], ["1 Woche", "seit einer Woche"], ["2 Wochen", "seit zwei Wochen"], ["1 Monat", "seit einem Monat"], ["1 Jahr", "seit einem Jahr"]] },
+      "contrast": "في المصري بنقول «بقالك أد إيه تعبان؟» بالمضارع، وده نفس منطق الألماني. الغلط بييجي من الإنجليزي: متترجمش {{I have had pain for two days}} حرفياً. الصح: {{Ich habe seit zwei Tagen Schmerzen}}.",
+      "examples": [
+        { "de": "Seit wann haben Sie Fieber?", "ar": "السخونية دي من إمتى؟", "en": "Since when have you had a fever?" },
+        { "de": "Ich habe seit drei Tagen Bauchschmerzen.", "ar": "عندي وجع في بطني بقاله تلات أيام.", "en": "I have had abdominal pain for three days." },
+        { "de": "Seit gestern Abend ist mir übel.", "ar": "نفسي غامّة عليّا من إمبارح بالليل.", "en": "I have felt sick since yesterday evening." }
+      ]
+    },
+    {
+      "id": "med-03-g03",
+      "title": { "de": "Höfliche Fragen", "ar": "الأسئلة المهذبة" },
+      "explain": [
+        "مع المريض دايماً {{Sie}}. وعشان السؤال يبقى ألطف، استخدم {{Können Sie …?}} أو {{Würden Sie …?}} أو {{Darf ich …?}}",
+        "الفعل التاني بيروح آخر الجملة: {{Können Sie mir die Stelle zeigen?}}",
+        "ابدأ بأسئلة مفتوحة ({{Was führt Sie zu uns?}}) وبعدين الأسئلة المحددة. ده اللي الممتحنين بيدوّروا عليه."
+      ],
+      "contrast": "في المصري الأدب بييجي من كلمات زي «لو سمحت» و«حضرتك». في الألماني الأدب جوّه الفعل نفسه: {{würden}} و {{könnten}} بدل الأمر المباشر.",
+      "examples": [
+        { "de": "Können Sie mir die Stelle zeigen?", "ar": "ممكن تشاورلي على المكان؟", "en": "Can you show me the spot?" },
+        { "de": "Wie würden Sie die Schmerzen beschreiben?", "ar": "توصف الوجع إزاي؟", "en": "How would you describe the pain?" },
+        { "de": "Darf ich Ihnen ein paar Fragen stellen?", "ar": "ممكن أسألك كام سؤال؟", "en": "May I ask you a few questions?" }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "med-03-d01", "type": "choice", "g": "med-03-g01", "q": { "ar": "عايز تسأل المريض عن ضيق النفس. تقول إيه؟" }, "options": ["Haben Sie Atemnot?", "Haben Sie Dyspnoe?", "Sind Sie dyspnoisch?"], "answer": 0, "why": "مع المريض الكلمة الألمانية العادية: {{Atemnot}}." },
+    { "id": "med-03-d02", "type": "choice", "g": "med-03-g01", "q": { "ar": "بتعرض الحالة على الاستشاري. أنهي جملة أنسب؟" }, "options": ["Die Patientin klagt über Nausea und Emesis.", "Der Patientin ist schlecht und sie spuckt.", "Die Patientin hat Bauchweh."], "answer": 0, "why": "مع الزميل بنستخدم المصطلح: {{Nausea}} و {{Emesis}}." },
+    { "id": "med-03-d03", "type": "cloze", "g": "med-03-g01", "de": "Der Patient hat gelbe Augen. Im Arztbrief schreibe ich: ___.", "answer": ["Ikterus"], "options": ["Ikterus", "Gelbsucht", "Pruritus"], "ar": "عين المريض صفرا. في التقرير بكتب: يرقان.", "why": "{{Gelbsucht}} للمريض، {{Ikterus}} في التقرير." },
+    { "id": "med-03-d04", "type": "translate", "g": "med-03-g01", "ar": "عندك إسهال؟ (للمريض)", "answer": ["Haben Sie Durchfall?"], "why": "{{Durchfall}} مش {{Diarrhö}} مع المريض." },
+    { "id": "med-03-d05", "type": "cloze", "g": "med-03-g02", "de": "Ich habe seit drei ___ Kopfschmerzen.", "answer": ["Tagen"], "options": ["Tagen", "Tage", "Tag"], "ar": "عندي صداع بقاله تلات أيام.", "why": "بعد {{seit}} ييجي Dativ، والجمع بياخد {{-n}}." },
+    { "id": "med-03-d06", "type": "cloze", "g": "med-03-g02", "de": "Seit ___ Woche habe ich Husten.", "answer": ["einer"], "options": ["einer", "eine", "einem"], "ar": "عندي كحة بقالها أسبوع.", "why": "{{die Woche}} مؤنث، وفي Dativ بتبقى {{einer}}." },
+    { "id": "med-03-d07", "type": "order", "g": "med-03-g02", "tokens": ["Seit", "wann", "haben", "Sie", "die", "Schmerzen?"], "ar": "الوجع ده من إمتى؟", "why": "{{Seit wann}} مع بعض في الأول، وبعدهم الفعل." },
+    { "id": "med-03-d08", "type": "translate", "g": "med-03-g02", "ar": "عندي وجع في بطني بقاله يومين.", "answer": ["Ich habe seit zwei Tagen Bauchschmerzen.", "Seit zwei Tagen habe ich Bauchschmerzen."], "why": "مضارع + {{seit}} + Dativ." },
+    { "id": "med-03-d09", "type": "order", "g": "med-03-g03", "tokens": ["Können", "Sie", "mir", "die", "Stelle", "zeigen?"], "ar": "ممكن تشاورلي على المكان؟", "why": "{{Können}} في الأول و {{zeigen}} في الآخر." },
+    { "id": "med-03-d10", "type": "cloze", "g": "med-03-g03", "de": "Wie ___ Sie die Schmerzen beschreiben?", "answer": ["würden"], "options": ["würden", "werden", "wurden"], "ar": "توصف الوجع إزاي؟", "why": "{{würden}} للسؤال المهذب." },
+    { "id": "med-03-d11", "type": "choice", "g": "med-03-g03", "q": { "ar": "أحسن سؤال تبدأ بيه التاريخ المرضي؟" }, "options": ["Was führt Sie zu uns?", "Haben Sie Bauchschmerzen?", "Sind die Schmerzen stechend?"], "answer": 0, "why": "ابدأ بسؤال مفتوح وسيب المريض يحكي." },
+    { "id": "med-03-d12", "type": "order", "tokens": ["Strahlen", "die", "Schmerzen", "irgendwohin", "aus?"], "ar": "الوجع بيسمّع في حتة تانية؟", "why": "{{ausstrahlen}} فعل منفصل: {{aus}} بتروح آخر الجملة." },
+    { "id": "med-03-d13", "type": "choice", "q": { "ar": "المريض بيقول: «الوجع بييجي زي المغص ويروح». أنهي صفة؟" }, "options": ["krampfartig", "dumpf", "brennend"], "answer": 0, "why": "{{krampfartig}} = تقلصات بتيجي وتروح." },
+    { "id": "med-03-d14", "type": "translate", "ar": "في حاجة بتخفف الوجع؟", "answer": ["Gibt es etwas, das die Schmerzen lindert?"], "why": "{{lindern}} = يخفف." }
+  ],
+  "dialogue": {
+    "title": { "de": "In der Notaufnahme: Oberbauchschmerzen", "ar": "في الطوارئ: وجع في أعلى البطن" },
+    "lines": [
+      { "s": "A", "de": "Guten Tag, Frau Schneider. Mein Name ist Hassan, ich bin der diensthabende Arzt.", "ar": "نهارك سعيد يا مدام شنايدر. أنا اسمي حسن، أنا الدكتور النبطشي." },
+      { "s": "P", "de": "Guten Tag, Herr Doktor.", "ar": "نهارك سعيد يا دكتور." },
+      { "s": "A", "de": "Was führt Sie zu uns?", "ar": "إيه اللي جابك لينا النهارده؟" },
+      { "s": "P", "de": "Ich habe starke Bauchschmerzen.", "ar": "عندي وجع جامد في بطني." },
+      { "s": "A", "de": "Wo genau haben Sie Schmerzen? Können Sie mir die Stelle zeigen?", "ar": "الوجع فين بالظبط؟ ممكن تشاوريلي على المكان؟" },
+      { "s": "P", "de": "Hier oben rechts, unter den Rippen.", "ar": "هنا فوق على اليمين، تحت الضلوع." },
+      { "s": "A", "de": "Seit wann haben Sie die Schmerzen?", "ar": "الوجع ده من إمتى؟" },
+      { "s": "P", "de": "Seit gestern Abend, nach dem Essen.", "ar": "من إمبارح بالليل، بعد الأكل." },
+      { "s": "A", "de": "Wie würden Sie die Schmerzen beschreiben?", "ar": "توصفي الوجع إزاي؟" },
+      { "s": "P", "de": "Sie sind krampfartig und kommen in Wellen.", "ar": "زي المغص وبييجي على موجات." },
+      { "s": "A", "de": "Strahlen die Schmerzen irgendwohin aus?", "ar": "الوجع بيسمّع في حتة تانية؟" },
+      { "s": "P", "de": "Ja, in die rechte Schulter.", "ar": "أيوه، في الكتف اليمين." },
+      { "s": "A", "de": "Wie stark sind die Schmerzen auf einer Skala von eins bis zehn?", "ar": "الوجع شدته أد إيه من واحد لعشرة؟" },
+      { "s": "P", "de": "Etwa acht.", "ar": "حوالي تمانية." },
+      { "s": "A", "de": "Ist Ihnen auch übel? Haben Sie erbrochen?", "ar": "نفسك غامّة عليكي كمان؟ رجّعتي؟" },
+      { "s": "P", "de": "Mir ist übel, aber ich habe nicht erbrochen.", "ar": "نفسي غامّة عليّا، بس مرجّعتش." },
+      { "s": "A", "de": "Vielen Dank. Ich untersuche Sie jetzt.", "ar": "شكراً جزيلاً. هكشف عليكي دلوقتي." }
+    ]
+  },
+  "culture": [
+    "ترتيب تاريخ الألم اللي بيتدرّس في ألمانيا: المكان ({{Lokalisation}})، النوع ({{Qualität}})، الشدة ({{Intensität}})، الانتشار ({{Ausstrahlung}})، البداية والمدة ({{Beginn und Dauer}})، اللي بيزوّد وبيخفف ({{auslösende und lindernde Faktoren}})، والأعراض المصاحبة ({{Begleitsymptome}}).",
+    "عرّف نفسك باسم العيلة ووظيفتك في أول جملة، واسأل المريض عن اسمه وتاريخ ميلاده. دي أول حاجة الممتحن بيلاحظها.",
+    "في آخر التاريخ المرضي لخّص اللي فهمته بجملتين واسأل: {{Habe ich das richtig verstanden?}}"
+  ]
+}

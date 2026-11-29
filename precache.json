@@ -1,0 +1,28 @@
+{
+ "version": "f57c1a086b",
+ "files": [
+  "index.html",
+  "manifest.webmanifest",
+  "css/app.css",
+  "js/app.js",
+  "js/audio.js",
+  "js/check.js",
+  "js/content.js",
+  "js/db.js",
+  "js/exercises.js",
+  "js/lesson.js",
+  "js/session.js",
+  "js/srs.js",
+  "js/ui.js",
+  "js/views.js",
+  "vendor/ts-fsrs.mjs",
+  "fonts/NotoSansArabic-arabic.woff2",
+  "icons/icon-192.png",
+  "icons/icon-512.png",
+  "icons/icon-maskable-512.png",
+  "icons/icon.svg",
+  "content/index.json",
+  "content/a1/a1-01.json",
+  "content/med/med-03.json"
+ ]
+}

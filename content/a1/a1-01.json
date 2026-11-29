@@ -1,0 +1,186 @@
+{
+  "id": "a1-01",
+  "track": "general",
+  "level": "A1",
+  "title": { "de": "Hallo! Sich vorstellen", "ar": "أهلاً! التعارف", "en": "Hello! Introducing yourself" },
+  "goals": [
+    { "ar": "تسلّم وتودّع في المواقف الرسمية وغير الرسمية." },
+    { "ar": "تقول اسمك وبلدك وساكن فين وبتتكلم لغات إيه." },
+    { "ar": "تسأل حد عن اسمه وبلده وأخباره." },
+    { "ar": "تعرف إمتى تقول {{du}} وإمتى تقول {{Sie}}." }
+  ],
+  "vocab": [
+    { "id": "a1-01-v01", "de": "ich", "pos": "pron", "ar": "أنا", "en": "I", "ex": { "de": "Ich bin Omar.", "ar": "أنا عمر.", "en": "I am Omar." } },
+    { "id": "a1-01-v02", "de": "du", "pos": "pron", "ar": "إنت / إنتي (لحد تعرفه)", "en": "you (informal)", "ex": { "de": "Woher kommst du?", "ar": "إنت منين؟", "en": "Where are you from?" }, "note": "{{du}} للصحاب والعيلة والأطفال بس." },
+    { "id": "a1-01-v03", "de": "Sie", "pos": "pron", "ar": "حضرتك", "en": "you (formal)", "ex": { "de": "Woher kommen Sie?", "ar": "حضرتك منين؟", "en": "Where are you from?" }, "note": "دايماً بحرف كبير. للمرضى وأي حد كبير متعرفوش." },
+    { "id": "a1-01-v04", "de": "er", "pos": "pron", "ar": "هو", "en": "he", "ex": { "de": "Er ist Arzt.", "ar": "هو دكتور.", "en": "He is a doctor." } },
+    { "id": "a1-01-v05", "de": "sie", "pos": "pron", "ar": "هي", "en": "she", "ex": { "de": "Sie ist Ärztin.", "ar": "هي دكتورة.", "en": "She is a doctor." }, "note": "بحرف صغير = هي. بحرف كبير {{Sie}} = حضرتك." },
+    { "id": "a1-01-v06", "de": "sein", "pos": "v", "forms": "ich bin, du bist, er ist", "ar": "يكون", "en": "to be", "ex": { "de": "Ich bin aus Kairo.", "ar": "أنا من القاهرة.", "en": "I am from Cairo." } },
+    { "id": "a1-01-v07", "de": "heißen", "pos": "v", "forms": "ich heiße, du heißt, er heißt", "ar": "اسمه (يتسمّى)", "en": "to be called", "ex": { "de": "Ich heiße Omar Hassan.", "ar": "أنا اسمي عمر حسن.", "en": "My name is Omar Hassan." } },
+    { "id": "a1-01-v08", "de": "kommen", "pos": "v", "forms": "ich komme, du kommst, er kommt", "ar": "ييجي", "en": "to come", "ex": { "de": "Ich komme aus Ägypten.", "ar": "أنا من مصر.", "en": "I come from Egypt." } },
+    { "id": "a1-01-v09", "de": "wohnen", "pos": "v", "forms": "ich wohne, du wohnst, er wohnt", "ar": "يسكن", "en": "to live (reside)", "ex": { "de": "Ich wohne in Berlin.", "ar": "أنا ساكن في برلين.", "en": "I live in Berlin." } },
+    { "id": "a1-01-v10", "de": "sprechen", "pos": "v", "forms": "ich spreche, du sprichst, er spricht", "ar": "يتكلم", "en": "to speak", "ex": { "de": "Ich spreche Arabisch und Englisch.", "ar": "أنا بتكلم عربي وإنجليزي.", "en": "I speak Arabic and English." }, "note": "خد بالك: مع {{du}} و {{er}} الـ {{e}} بتبقى {{i}}." },
+    { "id": "a1-01-v11", "de": "lernen", "pos": "v", "forms": "ich lerne, du lernst, er lernt", "ar": "يتعلّم", "en": "to learn", "ex": { "de": "Ich lerne Deutsch.", "ar": "أنا بتعلم ألماني.", "en": "I am learning German." } },
+    { "id": "a1-01-v12", "de": "der Name", "pos": "n", "g": "m", "pl": "die Namen", "ar": "اسم", "en": "name", "ex": { "de": "Mein Name ist Hassan.", "ar": "اسمي حسن.", "en": "My name is Hassan." } },
+    { "id": "a1-01-v13", "de": "der Arzt", "pos": "n", "g": "m", "pl": "die Ärzte", "ar": "دكتور", "en": "doctor (male)", "ex": { "de": "Ich bin Arzt.", "ar": "أنا دكتور.", "en": "I am a doctor." }, "note": "مع الوظيفة مفيش {{ein}}: {{Ich bin Arzt}}." },
+    { "id": "a1-01-v14", "de": "die Ärztin", "pos": "n", "g": "f", "pl": "die Ärztinnen", "ar": "دكتورة", "en": "doctor (female)", "ex": { "de": "Sie ist Ärztin in Hamburg.", "ar": "هي دكتورة في هامبورج.", "en": "She is a doctor in Hamburg." } },
+    { "id": "a1-01-v15", "de": "der Herr", "pos": "n", "g": "m", "pl": "die Herren", "ar": "أستاذ / سيد", "en": "Mr / gentleman", "ex": { "de": "Guten Tag, Herr Hassan!", "ar": "نهارك سعيد يا أستاذ حسن!", "en": "Good day, Mr Hassan!" } },
+    { "id": "a1-01-v16", "de": "die Frau", "pos": "n", "g": "f", "pl": "die Frauen", "ar": "مدام / ست", "en": "Mrs / woman", "ex": { "de": "Das ist Frau Weber.", "ar": "دي مدام فيبر.", "en": "This is Mrs Weber." } },
+    { "id": "a1-01-v17", "de": "das Land", "pos": "n", "g": "n", "pl": "die Länder", "ar": "بلد", "en": "country", "ex": { "de": "Ägypten ist ein Land in Afrika.", "ar": "مصر بلد في أفريقيا.", "en": "Egypt is a country in Africa." } },
+    { "id": "a1-01-v18", "de": "die Stadt", "pos": "n", "g": "f", "pl": "die Städte", "ar": "مدينة", "en": "city", "ex": { "de": "Kairo ist eine Stadt in Ägypten.", "ar": "القاهرة مدينة في مصر.", "en": "Cairo is a city in Egypt." } },
+    { "id": "a1-01-v19", "de": "die Sprache", "pos": "n", "g": "f", "pl": "die Sprachen", "ar": "لغة", "en": "language", "ex": { "de": "Deutsch ist eine Sprache.", "ar": "الألماني لغة.", "en": "German is a language." } },
+    { "id": "a1-01-v20", "de": "Ägypten", "pos": "name", "ar": "مصر", "en": "Egypt", "ex": { "de": "Ägypten ist schön.", "ar": "مصر جميلة.", "en": "Egypt is beautiful." } },
+    { "id": "a1-01-v21", "de": "Deutschland", "pos": "name", "ar": "ألمانيا", "en": "Germany", "ex": { "de": "Ich wohne in Deutschland.", "ar": "أنا ساكن في ألمانيا.", "en": "I live in Germany." } },
+    { "id": "a1-01-v22", "de": "Deutsch", "pos": "name", "ar": "ألماني (اللغة)", "en": "German (language)", "ex": { "de": "Sprechen Sie Deutsch?", "ar": "حضرتك بتتكلم ألماني؟", "en": "Do you speak German?" } },
+    { "id": "a1-01-v23", "de": "Arabisch", "pos": "name", "ar": "عربي (اللغة)", "en": "Arabic (language)", "ex": { "de": "Ich spreche Arabisch.", "ar": "أنا بتكلم عربي.", "en": "I speak Arabic." } },
+    { "id": "a1-01-v24", "de": "woher", "pos": "adv", "ar": "منين", "en": "where from", "ex": { "de": "Woher kommt er?", "ar": "هو منين؟", "en": "Where does he come from?" } },
+    { "id": "a1-01-v25", "de": "wo", "pos": "adv", "ar": "فين", "en": "where", "ex": { "de": "Wo wohnst du?", "ar": "إنت ساكن فين؟", "en": "Where do you live?" } },
+    { "id": "a1-01-v26", "de": "wie", "pos": "adv", "ar": "إزاي", "en": "how", "ex": { "de": "Wie heißt du?", "ar": "اسمك إيه؟", "en": "What is your name?" }, "note": "الألماني بيسأل عن الاسم بـ {{wie}} (إزاي) مش «إيه»." },
+    { "id": "a1-01-v27", "de": "wer", "pos": "pron", "ar": "مين", "en": "who", "ex": { "de": "Wer ist das?", "ar": "مين ده؟", "en": "Who is that?" } },
+    { "id": "a1-01-v28", "de": "aus", "pos": "prep", "ar": "من (بلد أو مدينة)", "en": "from", "ex": { "de": "Sie kommt aus Kairo.", "ar": "هي من القاهرة.", "en": "She comes from Cairo." } },
+    { "id": "a1-01-v29", "de": "in", "pos": "prep", "ar": "في", "en": "in", "ex": { "de": "Er wohnt in München.", "ar": "هو ساكن في ميونخ.", "en": "He lives in Munich." } },
+    { "id": "a1-01-v30", "de": "und", "pos": "conj", "ar": "و", "en": "and", "ex": { "de": "Ich bin Omar und das ist Sara.", "ar": "أنا عمر ودي سارة.", "en": "I am Omar and this is Sara." } },
+    { "id": "a1-01-v31", "de": "auch", "pos": "adv", "ar": "كمان / برضه", "en": "also", "ex": { "de": "Ich komme auch aus Ägypten.", "ar": "أنا كمان من مصر.", "en": "I also come from Egypt." } },
+    { "id": "a1-01-v32", "de": "ja", "pos": "part", "ar": "أيوه", "en": "yes", "ex": { "de": "Ja, ich bin Arzt.", "ar": "أيوه، أنا دكتور.", "en": "Yes, I am a doctor." } },
+    { "id": "a1-01-v33", "de": "nein", "pos": "part", "ar": "لأ", "en": "no", "ex": { "de": "Nein, ich wohne in Berlin.", "ar": "لأ، أنا ساكن في برلين.", "en": "No, I live in Berlin." } },
+    { "id": "a1-01-v34", "de": "gut", "pos": "adj", "ar": "كويس", "en": "good / well", "ex": { "de": "Sie sprechen gut Deutsch.", "ar": "حضرتك بتتكلم ألماني كويس.", "en": "You speak German well." } },
+    { "id": "a1-01-v35", "de": "sehr", "pos": "adv", "ar": "أوي / جداً", "en": "very", "ex": { "de": "Das ist sehr gut.", "ar": "ده كويس أوي.", "en": "That is very good." } }
+  ],
+  "phrases": [
+    { "id": "a1-01-p01", "de": "Hallo!", "ar": "أهلاً!", "en": "Hello!" },
+    { "id": "a1-01-p02", "de": "Guten Morgen!", "ar": "صباح الخير!", "en": "Good morning!" },
+    { "id": "a1-01-p03", "de": "Guten Tag!", "ar": "نهارك سعيد! (تحية رسمية طول النهار)", "en": "Good day!" },
+    { "id": "a1-01-p04", "de": "Guten Abend!", "ar": "مساء الخير!", "en": "Good evening!" },
+    { "id": "a1-01-p05", "de": "Auf Wiedersehen!", "ar": "مع السلامة! (رسمي)", "en": "Goodbye!" },
+    { "id": "a1-01-p06", "de": "Tschüss!", "ar": "سلام! / باي!", "en": "Bye!" },
+    { "id": "a1-01-p07", "de": "Wie heißen Sie?", "ar": "اسم حضرتك إيه؟", "en": "What is your name? (formal)" },
+    { "id": "a1-01-p08", "de": "Woher kommen Sie?", "ar": "حضرتك منين؟", "en": "Where are you from? (formal)" },
+    { "id": "a1-01-p09", "de": "Wie geht es Ihnen?", "ar": "حضرتك عامل إيه؟", "en": "How are you? (formal)" },
+    { "id": "a1-01-p10", "de": "Wie geht's?", "ar": "عامل إيه؟ / إزيك؟", "en": "How are you? (informal)" },
+    { "id": "a1-01-p11", "de": "Danke, gut. Und Ihnen?", "ar": "كويس، شكراً. وحضرتك؟", "en": "Fine, thanks. And you?" },
+    { "id": "a1-01-p12", "de": "Freut mich!", "ar": "تشرفنا!", "en": "Pleased to meet you!" },
+    { "id": "a1-01-p13", "de": "Entschuldigung!", "ar": "لو سمحت! / آسف!", "en": "Excuse me! / Sorry!" },
+    { "id": "a1-01-p14", "de": "Wie bitte?", "ar": "نعم؟ ممكن تعيد؟", "en": "Pardon?" },
+    { "id": "a1-01-p15", "de": "Ich spreche ein bisschen Deutsch.", "ar": "أنا بتكلم ألماني شوية.", "en": "I speak a little German." },
+    { "id": "a1-01-p16", "de": "Danke schön!", "ar": "شكراً جزيلاً!", "en": "Thank you very much!" },
+    { "id": "a1-01-p17", "de": "Bitte schön!", "ar": "العفو! / اتفضل!", "en": "You're welcome! / Here you are!" }
+  ],
+  "grammar": [
+    {
+      "id": "a1-01-g01",
+      "title": { "de": "sein", "ar": "فعل «يكون»" },
+      "explain": [
+        "في المصري بنقول «أنا دكتور» من غير فعل. في الألماني لازم فعل في كل جملة، فبنقول {{Ich bin Arzt}}.",
+        "الفعل ده اسمه {{sein}} وشكله بيتغير مع كل ضمير. احفظه زي ما هو؛ هتستخدمه في كل حاجة."
+      ],
+      "table": { "head": ["Pronomen", "sein"], "rows": [["ich", "bin"], ["du", "bist"], ["er / sie / es", "ist"], ["wir", "sind"], ["ihr", "seid"], ["sie / Sie", "sind"]] },
+      "contrast": "غلطة المصريين المشهورة: {{Ich Arzt}} أو {{Er aus Ägypten}}. الصح: {{Ich bin Arzt}} و {{Er ist aus Ägypten}}. وكمان مع الوظيفة مفيش {{ein}} زي الإنجليزي: مش {{Ich bin ein Arzt}}.",
+      "examples": [
+        { "de": "Ich bin Omar.", "ar": "أنا عمر.", "en": "I am Omar." },
+        { "de": "Sie ist Ärztin.", "ar": "هي دكتورة.", "en": "She is a doctor." },
+        { "de": "Sind Sie Herr Hassan?", "ar": "حضرتك أستاذ حسن؟", "en": "Are you Mr Hassan?" },
+        { "de": "Wir sind aus Ägypten.", "ar": "إحنا من مصر.", "en": "We are from Egypt." }
+      ]
+    },
+    {
+      "id": "a1-01-g02",
+      "title": { "de": "Verb auf Position 2", "ar": "الفعل في المكان التاني" },
+      "explain": [
+        "آخر الفعل بيتغير حسب الضمير: مع {{ich}} بينتهي بـ {{-e}}، مع {{du}} بـ {{-st}}، مع {{er/sie}} بـ {{-t}}، ومع {{Sie}} بـ {{-en}}.",
+        "أهم قاعدة في الألماني: في الجملة العادية وفي السؤال اللي بيبدأ بكلمة سؤال، الفعل دايماً في المكان التاني.",
+        "في السؤال اللي إجابته آه أو لأ، الفعل بييجي الأول: {{Kommen Sie aus Ägypten?}}",
+        "وفي الألماني لازم تقول الضمير. في المصري ممكن نقول «ساكن فين؟»، لكن بالألماني لازم {{Wo wohnen Sie?}}"
+      ],
+      "table": { "head": ["", "kommen", "heißen", "sprechen"], "rows": [["ich", "komme", "heiße", "spreche"], ["du", "kommst", "heißt", "sprichst"], ["er / sie", "kommt", "heißt", "spricht"], ["Sie", "kommen", "heißen", "sprechen"]] },
+      "contrast": "في العربي ترتيب الكلام حر: «أنا من مصر» أو «من مصر أنا». في الألماني الفعل ثابت في المكان التاني مهما حصل.",
+      "examples": [
+        { "de": "Ich komme aus Ägypten.", "ar": "أنا من مصر.", "en": "I come from Egypt." },
+        { "de": "Woher kommst du?", "ar": "إنت منين؟", "en": "Where do you come from?" },
+        { "de": "Wo wohnen Sie?", "ar": "حضرتك ساكن فين؟", "en": "Where do you live?" },
+        { "de": "Sprechen Sie Englisch?", "ar": "حضرتك بتتكلم إنجليزي؟", "en": "Do you speak English?" }
+      ]
+    },
+    {
+      "id": "a1-01-g03",
+      "title": { "de": "du oder Sie?", "ar": "إنت ولا حضرتك؟" },
+      "explain": [
+        "{{Sie}} هي الصيغة الرسمية، زي «حضرتك». بتستخدمها مع أي حد كبير متعرفوش: المرضى، الموظفين، الزملا في الأول.",
+        "{{du}} للعيلة والصحاب والأطفال، ولما حد يعرض عليك وتتفقوا عليها.",
+        "الفعل مع {{Sie}} سهل: نفس شكل المصدر. {{Sie kommen}}، {{Sie heißen}}، {{Sie sind}}.",
+        "مع {{Sie}} بنقول {{Herr}} أو {{Frau}} واسم العيلة: {{Guten Tag, Frau Weber!}}"
+      ],
+      "contrast": "في مصر ممكن تقول «إنت» لحد متعرفوش من غير مشكلة. في ألمانيا دي قلة ذوق. مع المريض دايماً {{Sie}}.",
+      "examples": [
+        { "de": "Wie heißen Sie?", "ar": "اسم حضرتك إيه؟", "en": "What is your name? (formal)" },
+        { "de": "Wie heißt du?", "ar": "اسمك إيه؟", "en": "What is your name? (informal)" },
+        { "de": "Wie geht es Ihnen, Herr Hassan?", "ar": "حضرتك عامل إيه يا أستاذ حسن؟", "en": "How are you, Mr Hassan?" }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "a1-01-d01", "type": "cloze", "g": "a1-01-g01", "de": "Ich ___ Arzt.", "answer": ["bin"], "options": ["bin", "bist", "ist"], "ar": "أنا دكتور.", "why": "مع {{ich}} دايماً {{bin}}." },
+    { "id": "a1-01-d02", "type": "cloze", "g": "a1-01-g01", "de": "Sie ___ Ärztin in Berlin.", "answer": ["ist"], "options": ["bin", "ist", "bist"], "ar": "هي دكتورة في برلين.", "why": "{{sie}} بمعنى «هي» بتاخد {{ist}}." },
+    { "id": "a1-01-d03", "type": "cloze", "g": "a1-01-g01", "de": "___ Sie Frau Weber?", "answer": ["Sind"], "options": ["Sind", "Ist", "Bist"], "ar": "حضرتك مدام فيبر؟", "why": "{{Sie}} بمعنى «حضرتك» بتاخد {{sind}}، والفعل الأول عشان سؤال آه/لأ." },
+    { "id": "a1-01-d04", "type": "translate", "g": "a1-01-g01", "ar": "هو دكتور.", "answer": ["Er ist Arzt."], "why": "لازم {{ist}}، ومن غير {{ein}} قبل الوظيفة." },
+    { "id": "a1-01-d05", "type": "cloze", "g": "a1-01-g01", "de": "Wir ___ aus Ägypten.", "answer": ["sind"], "ar": "إحنا من مصر.", "why": "{{wir}} بتاخد {{sind}}." },
+    { "id": "a1-01-d06", "type": "order", "g": "a1-01-g02", "tokens": ["Ich", "komme", "aus", "Ägypten."], "ar": "أنا من مصر.", "why": "الفعل {{komme}} في المكان التاني." },
+    { "id": "a1-01-d07", "type": "order", "g": "a1-01-g02", "tokens": ["Woher", "kommen", "Sie?"], "ar": "حضرتك منين؟", "why": "كلمة السؤال، بعدها الفعل، بعدها الضمير." },
+    { "id": "a1-01-d08", "type": "cloze", "g": "a1-01-g02", "de": "Wo ___ du?", "answer": ["wohnst"], "options": ["wohne", "wohnst", "wohnen"], "ar": "إنت ساكن فين؟", "why": "مع {{du}} الفعل بينتهي بـ {{-st}}." },
+    { "id": "a1-01-d09", "type": "cloze", "g": "a1-01-g02", "de": "Er ___ Arabisch und Deutsch.", "answer": ["spricht"], "options": ["spreche", "sprichst", "spricht"], "ar": "هو بيتكلم عربي وألماني.", "why": "{{sprechen}} بيغيّر الحرف: {{er spricht}}." },
+    { "id": "a1-01-d10", "type": "order", "g": "a1-01-g02", "tokens": ["Sprechen", "Sie", "Englisch?"], "ar": "حضرتك بتتكلم إنجليزي؟", "why": "سؤال آه/لأ: الفعل الأول." },
+    { "id": "a1-01-d11", "type": "translate", "g": "a1-01-g02", "ar": "أنا ساكن في برلين.", "answer": ["Ich wohne in Berlin."], "why": "مع {{ich}} الفعل بينتهي بـ {{-e}}." },
+    { "id": "a1-01-d12", "type": "choice", "g": "a1-01-g03", "q": { "ar": "بتكلم مريضة عندها ٦٠ سنة. تسألها عن اسمها إزاي؟" }, "options": ["Wie heißen Sie?", "Wie heißt du?", "Wer bist du?"], "answer": 0, "why": "مع المرضى دايماً {{Sie}}." },
+    { "id": "a1-01-d13", "type": "choice", "g": "a1-01-g03", "q": { "ar": "بتكلم طفل عنده ٧ سنين. تسأله منين إزاي؟" }, "options": ["Woher kommst du?", "Woher kommen Sie?", "Woher kommt er?"], "answer": 0, "why": "مع الأطفال {{du}}." },
+    { "id": "a1-01-d14", "type": "cloze", "g": "a1-01-g03", "de": "Guten Tag, Frau Weber! Wie geht es ___?", "answer": ["Ihnen"], "options": ["Ihnen", "dir", "du"], "ar": "نهارك سعيد يا مدام فيبر! حضرتك عاملة إيه؟", "why": "الصيغة الرسمية: {{Wie geht es Ihnen?}}" },
+    { "id": "a1-01-d15", "type": "translate", "ar": "اسم حضرتك إيه؟", "answer": ["Wie heißen Sie?"], "why": "الألماني بيسأل بـ {{wie}}." },
+    { "id": "a1-01-d16", "type": "translate", "ar": "أنا بتعلم ألماني.", "answer": ["Ich lerne Deutsch."] }
+  ],
+  "dialogue": {
+    "title": { "de": "In der Klinik: der erste Tag", "ar": "في المستشفى: أول يوم" },
+    "lines": [
+      { "s": "W", "de": "Guten Morgen! Ich bin Julia Weber.", "ar": "صباح الخير! أنا يوليا فيبر." },
+      { "s": "H", "de": "Guten Morgen, Frau Weber! Ich heiße Omar Hassan.", "ar": "صباح الخير يا مدام فيبر! أنا اسمي عمر حسن." },
+      { "s": "W", "de": "Freut mich, Herr Hassan. Woher kommen Sie?", "ar": "تشرفنا يا أستاذ حسن. حضرتك منين؟" },
+      { "s": "H", "de": "Ich komme aus Ägypten, aus Kairo. Und Sie?", "ar": "أنا من مصر، من القاهرة. وحضرتك؟" },
+      { "s": "W", "de": "Ich komme aus Hamburg. Sind Sie Arzt?", "ar": "أنا من هامبورج. حضرتك دكتور؟" },
+      { "s": "H", "de": "Ja, ich bin Arzt. Ich lerne Deutsch.", "ar": "أيوه، أنا دكتور. أنا بتعلم ألماني." },
+      { "s": "W", "de": "Sie sprechen sehr gut Deutsch!", "ar": "حضرتك بتتكلم ألماني كويس أوي!" },
+      { "s": "H", "de": "Danke schön! Ich spreche ein bisschen Deutsch.", "ar": "شكراً جزيلاً! أنا بتكلم ألماني شوية." },
+      { "s": "W", "de": "Auf Wiedersehen, Herr Hassan!", "ar": "مع السلامة يا أستاذ حسن!" },
+      { "s": "H", "de": "Auf Wiedersehen, Frau Weber!", "ar": "مع السلامة يا مدام فيبر!" }
+    ]
+  },
+  "pron": [
+    {
+      "focus": "ch",
+      "explain": [
+        "حرفين {{ch}} ليهم صوتين. بعد {{a}} و {{o}} و {{u}} و {{au}} بيتنطقوا زي الخاء بالظبط: {{auch}}، {{Sprache}}.",
+        "بعد {{i}} و {{e}} وباقي الحروف الصوت أنعم وأخف من الخاء، وبيطلع من قدام البق: {{ich}}، {{sprechen}}. متنطقهاش «إش» ولا «إخ»."
+      ],
+      "pairs": [["auch", "ich"], ["Sprache", "sprechen"], ["acht", "nicht"]],
+      "words": ["ich", "auch", "sprechen", "Sprache", "nicht", "acht"]
+    },
+    {
+      "focus": "w",
+      "explain": [
+        "حرف {{w}} في الألماني بيتنطق «ڤ» زي حرف V في الإنجليزي، مش «و».",
+        "كل كلمات السؤال بتبدأ بيه: {{wie}}، {{wo}}، {{wer}}، {{woher}}."
+      ],
+      "words": ["wie", "wo", "wer", "woher", "wohnen", "Weber"]
+    },
+    {
+      "focus": "ei / ie",
+      "explain": [
+        "{{ei}} بتتنطق «آي»: {{heißen}}، {{nein}}.",
+        "{{ie}} بتتنطق ياء طويلة «إي»: {{Sie}}، {{wie}}. القاعدة: انطق الحرف التاني باسمه الإنجليزي."
+      ],
+      "pairs": [["heißen", "hießen"], ["nein", "nie"]],
+      "words": ["heißen", "nein", "Sie", "wie", "Wiedersehen"]
+    }
+  ],
+  "culture": [
+    "في المستشفى الألماني بتسلّم بالإيد وتبص للشخص في عينه وتقول اسم عيلتك: {{Hassan, guten Tag}}.",
+    "مع المرضى دايماً {{Sie}} و {{Herr}} أو {{Frau}} مع اسم العيلة. مع الزملا ابدأ بـ {{Sie}} واستنى لما حد يعرض عليك {{du}}.",
+    "{{Guten Tag}} تنفع طول النهار. في الجنوب هتسمع {{Grüß Gott}}، وفي الشمال {{Moin}}."
+  ]
+}
