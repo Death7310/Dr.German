@@ -30,8 +30,11 @@ repository. To get them: repository → **Actions** → **Build apps** → lates
 | `Dr.German-Setup-1.0.0.exe` (installer), `Dr.German-Portable-1.0.0.exe` (no install) | Windows 10/11, 64-bit | SmartScreen: **More info → Run anyway** |
 | `Dr.German-1.0.0-arm64.dmg` (Apple silicon), `Dr.German-1.0.0-x64.dmg` (Intel) | macOS | open once, then System Settings → Privacy & Security → **Open Anyway** |
 
-- **Rebuild after content changes:** Actions → Build apps → **Run workflow**. Pushing a tag such as
-  `v1.0.1` also publishes a GitHub Release with permanent download links.
+- **Rebuild after content changes:** Actions → Build apps → **Run workflow**. Artifacts always download
+  as zips (a GitHub rule). For the bare `.apk`/`.exe`/`.dmg` files, type a name such as `v1.0.1` into the
+  *draft_release* field when starting the run: the files are then attached to a **draft release**
+  (Releases page), visible only to people with write access until you press *Publish*. Pushing a tag
+  such as `v1.0.1` builds and publishes a public release directly.
 - **Why the warnings:** the packages are not signed with paid publisher certificates (Apple Developer
   ID, a Windows code-signing certificate, a Google Play account). The operating systems therefore
   ask the user to confirm. Removing the warnings means buying those and adding them to the workflow.
