@@ -1,0 +1,187 @@
+{
+  "id": "a1-09",
+  "track": "general",
+  "level": "A1",
+  "title": { "de": "Freizeit und Verabredungen", "ar": "وقت الفراغ والمواعيد", "en": "Free time and making plans" },
+  "goals": [
+    { "ar": "تحكي عن هواياتك واللي بتحب تعمله في وقت فراغك." },
+    { "ar": "تقول تقدر تعمل إيه، وعايز تعمل إيه، ولازم تعمل إيه، والفعل التاني في آخر الجملة." },
+    { "ar": "تعزم حد، أو تقبل عزومة، أو ترفضها بأدب وبوضوح." },
+    { "ar": "تتفق مع حد على معاد: إمتى وفين." }
+  ],
+  "vocab": [
+    { "id": "a1-09-v01", "de": "die Freizeit", "pos": "n", "g": "f", "pl": "-", "ar": "وقت الفراغ", "en": "free time / leisure", "ex": { "de": "In meiner Freizeit lese ich gern.", "ar": "في وقت فراغي بحب أقرا.", "en": "In my free time I like reading." } },
+    { "id": "a1-09-v02", "de": "das Hobby", "pos": "n", "g": "n", "pl": "die Hobbys", "ar": "هواية", "en": "hobby", "ex": { "de": "Was ist dein Hobby?", "ar": "هوايتك إيه؟", "en": "What is your hobby?" }, "note": "الجمع {{Hobbys}} بـ {{y}}، مش {{Hobbies}} زي الإنجليزي." },
+    { "id": "a1-09-v03", "de": "der Sport", "pos": "n", "g": "m", "pl": "-", "ar": "رياضة", "en": "sport / exercise", "ex": { "de": "Ich mache gern Sport.", "ar": "أنا بحب ألعب رياضة.", "en": "I like doing sport." }, "note": "بالألماني بنقول {{Sport machen}} (يعمل رياضة)، مش {{Sport spielen}}." },
+    { "id": "a1-09-v04", "de": "der Fußball", "pos": "n", "g": "m", "pl": "-", "ar": "كورة (كرة القدم)", "en": "football (the game)", "ex": { "de": "Am Samstag spielen wir Fußball.", "ar": "يوم السبت بنلعب كورة.", "en": "On Saturday we play football." }, "note": "{{Fußball}} بـ {{ß}} عشان الـ {{u}} طويلة." },
+    { "id": "a1-09-v05", "de": "die Musik", "pos": "n", "g": "f", "pl": "-", "ar": "مزيكا", "en": "music", "ex": { "de": "Die Musik ist zu laut.", "ar": "المزيكا عالية زيادة.", "en": "The music is too loud." } },
+    { "id": "a1-09-v06", "de": "der Film", "pos": "n", "g": "m", "pl": "die Filme", "ar": "فيلم", "en": "film / movie", "ex": { "de": "Der Film ist sehr gut.", "ar": "الفيلم حلو أوي.", "en": "The film is very good." } },
+    { "id": "a1-09-v07", "de": "das Kino", "pos": "n", "g": "n", "pl": "die Kinos", "ar": "سينما", "en": "cinema", "ex": { "de": "Wir gehen heute ins Kino.", "ar": "إحنا رايحين السينما النهارده.", "en": "We are going to the cinema today." }, "note": "يروح السينما = {{ins Kino gehen}}، و{{ins}} = {{in das}}." },
+    { "id": "a1-09-v08", "de": "das Wochenende", "pos": "n", "g": "n", "pl": "die Wochenenden", "ar": "الويك إند / آخر الأسبوع", "en": "weekend", "ex": { "de": "Was machst du am Wochenende?", "ar": "حتعمل إيه في الويك إند؟", "en": "What are you doing at the weekend?" }, "note": "في ألمانيا الويك إند السبت والحد، مش الجمعة والسبت." },
+    { "id": "a1-09-v09", "de": "die Zeit", "pos": "n", "g": "f", "pl": "die Zeiten", "ar": "وقت", "en": "time", "ex": { "de": "Hast du heute Zeit?", "ar": "إنت فاضي النهارده؟", "en": "Do you have time today?" }, "note": "«إنت فاضي؟» بالألماني بتبقى {{Hast du Zeit?}} (عندك وقت؟)." },
+    { "id": "a1-09-v10", "de": "die Lust", "pos": "n", "g": "f", "pl": "-", "ar": "مزاج (نفسك تعمل حاجة)", "en": "desire / being in the mood", "ex": { "de": "Ich habe keine Lust.", "ar": "ماليش مزاج.", "en": "I don't feel like it." }, "note": "{{Ich habe keine Lust}} عادية بين الصحاب، بس مع المدير أو حد كبير تبان قلة ذوق." },
+    { "id": "a1-09-v11", "de": "die Einladung", "pos": "n", "g": "f", "pl": "die Einladungen", "ar": "عزومة / دعوة", "en": "invitation", "ex": { "de": "Danke für die Einladung!", "ar": "شكراً على العزومة!", "en": "Thanks for the invitation!" } },
+    { "id": "a1-09-v12", "de": "die Party", "pos": "n", "g": "f", "pl": "die Partys", "ar": "حفلة / بارتي", "en": "party", "ex": { "de": "Die Party ist am Samstag.", "ar": "الحفلة يوم السبت.", "en": "The party is on Saturday." }, "note": "الجمع {{Partys}}، مش {{Parties}}." },
+    { "id": "a1-09-v13", "de": "der Geburtstag", "pos": "n", "g": "m", "pl": "die Geburtstage", "ar": "عيد ميلاد", "en": "birthday", "ex": { "de": "Heute ist mein Geburtstag.", "ar": "النهارده عيد ميلادي.", "en": "Today is my birthday." }, "note": "وممكن كمان: {{Ich habe heute Geburtstag}} (من غير {{mein}})." },
+    { "id": "a1-09-v14", "de": "die Verabredung", "pos": "n", "g": "f", "pl": "die Verabredungen", "ar": "معاد (مع صاحب أو حد تعرفه)", "en": "date / arrangement to meet", "ex": { "de": "Ich habe heute eine Verabredung.", "ar": "عندي معاد النهارده.", "en": "I am meeting someone today." }, "note": "دي للمعاد الخاص. معاد الدكتور أو الشغل اسمه {{der Termin}}." },
+    { "id": "a1-09-v15", "de": "der Park", "pos": "n", "g": "m", "pl": "die Parks", "ar": "جنينة / بارك", "en": "park", "ex": { "de": "Wir gehen im Park spazieren.", "ar": "إحنا بنتمشى في الجنينة.", "en": "We go for a walk in the park." } },
+    { "id": "a1-09-v16", "de": "schwimmen", "pos": "v", "forms": "ich schwimme, du schwimmst, er schwimmt", "ar": "يعوم", "en": "to swim", "ex": { "de": "Ich kann nicht schwimmen.", "ar": "أنا مابعرفش أعوم.", "en": "I can't swim." } },
+    { "id": "a1-09-v17", "de": "lesen", "pos": "v", "forms": "ich lese, du liest, er liest", "ar": "يقرا", "en": "to read", "ex": { "de": "Sie liest gern Bücher.", "ar": "هي بتحب تقرا كتب.", "en": "She likes reading books." }, "note": "مع {{du}} و{{er}} الـ {{e}} بتبقى {{ie}}: {{du liest}}." },
+    { "id": "a1-09-v18", "de": "treffen", "pos": "v", "forms": "ich treffe, du triffst, er trifft", "ar": "يقابل", "en": "to meet", "ex": { "de": "Wir treffen Ahmed am Bahnhof.", "ar": "إحنا حنقابل أحمد عند المحطة.", "en": "We are meeting Ahmed at the station." }, "note": "مع {{du}} و{{er}} الـ {{e}} بتبقى {{i}}: {{du triffst}}، {{er trifft}}." },
+    { "id": "a1-09-v19", "de": "spazieren gehen", "pos": "v", "forms": "ich gehe spazieren, du gehst spazieren, er geht spazieren", "ar": "يتمشى", "en": "to go for a walk", "ex": { "de": "Am Sonntag gehen wir spazieren.", "ar": "يوم الحد بنتمشى.", "en": "On Sunday we go for a walk." }, "note": "بيتصرّف زي الفعل المنفصل: {{Ich gehe spazieren}}، ومع فعل ناقص: {{Ich will spazieren gehen}}." },
+    { "id": "a1-09-v20", "de": "kochen", "pos": "v", "forms": "ich koche, du kochst, er kocht", "ar": "يطبخ", "en": "to cook", "ex": { "de": "Mein Mann kocht sehr gut.", "ar": "جوزي بيطبخ كويس أوي.", "en": "My husband cooks very well." } },
+    { "id": "a1-09-v21", "de": "tanzen", "pos": "v", "forms": "ich tanze, du tanzt, er tanzt", "ar": "يرقص", "en": "to dance", "ex": { "de": "Tanzt du gern?", "ar": "بتحب ترقص؟", "en": "Do you like dancing?" }, "note": "مع {{du}} بس {{-t}} مش {{-st}}، عشان الفعل بينتهي بـ {{z}}: {{du tanzt}}." },
+    { "id": "a1-09-v22", "de": "reisen", "pos": "v", "forms": "ich reise, du reist, er reist", "ar": "يسافر", "en": "to travel", "ex": { "de": "Wir reisen gern.", "ar": "إحنا بنحب نسافر.", "en": "We like travelling." } },
+    { "id": "a1-09-v23", "de": "spielen", "pos": "v", "forms": "ich spiele, du spielst, er spielt", "ar": "يلعب", "en": "to play", "ex": { "de": "Die Kinder spielen Fußball.", "ar": "العيال بيلعبوا كورة.", "en": "The children are playing football." } },
+    { "id": "a1-09-v24", "de": "hören", "pos": "v", "forms": "ich höre, du hörst, er hört", "ar": "يسمع", "en": "to hear / to listen to", "ex": { "de": "Ich höre gern Musik.", "ar": "أنا بحب أسمع مزيكا.", "en": "I like listening to music." } },
+    { "id": "a1-09-v25", "de": "mitkommen", "pos": "v", "forms": "ich komme mit, du kommst mit, er kommt mit", "ar": "ييجي مع حد", "en": "to come along", "ex": { "de": "Ich komme gern mit.", "ar": "آجي معاكم بكل سرور.", "en": "I'd be happy to come along." }, "note": "فعل منفصل: {{mit}} بيروح آخر الجملة." },
+    { "id": "a1-09-v26", "de": "können", "pos": "v", "forms": "ich kann, du kannst, er kann", "ar": "يقدر / يعرف (يعمل حاجة)", "en": "can / to be able to", "ex": { "de": "Ich kann gut kochen.", "ar": "أنا بعرف أطبخ كويس.", "en": "I can cook well." }, "note": "مع {{ich}} و{{er}} نفس الشكل {{kann}}، من غير نهاية." },
+    { "id": "a1-09-v27", "de": "wollen", "pos": "v", "forms": "ich will, du willst, er will", "ar": "عايز", "en": "to want", "ex": { "de": "Wir wollen am Sonntag schwimmen.", "ar": "إحنا عايزين نعوم يوم الحد.", "en": "We want to go swimming on Sunday." }, "note": "خد بالك: {{Ich will}} معناها «أنا عايز»، مش المستقبل زي {{I will}} في الإنجليزي." },
+    { "id": "a1-09-v28", "de": "müssen", "pos": "v", "forms": "ich muss, du musst, er muss", "ar": "لازم", "en": "must / to have to", "ex": { "de": "Er muss am Samstag arbeiten.", "ar": "هو لازم يشتغل يوم السبت.", "en": "He has to work on Saturday." }, "note": "{{muss}} بـ {{ss}} عشان الـ {{u}} قصيرة، ومع {{ich}} و{{er}} مافيش {{t}}." },
+    { "id": "a1-09-v29", "de": "gern", "pos": "adv", "ar": "بحب (أعمل حاجة) / بكل سرور", "en": "gladly / like to", "ex": { "de": "Ich spiele gern Fußball.", "ar": "أنا بحب ألعب كورة.", "en": "I like playing football." }, "note": "{{gern}} و{{gerne}} نفس المعنى بالظبط." },
+    { "id": "a1-09-v30", "de": "lieber", "pos": "adv", "ar": "بفضّل / أحسن", "en": "rather / prefer", "ex": { "de": "Ich trinke lieber Tee.", "ar": "أنا بفضّل الشاي.", "en": "I prefer tea." } },
+    { "id": "a1-09-v31", "de": "leider", "pos": "adv", "ar": "للأسف", "en": "unfortunately", "ex": { "de": "Leider kann ich nicht kommen.", "ar": "للأسف مش حقدر آجي.", "en": "Unfortunately I can't come." } },
+    { "id": "a1-09-v32", "de": "vielleicht", "pos": "adv", "ar": "يمكن / ممكن", "en": "maybe / perhaps", "ex": { "de": "Vielleicht komme ich am Sonntag.", "ar": "يمكن آجي يوم الحد.", "en": "Maybe I'll come on Sunday." } },
+    { "id": "a1-09-v33", "de": "zusammen", "pos": "adv", "ar": "مع بعض / سوا", "en": "together", "ex": { "de": "Wir kochen zusammen.", "ar": "إحنا بنطبخ سوا.", "en": "We cook together." } },
+    { "id": "a1-09-v34", "de": "frei", "pos": "adj", "ar": "فاضي", "en": "free / available", "ex": { "de": "Bist du am Freitag frei?", "ar": "إنت فاضي يوم الجمعة؟", "en": "Are you free on Friday?" } }
+  ],
+  "phrases": [
+    { "id": "a1-09-p01", "de": "Was machst du in deiner Freizeit?", "ar": "بتعمل إيه في وقت فراغك؟", "en": "What do you do in your free time?" },
+    { "id": "a1-09-p02", "de": "Was machen Sie gern?", "ar": "حضرتك بتحب تعمل إيه؟", "en": "What do you like doing? (formal)" },
+    { "id": "a1-09-p03", "de": "Hast du am Samstag Zeit?", "ar": "إنت فاضي يوم السبت؟", "en": "Are you free on Saturday?" },
+    { "id": "a1-09-p04", "de": "Hast du Lust?", "ar": "ليك مزاج؟", "en": "Do you feel like it?", "note": "وممكن تقول على إيه: {{Hast du Lust auf Kino?}}" },
+    { "id": "a1-09-p05", "de": "Wollen wir zusammen ins Kino gehen?", "ar": "ما تيجي نروح السينما سوا؟", "en": "Shall we go to the cinema together?", "note": "{{Wollen wir …?}} هنا اقتراح، زي «ما تيجي نـ…»." },
+    { "id": "a1-09-p06", "de": "Kommst du mit?", "ar": "جاي معانا؟", "en": "Are you coming along?" },
+    { "id": "a1-09-p07", "de": "Gute Idee!", "ar": "فكرة حلوة!", "en": "Good idea!" },
+    { "id": "a1-09-p08", "de": "Ja, gern!", "ar": "أيوه، ياريت!", "en": "Yes, I'd love to!", "alt": ["Ja, gerne!"] },
+    { "id": "a1-09-p09", "de": "Tut mir leid, ich kann leider nicht.", "ar": "آسف، للأسف مش حقدر.", "en": "Sorry, unfortunately I can't." },
+    { "id": "a1-09-p10", "de": "Vielleicht ein anderes Mal.", "ar": "خليها مرة تانية.", "en": "Maybe another time." },
+    { "id": "a1-09-p11", "de": "Wann treffen wir uns?", "ar": "نتقابل إمتى؟", "en": "When shall we meet?" },
+    { "id": "a1-09-p12", "de": "Wo treffen wir uns?", "ar": "نتقابل فين؟", "en": "Where shall we meet?" },
+    { "id": "a1-09-p13", "de": "Geht es um sieben?", "ar": "الساعة سبعة تنفع؟", "en": "Is seven o'clock OK?", "alt": ["Geht das um sieben?"] },
+    { "id": "a1-09-p14", "de": "Bis dann!", "ar": "أشوفك بعدين!", "en": "See you then!" },
+    { "id": "a1-09-p15", "de": "Herzlichen Glückwunsch zum Geburtstag!", "ar": "كل سنة وإنت طيب!", "en": "Happy birthday!", "alt": ["Alles Gute zum Geburtstag!"] },
+    { "id": "a1-09-p16", "de": "Viel Spaß!", "ar": "انبسط! / انبسطوا!", "en": "Have fun!" }
+  ],
+  "grammar": [
+    {
+      "id": "a1-09-g01",
+      "title": { "de": "können, wollen, müssen", "ar": "يقدر، عايز، لازم" },
+      "explain": [
+        "الأفعال دي اسمها أفعال ناقصة ({{Modalverben}}). لوحدها مش كاملة؛ بتيجي مع فعل تاني وبتقول موقفك منه: تقدر تعمله، عايز تعمله، ولا لازم تعمله.",
+        "{{können}} = يقدر أو يعرف يعمل حاجة: {{Ich kann schwimmen}} = بعرف أعوم. {{wollen}} = عايز. {{müssen}} = لازم.",
+        "التصريف ليه نظام خاص: في المفرد الحرف اللي في النص بيتغير ({{können}} ← {{kann}}، {{wollen}} ← {{will}}، {{müssen}} ← {{muss}})، ومع {{ich}} و{{er/sie}} مافيش نهاية خالص: {{ich kann}} و{{er kann}} نفس الشكل.",
+        "في الجمع ومع {{Sie}} الفعل بيرجع عادي زي المصدر: {{wir können}}، {{Sie müssen}}، {{sie wollen}}."
+      ],
+      "table": { "head": ["", "können", "wollen", "müssen"], "rows": [["ich", "kann", "will", "muss"], ["du", "kannst", "willst", "musst"], ["er / sie / es", "kann", "will", "muss"], ["wir", "können", "wollen", "müssen"], ["ihr", "könnt", "wollt", "müsst"], ["sie / Sie", "können", "wollen", "müssen"]] },
+      "contrast": "غلطة مشهورة: {{er kannt}} أو {{er musst}} بالقياس على {{er kommt}}. الصح {{er kann}} و{{er muss}} من غير {{t}}. واللي بيفكر بالإنجليزي يقع في حاجتين: {{Ich will}} مش «حـ» بتاعة المستقبل، دي «أنا عايز». و{{Ich muss nicht}} معناها «مش لازم»، مش «ممنوع» زي {{must not}}. ولما تطلب حاجة من حد، {{Ich möchte}} أرق بكتير من {{Ich will}}.",
+      "examples": [
+        { "de": "Ich kann gut kochen.", "ar": "أنا بعرف أطبخ كويس.", "en": "I can cook well." },
+        { "de": "Du musst heute arbeiten.", "ar": "إنت لازم تشتغل النهارده.", "en": "You have to work today." },
+        { "de": "Wir wollen am Sonntag schwimmen.", "ar": "إحنا عايزين نعوم يوم الحد.", "en": "We want to swim on Sunday." },
+        { "de": "Er kann nicht tanzen.", "ar": "هو مابيعرفش يرقص.", "en": "He can't dance." }
+      ]
+    },
+    {
+      "id": "a1-09-g02",
+      "title": { "de": "Die Satzklammer", "ar": "قوس الجملة: الفعل التاني في الآخر" },
+      "explain": [
+        "لما يبقى في الجملة فعل ناقص، الجملة بتتقفل زي القوس: الفعل الناقص في المكان التاني، والفعل التاني في آخر الجملة خالص، وبيفضل مصدر من غير أي تصريف.",
+        "كل الكلام التاني (الوقت، المكان، {{nicht}}، {{leider}}) بيقعد في النص بين الفعلين: {{Ich kann heute leider nicht kommen}}.",
+        "في سؤال آه/لأ الفعل الناقص بييجي الأول، والمصدر برضه في الآخر: {{Kannst du morgen kommen?}}",
+        "الأفعال المنفصلة من درس الساعة بترجع كلمة واحدة في الآخر: {{Ich stehe um sechs auf}} ← {{Ich muss um sechs aufstehen}}."
+      ],
+      "table": { "head": ["1", "2", "Mitte", "Ende"], "rows": [["Ich", "kann", "heute nicht", "kommen."], ["Am Samstag", "muss", "ich", "arbeiten."], ["Wann", "wollen", "wir", "schwimmen?"], ["Wir", "wollen", "zusammen ins Kino", "gehen."]] },
+      "contrast": "في المصري بنقول «عايز أروح السينما»: الفعل التاني لازق في «عايز» على طول، وفي الإنجليزي {{I want to go to the cinema}}. في الألماني المصدر بيستنى لآخر الجملة ومن غير {{zu}}: {{Ich will ins Kino gehen}}. الغلطات المشهورة: {{Ich will gehen ins Kino}}، و{{Ich will zu gehen}}، وإنك تصرّف الفعل التاني: {{Ich muss arbeite}}.",
+      "examples": [
+        { "de": "Ich muss heute arbeiten.", "ar": "لازم أشتغل النهارده.", "en": "I have to work today." },
+        { "de": "Kannst du am Samstag mitkommen?", "ar": "تقدر تيجي معانا يوم السبت؟", "en": "Can you come along on Saturday?" },
+        { "de": "Wann wollen wir ins Kino gehen?", "ar": "نروح السينما إمتى؟", "en": "When shall we go to the cinema?" },
+        { "de": "Ich muss um sechs aufstehen.", "ar": "لازم أصحى الساعة ستة.", "en": "I have to get up at six." }
+      ]
+    },
+    {
+      "id": "a1-09-g03",
+      "title": { "de": "gern, lieber, am liebsten", "ar": "بحب، بفضّل، أكتر حاجة — وإزاي تقبل وترفض" },
+      "explain": [
+        "في المصري بنقول «بحب أعوم». الألماني هنا مابيستخدمش فعل «يحب»؛ بيقول الفعل نفسه وبعده {{gern}}: {{Ich schwimme gern}} = بحب أعوم.",
+        "التلاتة على السلم: {{gern}} = بحب، {{lieber}} = بفضّل، {{am liebsten}} = أكتر حاجة بحبها. {{Ich lese gern, ich koche lieber, am liebsten tanze ich}}.",
+        "مكانهم بعد الفعل والفاعل: {{Am Wochenende spiele ich gern Fußball}}. والنفي {{nicht gern}} = مابحبش: {{Ich tanze nicht gern}}.",
+        "ولما حد يعزمك: لو موافق قول {{Ja, gern!}} أو {{Gute Idee!}}. لو مش حتقدر قول بوضوح {{Tut mir leid, ich kann leider nicht}}، وقول السبب بـ {{müssen}} ({{Ich muss arbeiten}})، واقترح يوم تاني: {{Vielleicht am Sonntag?}}"
+      ],
+      "contrast": "اللي بيفكر بالإنجليزي بيترجم {{I like swimming}} ويقول {{Ich mag schwimmen}}. الألماني الطبيعي {{Ich schwimme gern}}؛ و{{mögen}} خليها للأسماء: {{Ich mag Kaffee}}. وفي الرفض: «إن شاء الله» أو «حشوف» عندنا ساعات بتبقى لأ مؤدبة، لكن الألماني حيفهمها آه وحيستناك. قول {{leider nicht}} من الأول؛ ده هناك هو الأدب.",
+      "examples": [
+        { "de": "Ich spiele gern Fußball.", "ar": "أنا بحب ألعب كورة.", "en": "I like playing football." },
+        { "de": "Ich trinke lieber Tee.", "ar": "أنا بفضّل الشاي.", "en": "I prefer tea." },
+        { "de": "Am liebsten lese ich.", "ar": "أكتر حاجة بحبها القراية.", "en": "Most of all I like reading." },
+        { "de": "Tut mir leid, ich muss arbeiten.", "ar": "آسف، لازم أشتغل.", "en": "Sorry, I have to work." }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "a1-09-d01", "type": "cloze", "g": "a1-09-g01", "de": "Du ___ sehr gut kochen.", "answer": ["kannst"], "options": ["kann", "kannst", "könnt"], "ar": "إنت بتعرف تطبخ كويس أوي.", "why": "مع {{du}} النهاية {{-st}}: {{du kannst}}." },
+    { "id": "a1-09-d02", "type": "cloze", "g": "a1-09-g01", "de": "Er ___ heute arbeiten.", "answer": ["muss"], "options": ["muss", "musst", "müssen"], "ar": "هو لازم يشتغل النهارده.", "why": "مع {{er}} الفعل الناقص من غير نهاية: {{er muss}}." },
+    { "id": "a1-09-d03", "type": "cloze", "g": "a1-09-g01", "de": "___ Sie am Samstag mitkommen?", "answer": ["Wollen"], "options": ["Wollen", "Will", "Willst"], "ar": "حضرتك عايز تيجي معانا يوم السبت؟", "why": "مع {{Sie}} الفعل زي المصدر: {{wollen}}." },
+    { "id": "a1-09-d04", "type": "choice", "g": "a1-09-g01", "q": { "ar": "عايز تقول لزميلك: «لازم أشتغل يوم السبت». تقول إيه؟" }, "options": ["Ich muss am Samstag arbeiten.", "Ich will am Samstag arbeiten.", "Ich kann am Samstag arbeiten."], "answer": 0, "why": "«لازم» = {{müssen}}. {{will}} = عايز، و{{kann}} = أقدر." },
+    { "id": "a1-09-d05", "type": "translate", "g": "a1-09-g01", "ar": "هي عايزة تسافر.", "answer": ["Sie will reisen.", "Sie möchte reisen."], "why": "{{sie will}} من غير نهاية، و{{reisen}} مصدر في الآخر." },
+    { "id": "a1-09-d06", "type": "order", "g": "a1-09-g02", "tokens": ["Ich", "muss", "heute", "arbeiten."], "ar": "لازم أشتغل النهارده.", "why": "الفعل الناقص في المكان التاني، والمصدر في الآخر." },
+    { "id": "a1-09-d07", "type": "order", "g": "a1-09-g02", "tokens": ["Kannst", "du", "am", "Samstag", "mitkommen?"], "ar": "تقدر تيجي معانا يوم السبت؟", "why": "سؤال آه/لأ: الفعل الناقص الأول، و{{mitkommen}} كلمة واحدة في الآخر." },
+    { "id": "a1-09-d08", "type": "cloze", "g": "a1-09-g02", "de": "Ich muss morgen früh ___.", "answer": ["aufstehen"], "options": ["aufstehen", "stehe auf", "aufstehe"], "ar": "لازم أصحى بكرة الصبح بدري.", "why": "مع الفعل الناقص، الفعل المنفصل بيرجع مصدر كلمة واحدة في الآخر." },
+    { "id": "a1-09-d09", "type": "translate", "g": "a1-09-g02", "ar": "أنا عايز أتعلم ألماني.", "answer": ["Ich will Deutsch lernen.", "Ich möchte Deutsch lernen."], "why": "المصدر {{lernen}} في الآخر، مش {{Ich will lernen Deutsch}}." },
+    { "id": "a1-09-d10", "type": "choice", "g": "a1-09-g02", "q": { "ar": "أنهي جملة صح؟ («مش حقدر آجي النهارده»)" }, "options": ["Ich kann heute nicht kommen.", "Ich kann nicht kommen heute.", "Ich kann heute nicht zu kommen."], "answer": 0, "why": "الوقت و{{nicht}} في النص، والمصدر في الآخر من غير {{zu}}." },
+    { "id": "a1-09-d11", "type": "cloze", "g": "a1-09-g03", "de": "Ich spiele ___ Fußball.", "answer": ["gern"], "options": ["gern", "lieber", "am liebsten"], "ar": "أنا بحب ألعب كورة.", "why": "«بحب أعمل» = الفعل + {{gern}}." },
+    { "id": "a1-09-d12", "type": "cloze", "g": "a1-09-g03", "de": "Tee oder Kaffee? Ich trinke ___ Tee.", "answer": ["lieber"], "options": ["gern", "lieber", "am liebsten"], "ar": "شاي ولا قهوة؟ أنا بفضّل الشاي.", "why": "بين حاجتين: «بفضّل» = {{lieber}}." },
+    { "id": "a1-09-d13", "type": "cloze", "g": "a1-09-g03", "de": "Ich schwimme gern, aber am ___ tanze ich.", "answer": ["liebsten"], "options": ["liebsten", "lieber", "gern"], "ar": "أنا بحب أعوم، بس أكتر حاجة بحبها الرقص.", "why": "بعد {{am}} دايماً {{liebsten}}." },
+    { "id": "a1-09-d14", "type": "translate", "g": "a1-09-g03", "ar": "أنا مابحبش أرقص.", "answer": ["Ich tanze nicht gern."], "why": "«مابحبش» = {{nicht gern}} بعد الفعل." },
+    { "id": "a1-09-d15", "type": "choice", "g": "a1-09-g03", "q": { "ar": "زميلك عزمك على عيد ميلاده يوم السبت، وإنت عندك نبطشية. ترد إزاي بأدب؟" }, "options": ["Tut mir leid, ich kann leider nicht. Ich muss arbeiten.", "Nein, ich will nicht.", "Ja, gern!"], "answer": 0, "why": "اعتذر، وقول {{leider}}، وقول السبب بوضوح." },
+    { "id": "a1-09-d16", "type": "translate", "ar": "إنت فاضي يوم السبت؟", "answer": ["Hast du am Samstag Zeit?", "Bist du am Samstag frei?", "Hast du am Samstag frei?", "Hast du Samstag Zeit?"], "why": "«فاضي» بالألماني غالباً {{Zeit haben}}." },
+    { "id": "a1-09-d17", "type": "order", "tokens": ["Am", "Sonntag", "will", "ich", "spazieren", "gehen."], "ar": "يوم الحد عايز أتمشى.", "why": "الوقت الأول، بعده الفعل الناقص، بعده الفاعل، و{{spazieren gehen}} في الآخر." },
+    { "id": "a1-09-d18", "type": "translate", "ar": "للأسف ماعنديش وقت.", "answer": ["Ich habe leider keine Zeit.", "Leider habe ich keine Zeit."], "why": "{{keine Zeit}} مش {{nicht Zeit}}، و{{leider}} بعد الفعل أو في الأول." }
+  ],
+  "dialogue": {
+    "title": { "de": "In der Pause: eine Einladung", "ar": "في البريك: عزومة" },
+    "voices": { "L": "f", "K": "m" },
+    "lines": [
+      { "s": "L", "de": "Hallo Karim! Hast du am Samstag Zeit?", "ar": "أهلاً يا كريم! إنت فاضي يوم السبت؟" },
+      { "s": "K", "de": "Vielleicht. Was ist am Samstag?", "ar": "يمكن. فيه إيه يوم السبت؟" },
+      { "s": "L", "de": "Ich habe Geburtstag und mache eine Party. Kommst du?", "ar": "عيد ميلادي وعاملة حفلة. حتيجي؟" },
+      { "s": "K", "de": "Oh, schön! Aber am Samstag muss ich leider arbeiten.", "ar": "ياه، حلو! بس للأسف لازم أشتغل يوم السبت." },
+      { "s": "L", "de": "Schade! Bis wann musst du arbeiten?", "ar": "خسارة! لازم تشتغل لحد إمتى؟" },
+      { "s": "K", "de": "Bis acht Uhr. Ich kann vielleicht um neun kommen.", "ar": "لحد الساعة تمانية. يمكن أقدر آجي الساعة تسعة." },
+      { "s": "L", "de": "Kein Problem! Die Party fängt um acht an.", "ar": "مش مشكلة! الحفلة بتبدأ الساعة تمانية." },
+      { "s": "K", "de": "Kann ich etwas mitbringen?", "ar": "أجيب معايا حاجة؟" },
+      { "s": "L", "de": "Nein, danke. Aber kannst du tanzen?", "ar": "لأ، شكراً. بس إنت بتعرف ترقص؟" },
+      { "s": "K", "de": "Nicht sehr gut. Ich spiele lieber Fußball!", "ar": "مش أوي. أنا بفضّل ألعب كورة!" },
+      { "s": "L", "de": "Wir spielen am Sonntag Fußball im Park. Willst du mitkommen?", "ar": "إحنا بنلعب كورة يوم الحد في الجنينة. عايز تيجي معانا؟" },
+      { "s": "K", "de": "Ja, gern! Wann und wo treffen wir uns?", "ar": "أيوه، ياريت! نتقابل إمتى وفين؟" },
+      { "s": "L", "de": "Um elf am Bahnhof.", "ar": "الساعة حداشر عند المحطة." },
+      { "s": "K", "de": "Gut. Dann bis Samstag, Lena!", "ar": "تمام. يبقى أشوفك يوم السبت يا لينا!" },
+      { "s": "L", "de": "Bis dann, Karim!", "ar": "سلام يا كريم!" }
+    ]
+  },
+  "pron": [
+    {
+      "focus": "ü",
+      "explain": [
+        "صوت {{ü}} مش موجود في العربي. قول «إي» وإنت مدوّر شفايفك لقدام كأنك حتقول «أو»، ولسانك يفضل مكان الـ«إي».",
+        "ده الفرق بين {{muss}} و{{müssen}}، وبين {{Mutter}} (أم) و{{Mütter}} (أمهات). لو قلت «ميسن» أو «موسن» حتتفهم بالعافية."
+      ],
+      "pairs": [["Mutter", "Mütter"], ["Bruder", "Brüder"], ["muss", "müssen"]],
+      "words": ["müssen", "Glückwunsch", "Tschüss", "für", "Brüder"]
+    },
+    {
+      "focus": "z / s",
+      "explain": [
+        "حرف {{z}} في الألماني بيتنطق دايماً «تس»: {{Zeit}}، {{zusammen}}، {{tanzen}}. مش «ز» زي الإنجليزي.",
+        "والعكس: حرف {{s}} قبل حرف متحرك بيتنطق «ز»: {{Sie}}، {{Sonntag}}، {{Samstag}}. يعني بالظبط عكس اللي متعود عليه."
+      ],
+      "pairs": [["so", "Zoo"], ["sauber", "Zauber"]],
+      "words": ["Zeit", "zusammen", "tanzen", "zehn", "Sonntag", "Sie"]
+    }
+  ],
+  "culture": [
+    "الألمان بيحددوا المواعيد بدري: {{Hast du am Samstag Zeit?}} ممكن تتسأل قبلها بأسبوع، والزيارة من غير معاد مش منتشرة. ولو حتتأخر حتى 5 دقايق ابعت رسالة. وأسهل طريقة تتعرف بيها على ناس: نادي رياضي ({{Sportverein}}) للكورة أو الجري أو السباحة.",
+    "في مصر «إن شاء الله» أو «حشوف» ساعات بتبقى رفض مؤدب. في ألمانيا ده بيتفهم «آه» وحيستنوك. لو مش جاي قول بوضوح {{Tut mir leid, ich kann leider nicht}} وقول السبب؛ ده الأدب هناك.",
+    "في عيد الميلاد صاحب العيد هو اللي بيعزم، وفي الشغل ساعات بيجيب كيكة للزملا. وماتقولش {{Herzlichen Glückwunsch}} قبل اليوم نفسه؛ ألمان كتير بيعتبروه فال وحش."
+  ]
+}

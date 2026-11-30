@@ -1,0 +1,224 @@
+{
+  "id": "a1-11",
+  "track": "general",
+  "level": "A1",
+  "title": { "de": "Was hast du gestern gemacht?", "ar": "عملت إيه إمبارح؟", "en": "What did you do yesterday?" },
+  "goals": [
+    { "ar": "تحكي عملت إيه إمبارح وفي الويك إند وفي الإجازة." },
+    { "ar": "تعمل الماضي بـ {{haben}} أو {{sein}} وتحط الفعل التاني في آخر الجملة." },
+    { "ar": "تقول كنت فين وكان عندك إيه بـ {{war}} و {{hatte}}." },
+    { "ar": "تسأل زميلك حصل إيه، وتقول إنك نسيت أو مافهمتش." }
+  ],
+  "vocab": [
+    { "id": "a1-11-v01", "de": "gestern", "pos": "adv", "ar": "إمبارح", "en": "yesterday", "ex": { "de": "Gestern war ich im Krankenhaus.", "ar": "إمبارح كنت في المستشفى.", "en": "Yesterday I was at the hospital." }, "note": "لو بدأت بيها الجملة، الفعل بييجي بعدها على طول: {{Gestern war ich}}، مش {{Gestern ich war}}." },
+    { "id": "a1-11-v02", "de": "vorgestern", "pos": "adv", "ar": "أول إمبارح", "en": "the day before yesterday", "ex": { "de": "Vorgestern habe ich Fisch gegessen.", "ar": "أول إمبارح كلت سمك.", "en": "The day before yesterday I ate fish." } },
+    { "id": "a1-11-v03", "de": "letzte Woche", "pos": "phrase", "ar": "الأسبوع اللي فات", "en": "last week", "ex": { "de": "Letzte Woche hatte ich eine Prüfung.", "ar": "الأسبوع اللي فات كان عندي امتحان.", "en": "Last week I had an exam." }, "note": "من غير حرف جر: {{letzte Woche}}، مش {{in letzte Woche}}." },
+    { "id": "a1-11-v04", "de": "letztes Jahr", "pos": "phrase", "ar": "السنة اللي فاتت", "en": "last year", "ex": { "de": "Letztes Jahr bin ich nach Deutschland gekommen.", "ar": "السنة اللي فاتت جيت ألمانيا.", "en": "Last year I came to Germany." }, "note": "{{die Woche}} مؤنث فبنقول {{letzte}}، و {{das Jahr}} محايد فبنقول {{letztes}}." },
+    { "id": "a1-11-v05", "de": "früher", "pos": "adv", "ar": "زمان / قبل كده", "en": "in the past / used to", "ex": { "de": "Früher habe ich in Kairo gearbeitet.", "ar": "زمان كنت بشتغل في القاهرة.", "en": "I used to work in Cairo." }, "note": "«كنت بشتغل» في الألماني ماضي عادي مع {{früher}}: {{Früher habe ich gearbeitet}}." },
+    { "id": "a1-11-v06", "de": "noch nicht", "pos": "adv", "ar": "لسه ما...ش", "en": "not yet", "ex": { "de": "Ich habe noch nicht gegessen.", "ar": "لسه ماكلتش.", "en": "I haven't eaten yet." }, "note": "عكس {{schon}}: {{Hast du schon gegessen? – Nein, noch nicht.}}" },
+    { "id": "a1-11-v07", "de": "danach", "pos": "adv", "ar": "بعد كده / بعدها", "en": "afterwards", "ex": { "de": "Danach bin ich nach Hause gegangen.", "ar": "وبعد كده روّحت البيت.", "en": "Afterwards I went home." }, "note": "زي {{dann}}: الفعل بييجي بعدها على طول." },
+    { "id": "a1-11-v08", "de": "endlich", "pos": "adv", "ar": "أخيراً", "en": "finally", "ex": { "de": "Endlich bin ich in Deutschland!", "ar": "أخيراً أنا في ألمانيا!", "en": "Finally I am in Germany!" } },
+    { "id": "a1-11-v09", "de": "der Urlaub", "pos": "n", "g": "m", "pl": "die Urlaube", "ar": "إجازة (من الشغل)", "en": "holiday / vacation", "ex": { "de": "Wir haben in Hurghada Urlaub gemacht.", "ar": "قضينا الإجازة في الغردقة.", "en": "We went on holiday in Hurghada." }, "note": "بنقول {{Urlaub machen}}. إجازة المدارس والجامعة اسمها {{die Ferien}}." },
+    { "id": "a1-11-v10", "de": "der Ausflug", "pos": "n", "g": "m", "pl": "die Ausflüge", "ar": "رحلة قصيرة / خروجة", "en": "trip / outing", "ex": { "de": "Am Sonntag haben wir einen Ausflug gemacht.", "ar": "يوم الحد طلعنا رحلة.", "en": "On Sunday we went on a trip." }, "note": "رحلة يوم واحد وترجع. السفر الطويل اسمه {{die Reise}}." },
+    { "id": "a1-11-v11", "de": "die Prüfung", "pos": "n", "g": "f", "pl": "die Prüfungen", "ar": "امتحان", "en": "exam", "ex": { "de": "Die Prüfung war sehr schwer.", "ar": "الامتحان كان صعب أوي.", "en": "The exam was very hard." } },
+    { "id": "a1-11-v12", "de": "die Reise", "pos": "n", "g": "f", "pl": "die Reisen", "ar": "سفرية / رحلة", "en": "journey / trip", "ex": { "de": "Die Reise war lang, aber schön.", "ar": "السفرية كانت طويلة بس حلوة.", "en": "The journey was long but nice." } },
+    { "id": "a1-11-v13", "de": "der Flughafen", "pos": "n", "g": "m", "pl": "die Flughäfen", "ar": "مطار", "en": "airport", "ex": { "de": "Ich bin um acht am Flughafen angekommen.", "ar": "وصلت المطار الساعة تمانية.", "en": "I arrived at the airport at eight." } },
+    { "id": "a1-11-v14", "de": "die Nachricht", "pos": "n", "g": "f", "pl": "die Nachrichten", "ar": "رسالة", "en": "message", "ex": { "de": "Hast du meine Nachricht gelesen?", "ar": "قريت رسالتي؟", "en": "Have you read my message?" }, "note": "الجمع {{die Nachrichten}} كمان معناه «الأخبار» في التليفزيون." },
+    { "id": "a1-11-v15", "de": "der Kollege", "pos": "n", "g": "m", "pl": "die Kollegen", "ar": "زميل", "en": "colleague (male)", "ex": { "de": "Mein Kollege war gestern krank.", "ar": "زميلي كان عيان إمبارح.", "en": "My colleague was ill yesterday." }, "note": "الزميلة: {{die Kollegin}}، والجمع {{die Kolleginnen}}." },
+    { "id": "a1-11-v16", "de": "der Nachtdienst", "pos": "n", "g": "m", "pl": "die Nachtdienste", "ar": "نبطشية بالليل", "en": "night shift", "ex": { "de": "Ich hatte gestern Nachtdienst.", "ar": "كان عندي نبطشية بالليل إمبارح.", "en": "I was on night shift yesterday." }, "note": "من غير {{einen}}: {{Ich hatte Nachtdienst}}، زي {{Ich habe Zeit}}." },
+    { "id": "a1-11-v17", "de": "der Sprachkurs", "pos": "n", "g": "m", "pl": "die Sprachkurse", "ar": "كورس لغة", "en": "language course", "ex": { "de": "Im Sprachkurs habe ich viel gelernt.", "ar": "اتعلمت كتير في كورس اللغة.", "en": "I learned a lot in the language course." } },
+    { "id": "a1-11-v18", "de": "besuchen", "pos": "v", "forms": "ich besuche, du besuchst, er besucht", "ar": "يزور", "en": "to visit", "ex": { "de": "Wir haben meine Großmutter besucht.", "ar": "زرنا جدتي.", "en": "We visited my grandmother." }, "note": "الماضي: {{hat besucht}}، من غير {{ge-}} عشان الفعل بيبدأ بـ {{be-}}." },
+    { "id": "a1-11-v19", "de": "sehen", "pos": "v", "forms": "ich sehe, du siehst, er sieht", "ar": "يشوف", "en": "to see", "ex": { "de": "Ich habe den Film schon gesehen.", "ar": "أنا شفت الفيلم خلاص.", "en": "I have already seen the film." }, "note": "الماضي: {{hat gesehen}}." },
+    { "id": "a1-11-v20", "de": "schreiben", "pos": "v", "forms": "ich schreibe, du schreibst, er schreibt", "ar": "يكتب", "en": "to write", "ex": { "de": "Ich habe eine E-Mail geschrieben.", "ar": "أنا كتبت إيميل.", "en": "I wrote an e-mail." }, "note": "الماضي: {{hat geschrieben}}. الـ {{ei}} بتبقى {{ie}}." },
+    { "id": "a1-11-v21", "de": "helfen", "pos": "v", "forms": "ich helfe, du hilfst, er hilft", "ar": "يساعد", "en": "to help", "ex": { "de": "Lena hat Omar geholfen.", "ar": "لينا ساعدت عمر.", "en": "Lena helped Omar." }, "note": "مع {{du}} و {{er}} الـ {{e}} بتبقى {{i}}. الماضي: {{hat geholfen}}." },
+    { "id": "a1-11-v22", "de": "vergessen", "pos": "v", "forms": "ich vergesse, du vergisst, er vergisst", "ar": "ينسى", "en": "to forget", "ex": { "de": "Ich habe den Termin vergessen.", "ar": "نسيت الميعاد.", "en": "I forgot the appointment." }, "note": "الماضي {{hat vergessen}}: نفس شكل المصدر بالظبط، من غير {{ge-}}." },
+    { "id": "a1-11-v23", "de": "verstehen", "pos": "v", "forms": "ich verstehe, du verstehst, er versteht", "ar": "يفهم", "en": "to understand", "ex": { "de": "Entschuldigung, das habe ich nicht verstanden.", "ar": "معلش، مافهمتش ده.", "en": "Sorry, I didn't understand that." }, "note": "الماضي: {{hat verstanden}}، مش {{geverstanden}} ولا {{geverstehen}}." },
+    { "id": "a1-11-v24", "de": "beginnen", "pos": "v", "forms": "ich beginne, du beginnst, er beginnt", "ar": "يبدأ", "en": "to begin", "ex": { "de": "Die Arbeit hat um sieben begonnen.", "ar": "الشغل بدأ الساعة سبعة.", "en": "Work began at seven." }, "note": "الماضي: {{hat begonnen}}. في الكلام الألمان بيقولوا كتير {{anfangen}}: {{hat angefangen}}." },
+    { "id": "a1-11-v25", "de": "passieren", "pos": "v", "forms": "es passiert, sie passieren", "ar": "يحصل", "en": "to happen", "ex": { "de": "Was ist gestern passiert?", "ar": "إيه اللي حصل إمبارح؟", "en": "What happened yesterday?" }, "note": "بياخد {{sein}}: {{ist passiert}}، ومن غير {{ge-}} عشان آخره {{-ieren}}." },
+    { "id": "a1-11-v26", "de": "fliegen", "pos": "v", "forms": "ich fliege, du fliegst, er fliegt", "ar": "يسافر بالطيارة / يطير", "en": "to fly", "ex": { "de": "Ich bin von Kairo nach Berlin geflogen.", "ar": "سافرت بالطيارة من القاهرة لبرلين.", "en": "I flew from Cairo to Berlin." }, "note": "حركة، فالماضي بـ {{sein}}: {{ist geflogen}}." },
+    { "id": "a1-11-v27", "de": "ankommen", "pos": "v", "forms": "ich komme an, du kommst an, er kommt an", "ar": "يوصل", "en": "to arrive", "ex": { "de": "Wann bist du in Berlin angekommen?", "ar": "وصلت برلين إمتى؟", "en": "When did you arrive in Berlin?" }, "note": "فعل منفصل: الـ {{ge}} بتدخل في النص {{an-ge-kommen}}، والماضي بـ {{sein}}." },
+    { "id": "a1-11-v28", "de": "erzählen", "pos": "v", "forms": "ich erzähle, du erzählst, er erzählt", "ar": "يحكي", "en": "to tell (a story)", "ex": { "de": "Erzähl mal, wie war der Urlaub?", "ar": "احكي بقى، الإجازة كانت عاملة إيه؟", "en": "Tell me, how was the holiday?" }, "note": "الماضي: {{hat erzählt}}، من غير {{ge-}} عشان بيبدأ بـ {{er-}}." },
+    { "id": "a1-11-v29", "de": "sagen", "pos": "v", "forms": "ich sage, du sagst, er sagt", "ar": "يقول", "en": "to say", "ex": { "de": "Was hat der Arzt gesagt?", "ar": "الدكتور قال إيه؟", "en": "What did the doctor say?" }, "note": "الماضي: {{hat gesagt}}." },
+    { "id": "a1-11-v30", "de": "müde", "pos": "adj", "ar": "تعبان / عايز ينام", "en": "tired", "ex": { "de": "Nach dem Nachtdienst war ich sehr müde.", "ar": "بعد النبطشية كنت تعبان أوي.", "en": "After the night shift I was very tired." }, "note": "{{müde}} = محتاج تنام. لو عيّان قول {{krank}}." },
+    { "id": "a1-11-v31", "de": "froh", "pos": "adj", "ar": "مبسوط / فرحان", "en": "glad / happy", "ex": { "de": "Wir waren sehr froh.", "ar": "إحنا كنا مبسوطين أوي.", "en": "We were very glad." } },
+    { "id": "a1-11-v32", "de": "toll", "pos": "adj", "ar": "تحفة / جامد", "en": "great", "ex": { "de": "Der Ausflug war toll!", "ar": "الرحلة كانت تحفة!", "en": "The trip was great!" } },
+    { "id": "a1-11-v33", "de": "langweilig", "pos": "adj", "ar": "ممل", "en": "boring", "ex": { "de": "Der Film war langweilig.", "ar": "الفيلم كان ممل.", "en": "The film was boring." } },
+    { "id": "a1-11-v34", "de": "interessant", "pos": "adj", "ar": "ممتع / شيّق", "en": "interesting", "ex": { "de": "Der erste Tag war sehr interessant.", "ar": "أول يوم كان ممتع أوي.", "en": "The first day was very interesting." } }
+  ],
+  "phrases": [
+    { "id": "a1-11-p01", "de": "Was hast du gestern gemacht?", "ar": "عملت إيه إمبارح؟", "en": "What did you do yesterday?" },
+    { "id": "a1-11-p02", "de": "Was haben Sie am Wochenende gemacht?", "ar": "حضرتك عملت إيه في الويك إند؟", "en": "What did you do at the weekend? (formal)" },
+    { "id": "a1-11-p03", "de": "Wie war dein Wochenende?", "ar": "الويك إند بتاعك كان عامل إيه؟", "en": "How was your weekend?" },
+    { "id": "a1-11-p04", "de": "Wie war Ihr Urlaub?", "ar": "إجازة حضرتك كانت عاملة إيه؟", "en": "How was your holiday? (formal)" },
+    { "id": "a1-11-p05", "de": "Es war sehr schön.", "ar": "كان حلو أوي.", "en": "It was very nice." },
+    { "id": "a1-11-p06", "de": "Was ist passiert?", "ar": "حصل إيه؟", "en": "What happened?" },
+    { "id": "a1-11-p07", "de": "Das habe ich leider vergessen.", "ar": "للأسف نسيت.", "en": "Unfortunately I forgot that." },
+    { "id": "a1-11-p08", "de": "Das habe ich schon gemacht.", "ar": "عملت كده خلاص.", "en": "I have already done that." },
+    { "id": "a1-11-p09", "de": "Ich bin letzte Woche angekommen.", "ar": "أنا وصلت الأسبوع اللي فات.", "en": "I arrived last week." },
+    { "id": "a1-11-p10", "de": "Ich hatte Nachtdienst.", "ar": "كان عندي نبطشية بالليل.", "en": "I was on night shift." },
+    { "id": "a1-11-p11", "de": "Ich habe schlecht geschlafen.", "ar": "مانمتش كويس.", "en": "I slept badly." },
+    { "id": "a1-11-p12", "de": "Ich war noch nie in Berlin.", "ar": "عمري ما رحت برلين.", "en": "I have never been to Berlin." },
+    { "id": "a1-11-p13", "de": "Erzähl mal!", "ar": "احكي بقى!", "en": "Tell me!" },
+    { "id": "a1-11-p14", "de": "Ich habe die Prüfung bestanden!", "ar": "نجحت في الامتحان!", "en": "I passed the exam!", "note": "{{bestanden}} من الفعل {{bestehen}} = ينجح في امتحان. ماتقولش {{Ich habe die Prüfung gepasst}}." },
+    { "id": "a1-11-p15", "de": "Ich bin zu Hause geblieben.", "ar": "قعدت في البيت.", "en": "I stayed at home." },
+    { "id": "a1-11-p16", "de": "Gestern hatte ich keine Zeit.", "ar": "إمبارح ماكانش عندي وقت.", "en": "Yesterday I had no time." }
+  ],
+  "grammar": [
+    {
+      "id": "a1-11-g01",
+      "title": { "de": "Perfekt mit haben", "ar": "الماضي بـ {{haben}}" },
+      "explain": [
+        "في المصري الماضي كلمة واحدة: «لعبت»، «شفت». في الألماني الماضي اللي بنتكلم بيه ({{Perfekt}}) حتتين: {{haben}} متصرّف في المكان التاني، واسم المفعول ({{Partizip}}، زي التصريف التالت في الإنجليزي) في آخر الجملة خالص: {{Ich habe gestern Fußball gespielt}}.",
+        "ده نفس القوس اللي عملناه مع {{können}} و {{müssen}}: الفعل المساعد في المكان التاني، والوقت والمكان و {{nicht}} في النص، و {{Partizip}} بيقفل الجملة. والـ {{Partizip}} ثابت، مابيتصرفش مع الضمير.",
+        "أغلب الأفعال: {{ge-}} + الفعل من غير {{-en}} + {{-t}}: {{machen}} ← {{gemacht}}، {{kaufen}} ← {{gekauft}}، {{lernen}} ← {{gelernt}}. ولو الفعل آخره {{t}} بنزوّد {{e}}: {{arbeiten}} ← {{gearbeitet}}.",
+        "أفعال تانية بتاخد {{ge-}} و {{-en}}، وساعات الحرف اللي في النص بيتغير: {{sehen}} ← {{gesehen}}، {{essen}} ← {{gegessen}}، {{trinken}} ← {{getrunken}}، {{schreiben}} ← {{geschrieben}}. دول بيتحفظوا زي الأفعال الشاذة في الإنجليزي.",
+        "الأفعال المنفصلة الـ {{ge}} بتدخل في النص: {{einkaufen}} ← {{eingekauft}}، {{anrufen}} ← {{angerufen}}. والأفعال اللي بتبدأ بـ {{be-}} أو {{ver-}} أو {{er-}} أو آخرها {{-ieren}} مالهاش {{ge-}} خالص: {{besucht}}، {{verstanden}}، {{erzählt}}، {{studiert}}."
+      ],
+      "table": {
+        "head": ["Infinitiv", "Perfekt"],
+        "rows": [
+          ["machen", "hat gemacht"],
+          ["arbeiten", "hat gearbeitet"],
+          ["kaufen", "hat gekauft"],
+          ["sehen", "hat gesehen"],
+          ["essen", "hat gegessen"],
+          ["schreiben", "hat geschrieben"],
+          ["einkaufen", "hat eingekauft"],
+          ["anrufen", "hat angerufen"],
+          ["besuchen", "hat besucht"],
+          ["verstehen", "hat verstanden"]
+        ]
+      },
+      "contrast": "الغلطة المشهورة إنك تحط الفعلين جنب بعض زي العربي والإنجليزي: {{Ich habe gespielt Fußball}}، أو تنسى {{haben}} خالص: {{Ich gespielt}}. الصح: {{Ich habe Fußball gespielt}}. واللي بيفكر بالإنجليزي فاكر إن {{Ich habe gespielt}} زي {{I have played}} وليها علاقة بدلوقتي. لأ، ده الماضي العادي في الألماني: {{Gestern habe ich gespielt}} = {{I played yesterday}}.",
+      "examples": [
+        { "de": "Ich habe gestern Fußball gespielt.", "ar": "أنا لعبت كورة إمبارح.", "en": "I played football yesterday." },
+        { "de": "Was hast du am Wochenende gemacht?", "ar": "عملت إيه في الويك إند؟", "en": "What did you do at the weekend?" },
+        { "de": "Wir haben im Restaurant gegessen.", "ar": "إحنا كلنا في المطعم.", "en": "We ate at the restaurant." },
+        { "de": "Ich habe meine Mutter angerufen.", "ar": "كلمت أمي في التليفون.", "en": "I called my mother." },
+        { "de": "Haben Sie das verstanden?", "ar": "حضرتك فهمت؟", "en": "Did you understand that?" }
+      ]
+    },
+    {
+      "id": "a1-11-g02",
+      "title": { "de": "Perfekt mit sein", "ar": "الماضي بـ {{sein}}" },
+      "explain": [
+        "شوية أفعال بتاخد {{sein}} بدل {{haben}}: {{Ich bin nach Berlin gefahren}}. الـ {{Partizip}} برضه في الآخر، بس الفعل المساعد {{bin}} و {{bist}} و {{ist}}.",
+        "إمتى {{sein}}؟ لما الفعل حركة من مكان لمكان: {{gehen}}، {{fahren}}، {{fliegen}}، {{kommen}}، {{ankommen}}. أو لما الحالة بتتغير: {{aufstehen}} (من نايم لصاحي)، و {{passieren}}.",
+        "وفيه استثنا لازم تحفظه: {{bleiben}} بياخد {{sein}} مع إنه مافيهوش حركة: {{Ich bin zu Hause geblieben}}.",
+        "اسأل نفسك: الفعل ده نقلني من حتة لحتة؟ لو أيوه، غالباً {{sein}}. {{schlafen}} و {{arbeiten}} و {{essen}} مافيهمش حركة، فبياخدوا {{haben}}."
+      ],
+      "table": {
+        "head": ["", "fahren", "aufstehen"],
+        "rows": [
+          ["ich", "bin gefahren", "bin aufgestanden"],
+          ["du", "bist gefahren", "bist aufgestanden"],
+          ["er / sie / es", "ist gefahren", "ist aufgestanden"],
+          ["wir", "sind gefahren", "sind aufgestanden"],
+          ["ihr", "seid gefahren", "seid aufgestanden"],
+          ["sie / Sie", "sind gefahren", "sind aufgestanden"]
+        ]
+      },
+      "contrast": "الإنجليزي بيستخدم {{have}} مع كل الأفعال ({{I have gone}})، فناس كتير بتقول {{Ich habe gegangen}}. ده غلط؛ الصح {{Ich bin gegangen}}. وماتترجمش {{I went}} لـ {{ich ging}}: الشكل ده بتاع الكتب والجرايد، وفي الكلام بيبان غريب. قول {{Ich bin gegangen}}. وافتكر من درس المواصلات: {{gehen}} يعني ماشي على رجلك؛ لو ركبت أتوبيس أو قطر قول {{Ich bin gefahren}}.",
+      "examples": [
+        { "de": "Ich bin nach Berlin gefahren.", "ar": "رحت برلين.", "en": "I went to Berlin." },
+        { "de": "Wann bist du angekommen?", "ar": "وصلت إمتى؟", "en": "When did you arrive?" },
+        { "de": "Er ist um sechs Uhr aufgestanden.", "ar": "هو صحي الساعة ستة.", "en": "He got up at six o'clock." },
+        { "de": "Wir sind zu Hause geblieben.", "ar": "إحنا قعدنا في البيت.", "en": "We stayed at home." },
+        { "de": "Was ist passiert?", "ar": "حصل إيه؟", "en": "What happened?" }
+      ]
+    },
+    {
+      "id": "a1-11-g03",
+      "title": { "de": "war und hatte", "ar": "«كان» و«كان عندي»" },
+      "explain": [
+        "مع {{sein}} و {{haben}} الألمان مش بيحبوا الـ {{Perfekt}} الطويل ({{ich bin gewesen}}، {{ich habe gehabt}}). بيقولوا كلمة واحدة قصيرة: {{war}} و {{hatte}}.",
+        "{{war}} = كان، للحالة والمكان: {{Ich war müde}}، {{Wo warst du?}}. و {{hatte}} = كان عندي: {{Ich hatte Fieber}}، {{Ich hatte keine Zeit}}.",
+        "شوف الجدول: مع {{ich}} و {{er/sie}} نفس الشكل ومن غير نهاية: {{ich war}} و {{er war}}، {{ich hatte}} و {{sie hatte}}. ومع {{du}} بنزوّد {{-st}}: {{du warst}}، {{du hattest}}.",
+        "وده اللي بيرد على أشهر سؤال يوم الاتنين: {{Wie war das Wochenende?}} ← {{Es war toll!}}"
+      ],
+      "table": {
+        "head": ["", "sein", "haben"],
+        "rows": [
+          ["ich", "war", "hatte"],
+          ["du", "warst", "hattest"],
+          ["er / sie / es", "war", "hatte"],
+          ["wir", "waren", "hatten"],
+          ["ihr", "wart", "hattet"],
+          ["sie / Sie", "waren", "hatten"]
+        ]
+      },
+      "contrast": "عشان كلمة «كان» موجودة في «كنت تعبان» وفي «كان عندي صداع»، المصريين بيقولوا {{Ich war Kopfschmerzen}}. الصح: {{war}} للحالة ({{Ich war krank}}) و {{hatte}} للحاجة اللي عندك ({{Ich hatte Kopfschmerzen}}). و {{Ich habe Kopfschmerzen gehabt}} مش غلط، بس {{Ich hatte Kopfschmerzen}} أخف وأشهر بكتير.",
+      "examples": [
+        { "de": "Gestern war ich sehr müde.", "ar": "إمبارح كنت تعبان أوي.", "en": "Yesterday I was very tired." },
+        { "de": "Wo warst du am Samstag?", "ar": "كنت فين يوم السبت؟", "en": "Where were you on Saturday?" },
+        { "de": "Ich hatte Fieber.", "ar": "كان عندي سخونية.", "en": "I had a fever." },
+        { "de": "Wir hatten keine Zeit.", "ar": "ماكانش عندنا وقت.", "en": "We had no time." },
+        { "de": "Wie war die Prüfung?", "ar": "الامتحان كان عامل إيه؟", "en": "How was the exam?" }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "a1-11-d01", "type": "cloze", "g": "a1-11-g01", "de": "Ich habe gestern Fußball ___.", "answer": ["gespielt"], "options": ["gespielt", "spielt", "gespielen"], "ar": "أنا لعبت كورة إمبارح.", "why": "{{spielen}} فعل عادي: {{ge-}} + {{spiel}} + {{-t}}." },
+    { "id": "a1-11-d02", "type": "cloze", "g": "a1-11-g01", "de": "Wir ___ im Restaurant gegessen.", "answer": ["haben"], "options": ["haben", "sind", "hat"], "ar": "إحنا كلنا في المطعم.", "why": "{{essen}} مافيهوش حركة فبياخد {{haben}}، ومع {{wir}}: {{haben}}." },
+    { "id": "a1-11-d03", "type": "cloze", "g": "a1-11-g01", "de": "Hast du den Film ___?", "answer": ["gesehen"], "options": ["gesehen", "gesieht", "sehen"], "ar": "شفت الفيلم؟", "why": "{{sehen}} بياخد {{ge-...-en}}: {{gesehen}}." },
+    { "id": "a1-11-d04", "type": "order", "g": "a1-11-g01", "tokens": ["Ich", "habe", "eine", "Nachricht", "geschrieben."], "ar": "أنا كتبت رسالة.", "why": "{{habe}} في المكان التاني و {{geschrieben}} في الآخر." },
+    { "id": "a1-11-d05", "type": "cloze", "g": "a1-11-g01", "de": "Gestern habe ich meine Mutter ___.", "answer": ["angerufen"], "options": ["angerufen", "geanrufen", "anrufen"], "ar": "إمبارح كلمت أمي في التليفون.", "why": "فعل منفصل: الـ {{ge}} بتدخل في النص: {{an-ge-rufen}}." },
+    { "id": "a1-11-d06", "type": "cloze", "g": "a1-11-g02", "de": "Ich ___ nach Berlin gefahren.", "answer": ["bin"], "options": ["bin", "habe", "ist"], "ar": "رحت برلين.", "why": "{{fahren}} حركة فبياخد {{sein}}، ومع {{ich}}: {{bin}}." },
+    { "id": "a1-11-d07", "type": "cloze", "g": "a1-11-g02", "de": "Wann ___ du angekommen?", "answer": ["bist"], "options": ["bist", "hast", "ist"], "ar": "وصلت إمتى؟", "why": "{{ankommen}} بياخد {{sein}}، ومع {{du}}: {{bist}}." },
+    { "id": "a1-11-d08", "type": "choice", "g": "a1-11-g02", "q": { "ar": "عايز تقول «قعدت في البيت». أنهي جملة صح؟" }, "options": ["Ich bin zu Hause geblieben.", "Ich habe zu Hause geblieben.", "Ich bin zu Hause gebleibt."], "answer": 0, "why": "{{bleiben}} استثنا: بياخد {{sein}}، والـ {{Partizip}} {{geblieben}}." },
+    { "id": "a1-11-d09", "type": "order", "g": "a1-11-g02", "tokens": ["Wir", "sind", "letzte", "Woche", "nach", "Kairo", "geflogen."], "alt": ["Letzte Woche sind wir nach Kairo geflogen."], "ar": "إحنا سافرنا القاهرة بالطيارة الأسبوع اللي فات.", "why": "{{sind}} في المكان التاني و {{geflogen}} بيقفل الجملة." },
+    { "id": "a1-11-d10", "type": "translate", "g": "a1-11-g02", "ar": "هو صحي الساعة 6.", "answer": ["Er ist um sechs Uhr aufgestanden.", "Er ist um 6 Uhr aufgestanden.", "Er ist um sechs aufgestanden.", "Er ist um 6 aufgestanden.", "Um sechs Uhr ist er aufgestanden.", "Um 6 Uhr ist er aufgestanden."], "why": "{{aufstehen}} تغيير حالة فبياخد {{sein}}، والـ {{ge}} في النص: {{aufgestanden}}." },
+    { "id": "a1-11-d11", "type": "cloze", "g": "a1-11-g03", "de": "Gestern ___ ich sehr müde.", "answer": ["war"], "options": ["war", "hatte", "habe"], "ar": "إمبارح كنت تعبان أوي.", "why": "حالة (تعبان) = {{war}}." },
+    { "id": "a1-11-d12", "type": "cloze", "g": "a1-11-g03", "de": "___ Sie gestern Nachtdienst?", "answer": ["Hatten"], "options": ["Hatten", "Waren", "Hattest"], "ar": "حضرتك كان عندك نبطشية بالليل إمبارح؟", "why": "«كان عندك» = {{hatte}}، ومع {{Sie}}: {{Hatten}}." },
+    { "id": "a1-11-d13", "type": "choice", "g": "a1-11-g03", "q": { "ar": "عايز تقول للدكتور «كان عندي صداع». تقول إيه؟" }, "options": ["Ich hatte Kopfschmerzen.", "Ich war Kopfschmerzen.", "Ich habe Kopfschmerzen."], "answer": 0, "why": "حاجة عندك = {{hatte}}. و {{Ich habe Kopfschmerzen}} معناها دلوقتي، مش ماضي." },
+    { "id": "a1-11-d14", "type": "translate", "g": "a1-11-g03", "ar": "كان عندي امتحان إمبارح.", "answer": ["Ich hatte gestern eine Prüfung.", "Gestern hatte ich eine Prüfung."], "why": "«كان عندي» = {{hatte}}، و {{die Prüfung}} مؤنث فبنقول {{eine}}." },
+    { "id": "a1-11-d15", "type": "choice", "q": { "ar": "«إمبارح رحت المحطة مشي». أنهي جملة صح؟" }, "options": ["Ich bin gestern zum Bahnhof gegangen.", "Ich habe gestern zum Bahnhof gegangen.", "Ich bin gestern zum Bahnhof gegeht."], "answer": 0, "why": "{{gehen}} حركة فبياخد {{sein}}، والـ {{Partizip}} شاذ: {{gegangen}}." },
+    { "id": "a1-11-d16", "type": "translate", "ar": "لسه ماكتبتش الرسالة.", "answer": ["Ich habe die Nachricht noch nicht geschrieben.", "Die Nachricht habe ich noch nicht geschrieben."], "why": "{{noch nicht}} في النص و {{geschrieben}} في الآخر." },
+    { "id": "a1-11-d17", "type": "order", "tokens": ["Was", "hast", "du", "gestern", "gemacht?"], "ar": "عملت إيه إمبارح؟", "why": "كلمة السؤال، بعدها {{hast}}، والـ {{Partizip}} في الآخر." },
+    { "id": "a1-11-d18", "type": "cloze", "de": "Zuerst habe ich gefrühstückt, danach ___ ich zur Arbeit gefahren.", "answer": ["bin"], "options": ["bin", "habe", "hat"], "ar": "الأول فطرت، وبعد كده رحت الشغل.", "why": "بعد {{danach}} الفعل على طول، و {{fahren}} بياخد {{sein}}." }
+  ],
+  "dialogue": {
+    "title": { "de": "Montagmorgen im Krankenhaus", "ar": "يوم الاتنين الصبح في المستشفى" },
+    "voices": { "L": "f", "O": "m" },
+    "lines": [
+      { "s": "L", "de": "Guten Morgen, Omar! Wie war dein Wochenende?", "ar": "صباح الخير يا عمر! الويك إند كان عامل إيه؟" },
+      { "s": "O", "de": "Guten Morgen, Lena! Es war toll. Am Samstag habe ich einen Ausflug nach Potsdam gemacht.", "ar": "صباح الخير يا لينا! كان تحفة. يوم السبت طلعت رحلة لبوتسدام." },
+      { "s": "L", "de": "Schön! Und am Sonntag?", "ar": "حلو! ويوم الحد؟" },
+      { "s": "O", "de": "Am Sonntag bin ich zu Hause geblieben und habe für die Prüfung gelernt.", "ar": "يوم الحد قعدت في البيت وذاكرت للامتحان." },
+      { "s": "L", "de": "Ach ja, die Prüfung ist am Freitag. Viel Glück!", "ar": "آه صح، الامتحان يوم الجمعة. بالتوفيق!" },
+      { "s": "O", "de": "Danke! Und du? Wie war dein Wochenende?", "ar": "شكراً! وإنتي؟ الويك إند بتاعك كان عامل إيه؟" },
+      { "s": "L", "de": "Nicht so schön. Ich hatte am Samstag Nachtdienst.", "ar": "مش أوي. كان عندي نبطشية بالليل يوم السبت." },
+      { "s": "O", "de": "Oh! War es schlimm?", "ar": "يا خبر! كانت وحشة؟" },
+      { "s": "L", "de": "Ja, wir hatten viele Patienten. Danach habe ich den ganzen Sonntag geschlafen.", "ar": "أيوه، كان عندنا عيانين كتير. وبعدها نمت يوم الحد كله." },
+      { "s": "O", "de": "Du Arme!", "ar": "يا حرام!" },
+      { "s": "L", "de": "Sag mal, hast du die Nachricht von Dr. Krüger gelesen?", "ar": "بقولك إيه، قريت رسالة دكتور كروجر؟" },
+      { "s": "O", "de": "Nein, noch nicht. Was ist passiert?", "ar": "لأ، لسه. حصل إيه؟" },
+      { "s": "L", "de": "Nichts Schlimmes. Die Visite beginnt heute schon um halb acht.", "ar": "مافيش حاجة وحشة. المرور النهارده بدري، الساعة سبعة ونص." },
+      { "s": "O", "de": "Oh, das habe ich nicht gesehen. Danke, Lena!", "ar": "ياه، ماشفتهاش. شكراً يا لينا!" },
+      { "s": "L", "de": "Kein Problem. Komm, wir gehen zusammen!", "ar": "ولا يهمك. يلا نروح سوا!" }
+    ]
+  },
+  "pron": [
+    {
+      "focus": "ge-",
+      "explain": [
+        "الـ {{ge-}} في أول الـ {{Partizip}} بتتنطق قصيرة وخفيفة من غير مد، زي «جِـ»: مش «جي» ولا «جا». والضغط دايماً على الحتة اللي بعدها: {{geMACHT}}، {{geSEhen}}.",
+        "حرف {{g}} في الألماني بيتنطق زي الجيم المصري بالظبط («جمل»)، مش جيم معطشة زي الشامي."
+      ],
+      "words": ["gemacht", "gesehen", "gegessen", "gelernt", "gekauft", "geschrieben"]
+    },
+    {
+      "focus": "st / sp",
+      "explain": [
+        "في أول الكلمة أو أول جزء منها، {{st}} بتتنطق «شت» و {{sp}} بتتنطق «شب»: {{verstanden}} = «فِرشتاندن»، {{aufgestanden}}، {{gesprochen}}.",
+        "في نص الكلمة أو آخرها بترجع «ست» عادي: {{gestern}}، {{ist}}، {{du hast}}. فالكلمة {{gestern}} «جِسترن» مش «جِشترن»."
+      ],
+      "words": ["verstanden", "aufgestanden", "gesprochen", "gestern", "ist", "Stunde"]
+    }
+  ],
+  "culture": [
+    "يوم الاتنين الصبح في الشغل حتسمع كتير {{Wie war dein Wochenende?}} أو {{Wie war Ihr Wochenende?}}. دي دردشة خفيفة، مش سؤال عن تفاصيل حياتك. رد بجملة أو اتنين واسأل إنت كمان: {{Gut, ich habe einen Ausflug gemacht. Und Ihr Wochenende?}}",
+    "في الكلام الألمان بيستخدموا {{Perfekt}} تقريباً مع كل الأفعال، ومع {{sein}} و {{haben}} بيقولوا {{war}} و {{hatte}}. أشكال زي {{ich ging}} و {{ich sah}} حتلاقيها في الكتب والأخبار. في امتحان {{A1}} لما تكتب إيميل قصير أو تحكي عن يومك، استخدم {{Perfekt}} و {{war/hatte}} وإنت مطمّن.",
+    "في المستشفيات الألمانية، بعد النبطشية الليلية ({{Nachtdienst}}) بتروّح ترتاح، ومش متوقع منك تكمّل يوم شغل عادي بعدها، لأن القانون بيدّي فترة راحة بين الشيفتات. فلو زميل قالك {{Ich hatte Nachtdienst}}، غالباً حيروّح ينام."
+  ]
+}

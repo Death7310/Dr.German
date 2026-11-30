@@ -1,0 +1,168 @@
+{
+  "id": "med-06",
+  "track": "medical",
+  "level": "MED",
+  "title": { "de": "Anamnese IV: Noxen, Familie, Soziales", "ar": "التاريخ المرضي ٤: العادات والعيلة والحياة الاجتماعية", "en": "History taking IV: habits, family and social history" },
+  "goals": [
+    { "ar": "تسأل عن السجاير والكحول والمخدرات بأدب ومن غير لف ودوران، وتحسب الـ {{Packungsjahre}}." },
+    { "ar": "تاخد تاريخ العيلة: مين عنده إيه، ومين اتوفّى بإيه وهو عنده كام سنة." },
+    { "ar": "تسأل عن الحالة الاجتماعية والشغل والسكن ومين بيساعد المريض في البيت." },
+    { "ar": "تسأل الست عن الدورة والحمل ومنع الحمل بأسلوب صريح ومحترم." }
+  ],
+  "vocab": [
+    { "id": "med-06-v01", "de": "rauchen", "pos": "v", "forms": "er raucht · rauchte · hat geraucht", "ar": "يدخّن / يشرب سجاير", "en": "to smoke", "ex": { "de": "Rauchen Sie?", "ar": "حضرتك بتدخن؟", "en": "Do you smoke?" }, "note": "في المصري بنقول «بيشرب سجاير»، بس في الألماني مستحيل تقول {{trinken}} هنا. الصح: {{Ich rauche}}." },
+    { "id": "med-06-v02", "de": "die Zigarette", "pos": "n", "g": "f", "pl": "die Zigaretten", "ar": "سيجارة", "en": "cigarette", "ex": { "de": "Ich rauche keine Zigaretten mehr.", "ar": "مابقتش أشرب سجاير.", "en": "I don't smoke cigarettes any more." } },
+    { "id": "med-06-v03", "de": "die Schachtel", "pos": "n", "g": "f", "pl": "die Schachteln", "ar": "علبة (سجاير)", "en": "pack, box", "ex": { "de": "Er raucht eine Schachtel am Tag.", "ar": "بيشرب علبة سجاير في اليوم.", "en": "He smokes a pack a day." }, "note": "العلبة في ألمانيا فيها حوالي 20 سيجارة، وعليها بنحسب الـ {{Packungsjahre}}." },
+    { "id": "med-06-v04", "de": "der Alkohol", "pos": "n", "g": "m", "pl": "-", "ar": "كحول / خمرة", "en": "alcohol", "ex": { "de": "Trinken Sie Alkohol?", "ar": "حضرتك بتشرب كحول؟", "en": "Do you drink alcohol?" }, "note": "اسأل كل المرضى من غير ما تفترض الإجابة. في ألمانيا الشرب حاجة عادية ومحدش حيزعل من السؤال." },
+    { "id": "med-06-v05", "de": "das Bier", "pos": "n", "g": "n", "pl": "die Biere", "ar": "بيرة", "en": "beer", "ex": { "de": "Ich trinke abends ein Bier.", "ar": "بشرب بيرة واحدة بالليل.", "en": "I drink a beer in the evening." }, "note": "المرضى بيعدّوا من غير جمع: {{zwei Bier}}، {{drei Bier am Tag}}. الجمع {{Biere}} معناه أنواع بيرة." },
+    { "id": "med-06-v06", "de": "der Wein", "pos": "n", "g": "m", "pl": "die Weine", "ar": "نبيت", "en": "wine", "ex": { "de": "Trinken Sie lieber Bier oder Wein?", "ar": "بتحب تشرب بيرة ولا نبيت أكتر؟", "en": "Do you prefer beer or wine?" } },
+    { "id": "med-06-v07", "de": "das Glas", "pos": "n", "g": "n", "pl": "die Gläser", "ar": "كاس / كوباية", "en": "glass", "ex": { "de": "Wie viele Gläser Wein trinken Sie pro Woche?", "ar": "بتشرب كام كاس نبيت في الأسبوع؟", "en": "How many glasses of wine do you drink per week?" }, "note": "{{ein Glas Wein}} من غير أي حرف جر. اللي بيفكر بالإنجليزي بيقول {{ein Glas von Wein}}، وده غلط." },
+    { "id": "med-06-v08", "de": "die Droge", "pos": "n", "g": "f", "pl": "die Drogen", "ar": "مخدرات", "en": "(illegal) drug", "ex": { "de": "Nehmen Sie Drogen?", "ar": "بتاخد مخدرات؟", "en": "Do you take drugs?" }, "note": "{{Drogen}} = مخدرات بس. الدوا اسمه {{das Medikament}}. لو قلت {{Welche Drogen nehmen Sie?}} وإنت قصدك الأدوية، المريض حيتخض." },
+    { "id": "med-06-v09", "de": "gelegentlich", "pos": "adv", "ar": "من وقت للتاني / ساعات", "en": "occasionally", "ex": { "de": "Ich trinke nur gelegentlich Alkohol.", "ar": "بشرب كحول من وقت للتاني بس.", "en": "I only drink alcohol occasionally." } },
+    { "id": "med-06-v10", "de": "aufhören", "pos": "v", "forms": "er hört auf · hörte auf · hat aufgehört", "ar": "يبطّل", "en": "to stop, quit", "ex": { "de": "Ich habe vor fünf Jahren mit dem Rauchen aufgehört.", "ar": "بطّلت سجاير من خمس سنين.", "en": "I stopped smoking five years ago." }, "note": "التركيبة الثابتة: {{mit dem Rauchen aufhören}}. فعل منفصل: {{Ich höre auf}}، وفي Perfekt بتلزق {{ge}} في النص: {{aufgehört}}." },
+    { "id": "med-06-v11", "de": "die Eltern", "pos": "n", "g": "pl", "ar": "الأب والأم (الوالدين)", "en": "parents", "ex": { "de": "Meine Eltern sind beide gesund.", "ar": "أبويا وأمي الاتنين صحتهم كويسة.", "en": "My parents are both healthy." }, "note": "دايماً جمع. لو عايز واحد بس: {{der Vater}} أو {{die Mutter}}." },
+    { "id": "med-06-v12", "de": "sterben", "pos": "v", "forms": "er stirbt · starb · ist gestorben", "ar": "يموت / يتوفّى", "en": "to die", "ex": { "de": "Mein Vater ist vor zwei Jahren gestorben.", "ar": "أبويا اتوفّى من سنتين.", "en": "My father died two years ago." }, "note": "Perfekt مع {{sein}}: {{ist gestorben}}، مش {{hat gestorben}}." },
+    { "id": "med-06-v13", "de": "die Erbkrankheit", "pos": "n", "g": "f", "pl": "die Erbkrankheiten", "ar": "مرض وراثي", "ar_tech": "مرض وراثي", "en": "hereditary disease", "ex": { "de": "Gibt es in Ihrer Familie Erbkrankheiten?", "ar": "في أمراض وراثية في العيلة؟", "en": "Are there any hereditary diseases in your family?" } },
+    { "id": "med-06-v14", "de": "verheiratet", "pos": "adj", "ar": "متجوز / متجوزة", "en": "married", "ex": { "de": "Ich bin verheiratet und habe zwei Kinder.", "ar": "أنا متجوز وعندي عيلين.", "en": "I am married and have two children." }, "note": "دي خانة {{Familienstand}} في أي استمارة: {{ledig}}، {{verheiratet}}، {{geschieden}}، {{verwitwet}}." },
+    { "id": "med-06-v15", "de": "ledig", "pos": "adj", "ar": "مش متجوز / سنجل", "en": "single, never married", "ex": { "de": "Mein Sohn ist noch ledig.", "ar": "ابني لسه ماتجوزش.", "en": "My son is still single." } },
+    { "id": "med-06-v16", "de": "geschieden", "pos": "adj", "ar": "مطلّق / مطلّقة", "en": "divorced", "ex": { "de": "Ich bin seit drei Jahren geschieden.", "ar": "أنا مطلّقة من تلات سنين.", "en": "I have been divorced for three years." } },
+    { "id": "med-06-v17", "de": "verwitwet", "pos": "adj", "ar": "أرمل / أرملة", "en": "widowed", "ex": { "de": "Meine Mutter ist seit 2019 verwitwet.", "ar": "أمي أرملة من 2019.", "en": "My mother has been widowed since 2019." } },
+    { "id": "med-06-v18", "de": "berufstätig", "pos": "adj", "ar": "بيشتغل / عنده شغل", "en": "employed, working", "ex": { "de": "Sind Sie noch berufstätig?", "ar": "حضرتك لسه بتشتغل؟", "en": "Are you still working?" } },
+    { "id": "med-06-v19", "de": "der Rentner", "pos": "n", "g": "m", "pl": "die Rentner", "ar": "على المعاش", "en": "pensioner, retiree", "ex": { "de": "Ich bin seit zwei Jahren Rentner.", "ar": "أنا على المعاش من سنتين.", "en": "I have been retired for two years." }, "note": "من غير أداة: {{Ich bin Rentner}}، والست: {{Ich bin Rentnerin}}. وممكن كمان: {{Ich bin in Rente}}." },
+    { "id": "med-06-v20", "de": "arbeitslos", "pos": "adj", "ar": "مابيشتغلش / عاطل", "en": "unemployed", "ex": { "de": "Ich bin zurzeit arbeitslos.", "ar": "أنا مابشتغلش دلوقتي.", "en": "I am currently unemployed." } },
+    { "id": "med-06-v21", "de": "allein", "pos": "adv", "ar": "لوحده / لوحدها", "en": "alone", "ex": { "de": "Ich lebe allein.", "ar": "أنا عايش لوحدي.", "en": "I live alone." }, "note": "في الكلام حتسمع كتير {{alleine}}، نفس المعنى." },
+    { "id": "med-06-v22", "de": "die Treppe", "pos": "n", "g": "f", "pl": "die Treppen", "ar": "السلم", "en": "stairs, staircase", "ex": { "de": "Können Sie noch Treppen steigen?", "ar": "لسه بتقدر تطلع السلم؟", "en": "Can you still climb stairs?" } },
+    { "id": "med-06-v23", "de": "der Pflegedienst", "pos": "n", "g": "m", "pl": "die Pflegedienste", "ar": "خدمة التمريض في البيت", "en": "home care service", "ex": { "de": "Ein Pflegedienst kommt jeden Morgen zu mir.", "ar": "خدمة التمريض بتيجيلي كل يوم الصبح.", "en": "A home care service comes to me every morning." }, "note": "في ألمانيا ناس كتير كبار في السن عايشين لوحدهم وبيجيلهم {{Pflegedienst}} يساعدهم في الأدوية والنضافة. اسأل عليه قبل ما المريض يخرج." },
+    { "id": "med-06-v24", "de": "der Stress", "pos": "n", "g": "m", "pl": "-", "ar": "ضغط / توتر", "en": "stress", "ex": { "de": "Ich habe im Moment viel Stress bei der Arbeit.", "ar": "عندي ضغط كبير في الشغل الأيام دي.", "en": "I have a lot of stress at work at the moment." } },
+    { "id": "med-06-v25", "de": "die Impfung", "pos": "n", "g": "f", "pl": "die Impfungen", "ar": "تطعيم", "en": "vaccination", "ex": { "de": "Wann war Ihre letzte Tetanusimpfung?", "ar": "آخر حقنة تيتانوس خدتها إمتى؟", "en": "When was your last tetanus vaccination?" }, "note": "الألمان بيشيلوا {{der Impfpass}}، كتيّب صغير فيه كل التطعيمات. اطلبه من المريض." },
+    { "id": "med-06-v26", "de": "die Regelblutung", "fach": "die Menstruation", "pos": "n", "g": "f", "pl": "die Regelblutungen", "ar": "الدورة (العادة الشهرية)", "ar_tech": "الحيض", "en": "period, menstruation", "ex": { "de": "Kommt Ihre Regelblutung regelmäßig?", "ar": "الدورة بتيجي في ميعادها؟", "en": "Is your period regular?" }, "ex_fach": { "de": "Die letzte Menstruation war vor drei Wochen.", "ar": "آخر دورة كانت من تلات أسابيع." }, "note": "المريضات كمان بيقولوا {{die Periode}} أو {{meine Tage}}، افهمهم لو سمعتهم." },
+    { "id": "med-06-v27", "de": "die Schwangerschaft", "fach": "die Gravidität", "pos": "n", "g": "f", "pl": "die Schwangerschaften", "ar": "الحمل", "ar_tech": "الحمل", "en": "pregnancy", "ex": { "de": "Hatten Sie Probleme in der Schwangerschaft?", "ar": "حصلك مشاكل في الحمل؟", "en": "Did you have problems during pregnancy?" }, "ex_fach": { "de": "Eine Gravidität ist ausgeschlossen.", "ar": "الحمل مستبعد." }, "note": "الصفة: {{schwanger}}. {{Sind Sie schwanger?}} = حضرتك حامل؟" },
+    { "id": "med-06-v28", "de": "die Fehlgeburt", "fach": "der Abort", "pos": "n", "g": "f", "pl": "die Fehlgeburten", "ar": "إجهاض / سقط", "ar_tech": "إجهاض تلقائي", "en": "miscarriage", "ex": { "de": "Ich hatte vor zwei Jahren eine Fehlgeburt.", "ar": "حصلي إجهاض من سنتين.", "en": "I had a miscarriage two years ago." }, "ex_fach": { "de": "Die Patientin hatte bisher zwei Aborte.", "ar": "المريضة حصلها إجهاض مرتين قبل كده." }, "note": "خد بالك: {{die Fehlgeburt}} مؤنث، بس المصطلح {{der Abort}} مذكر." },
+    { "id": "med-06-v29", "de": "die Wechseljahre", "fach": "das Klimakterium", "pos": "n", "g": "pl", "ar": "سن اليأس", "ar_tech": "انقطاع الطمث", "en": "menopause", "ex": { "de": "Ich bin in den Wechseljahren.", "ar": "أنا في سن اليأس.", "en": "I am going through menopause." }, "ex_fach": { "de": "Die Beschwerden haben mit dem Klimakterium begonnen.", "ar": "الأعراض بدأت مع سن اليأس." }, "note": "الكلمة الألمانية معناها «سنين التغيير»، كلمة محايدة ومافيهاش أي إهانة. مع المريضة قول {{Wechseljahre}}، وماتحاولش تترجم «سن اليأس» حرفياً." },
+    { "id": "med-06-v30", "de": "die Verhütung", "fach": "die Kontrazeption", "pos": "n", "g": "f", "pl": "-", "ar": "منع الحمل", "ar_tech": "وسائل منع الحمل", "en": "contraception", "ex": { "de": "Nehmen Sie etwas zur Verhütung?", "ar": "بتاخدي حاجة لمنع الحمل؟", "en": "Do you use anything for contraception?" }, "ex_fach": { "de": "Zur Kontrazeption nimmt die Patientin die Pille.", "ar": "المريضة بتاخد حبوب منع الحمل." }, "note": "{{die Pille}} = حبوب منع الحمل. المريضات ساعات مابيعتبروهاش «دوا»، فاسأل عليها لوحدها." },
+    { "id": "med-06-v31", "de": "die Geburt", "fach": "der Partus", "pos": "n", "g": "f", "pl": "die Geburten", "ar": "الولادة", "ar_tech": "الولادة", "en": "birth, delivery", "ex": { "de": "Die Geburt war normal, ohne Kaiserschnitt.", "ar": "الولادة كانت طبيعي، من غير قيصرية.", "en": "The birth was normal, without a caesarean section." } },
+    { "id": "med-06-v32", "de": "das Packungsjahr", "pos": "n", "g": "n", "pl": "die Packungsjahre", "ar": "باك يير (علبة في اليوم لمدة سنة)", "en": "pack-year", "ex": { "de": "Das sind ungefähr dreißig Packungsjahre.", "ar": "ده حوالي 30 باك يير.", "en": "That is about thirty pack-years." }, "note": "كلمة للزملا والتقرير بس، المريض مايعرفهاش. في الكتابة كمان {{py}}." },
+    { "id": "med-06-v33", "de": "leiden", "pos": "v", "forms": "er leidet · litt · hat gelitten", "ar": "يعاني (من)", "en": "to suffer (from)", "ex": { "de": "Mein Vater leidet an Bluthochdruck.", "ar": "أبويا عنده ضغط عالي.", "en": "My father suffers from high blood pressure." }, "note": "مع المرض: {{leiden an}} + Dativ." },
+    { "id": "med-06-v34", "de": "ungefähr", "pos": "adv", "ar": "تقريباً / حوالي", "en": "approximately, about", "ex": { "de": "Ich trinke ungefähr drei Bier pro Woche.", "ar": "بشرب حوالي تلات بيرة في الأسبوع.", "en": "I drink about three beers a week." } }
+  ],
+  "phrases": [
+    { "id": "med-06-p01", "de": "Ich muss Ihnen jetzt ein paar persönliche Fragen stellen.", "ar": "لازم أسأل حضرتك دلوقتي شوية أسئلة شخصية.", "en": "I now need to ask you a few personal questions." },
+    { "id": "med-06-p02", "de": "Diese Fragen stelle ich allen Patienten.", "ar": "الأسئلة دي بسألها لكل المرضى.", "en": "I ask all patients these questions.", "alt": ["Ich stelle diese Fragen allen Patienten."], "note": "كده المريض يفهم إن ده روتين ومش شك فيه هو بالذات." },
+    { "id": "med-06-p03", "de": "Darf ich Sie fragen, ob Sie rauchen?", "ar": "ممكن أسأل حضرتك بتدخن ولا لأ؟", "en": "May I ask whether you smoke?" },
+    { "id": "med-06-p04", "de": "Wie viele Zigaretten rauchen Sie am Tag?", "ar": "بتشرب كام سيجارة في اليوم؟", "en": "How many cigarettes do you smoke a day?", "alt": ["Wie viele Zigaretten rauchen Sie pro Tag?"] },
+    { "id": "med-06-p05", "de": "Seit wann rauchen Sie?", "ar": "بتدخن من إمتى؟", "en": "Since when have you been smoking?" },
+    { "id": "med-06-p06", "de": "Haben Sie früher geraucht?", "ar": "كنت بتدخن زمان؟", "en": "Did you smoke in the past?" },
+    { "id": "med-06-p07", "de": "Wann haben Sie mit dem Rauchen aufgehört?", "ar": "بطّلت سجاير إمتى؟", "en": "When did you stop smoking?" },
+    { "id": "med-06-p08", "de": "Wie viel Alkohol trinken Sie ungefähr?", "ar": "بتشرب كحول أد إيه تقريباً؟", "en": "Roughly how much alcohol do you drink?", "alt": ["Wie viel Alkohol trinken Sie etwa?"] },
+    { "id": "med-06-p09", "de": "Haben Sie schon einmal Drogen genommen?", "ar": "خدت مخدرات قبل كده؟", "en": "Have you ever taken drugs?" },
+    { "id": "med-06-p10", "de": "Gibt es in Ihrer Familie Erkrankungen wie Herzinfarkt, Krebs oder Zuckerkrankheit?", "ar": "في أمراض في العيلة زي جلطة القلب أو السرطان أو السكر؟", "en": "Are there illnesses in your family such as heart attack, cancer or diabetes?" },
+    { "id": "med-06-p11", "de": "Leben Ihre Eltern noch?", "ar": "والدك ووالدتك لسه عايشين؟", "en": "Are your parents still alive?" },
+    { "id": "med-06-p12", "de": "Woran ist Ihr Vater gestorben?", "ar": "والدك اتوفّى بإيه؟", "en": "What did your father die of?" },
+    { "id": "med-06-p13", "de": "Wie wohnen Sie? Leben Sie allein?", "ar": "حضرتك ساكن إزاي؟ عايش لوحدك؟", "en": "What is your living situation? Do you live alone?" },
+    { "id": "med-06-p14", "de": "Was machen Sie beruflich?", "ar": "حضرتك بتشتغل إيه؟", "en": "What do you do for a living?" },
+    { "id": "med-06-p15", "de": "Brauchen Sie zu Hause Hilfe, zum Beispiel einen Pflegedienst?", "ar": "محتاج حد يساعدك في البيت، زي خدمة تمريض مثلاً؟", "en": "Do you need help at home, for example a home care service?" },
+    { "id": "med-06-p16", "de": "Wann war Ihre letzte Regelblutung?", "ar": "آخر دورة جاتلك إمتى؟", "en": "When was your last period?" },
+    { "id": "med-06-p17", "de": "Könnten Sie schwanger sein?", "ar": "في احتمال تكوني حامل؟", "en": "Could you be pregnant?", "note": "سؤال مهم قبل أي أشعة. اسأله لكل ست في سن الإنجاب، حتى لو شكلها مش متوقعة." },
+    { "id": "med-06-p18", "de": "Wie viele Schwangerschaften und Geburten hatten Sie?", "ar": "حملتي كام مرة وولدتي كام مرة؟", "en": "How many pregnancies and births have you had?" }
+  ],
+  "grammar": [
+    {
+      "id": "med-06-g01",
+      "title": { "de": "Indirekte Fragen: ob, wie viel, wann", "ar": "السؤال غير المباشر بـ ob و wie viel و wann" },
+      "explain": [
+        "السؤال المباشر في موضوع حساس ممكن يطلع ناشف: {{Rauchen Sie?}} الألطف إنك تحطه جوّه جملة تانية: {{Darf ich Sie fragen, ob Sie rauchen?}}",
+        "لو السؤال الأصلي إجابته آه أو لأ (من غير أداة استفهام)، بتحط {{ob}}. لو فيه أداة استفهام زي {{wie viel}} أو {{wann}} أو {{woran}}، هي نفسها بتفتح الجزء التاني.",
+        "في الجزء التاني الفعل المصرّف بيروح آخر الجملة: {{…, ob Sie rauchen}}، {{…, wann Sie aufgehört haben}}. والفعل المنفصل بيرجع كلمة واحدة في الآخر: {{Hören Sie auf?}} بتبقى {{…, ob Sie aufhören}}.",
+        "وقبل {{ob}} أو أداة الاستفهام لازم فصلة."
+      ],
+      "table": { "head": ["direkt", "indirekt"], "rows": [["Rauchen Sie?", "Darf ich fragen, ob Sie rauchen?"], ["Wie viel Alkohol trinken Sie?", "Können Sie mir sagen, wie viel Alkohol Sie trinken?"], ["Wann haben Sie aufgehört?", "Darf ich fragen, wann Sie aufgehört haben?"], ["Wann war Ihre letzte Regelblutung?", "Wissen Sie, wann Ihre letzte Regelblutung war?"]] },
+      "contrast": "في المصري بنقول «لو» للاتنين: «لو تعبت كلمني» و«أسألك لو بتدخن». والإنجليزي نفس الحكاية مع {{if}}. عشان كده ناس كتير بتقول {{wenn}} غلط. في الألماني الشرط {{wenn}}، والسؤال غير المباشر {{ob}} بس. والغلط التاني: إنك تسيب الفعل في مكانه: الصح {{ob Sie rauchen}} مش {{ob rauchen Sie}}.",
+      "examples": [
+        { "de": "Darf ich Sie fragen, ob Sie rauchen?", "ar": "ممكن أسأل حضرتك بتدخن ولا لأ؟", "en": "May I ask whether you smoke?" },
+        { "de": "Können Sie mir sagen, wie viel Alkohol Sie pro Woche trinken?", "ar": "ممكن تقولي بتشرب كحول أد إيه في الأسبوع؟", "en": "Can you tell me how much alcohol you drink per week?" },
+        { "de": "Wissen Sie noch, wann Sie die letzte Impfung bekommen haben?", "ar": "فاكر آخر تطعيم خدته كان إمتى؟", "en": "Do you remember when you had your last vaccination?" }
+      ]
+    },
+    {
+      "id": "med-06-g02",
+      "title": { "de": "sterben an, leiden an + Dativ", "ar": "«اتوفّى بإيه؟» و«عنده إيه؟» بـ an" },
+      "explain": [
+        "في تاريخ العيلة بتسأل: {{Woran ist Ihr Vater gestorben?}} والإجابة: {{Er ist an einem Herzinfarkt gestorben.}}",
+        "{{sterben an}} و {{leiden an}} الاتنين بعدهم Dativ: {{an einem Schlaganfall}} (مذكر)، {{an einer Lungenentzündung}} (مؤنث). وأمراض كتير بتيجي من غير أداة: {{an Krebs}}، {{an Bluthochdruck}}.",
+        "السؤال بيبدأ بـ {{Woran}} (يعني {{an}} + {{was}})، مش {{Was}} لوحدها.",
+        "{{sterben}} بياخد {{sein}} في Perfekt: {{Er ist gestorben}}. والسن بـ {{mit}}: {{Sie ist mit 80 gestorben.}}",
+        "ولو الكلام عن حاجة بتتعبك ومش مرض محدد، الألمان غالباً بيقولوا {{leiden unter}}: {{Ich leide unter Stress.}}"
+      ],
+      "table": { "head": ["", "an + Dativ"], "rows": [["der Herzinfarkt", "an einem Herzinfarkt"], ["der Schlaganfall", "an einem Schlaganfall"], ["die Lungenentzündung", "an einer Lungenentzündung"], ["die Herzschwäche", "an einer Herzschwäche"], ["der Krebs", "an Krebs"]] },
+      "contrast": "الإنجليزي بيقول {{died of}} و {{suffers from}}، فناس كتير بتقول {{von}} أو {{aus}}. ده غلط، في الألماني دايماً {{an}}. وفي المصري بنقول «مات من السكر» أو «اتوفّى بالسرطان»، برضه ماتترجمش «من» لـ {{von}}. وخد بالك إن المريض المصري ساعات يقول «المرض الوحش» بدل السرطان، الألماني بيقول {{Krebs}} على طول.",
+      "examples": [
+        { "de": "Meine Mutter ist an Krebs gestorben.", "ar": "أمي اتوفّت بالسرطان.", "en": "My mother died of cancer." },
+        { "de": "Mein Bruder leidet an einer Herzschwäche.", "ar": "أخويا عنده ضعف في القلب.", "en": "My brother suffers from heart failure." },
+        { "de": "Woran ist Ihr Großvater gestorben?", "ar": "جدك اتوفّى بإيه؟", "en": "What did your grandfather die of?" }
+      ]
+    },
+    {
+      "id": "med-06-g03",
+      "title": { "de": "Sanft fragen: Darf ich fragen …? ungefähr, etwa", "ar": "إزاي تسأل السؤال الحساس بلطف" },
+      "explain": [
+        "الأسئلة عن السجاير والكحول والمخدرات والدورة لازم تتسأل، بس بلطف. ابدأ بجملة تمهيد واحدة: {{Ich muss Ihnen jetzt ein paar persönliche Fragen stellen.}}",
+        "وقول إن ده روتين: {{Diese Fragen stelle ich allen Patienten.}} أو {{Das ist eine Routinefrage.}} كده المريض مايحسش إنك شاكك فيه.",
+        "في الكميات استخدم {{ungefähr}} أو {{etwa}} (= حوالي، تقريباً). المريض بيرد أسهل لما مش مطلوب منه رقم بالظبط: {{Wie viel Alkohol trinken Sie ungefähr?}}",
+        "الاتنين ممكن ييجوا قبل الرقم على طول: {{etwa zehn Zigaretten}}، {{ungefähr drei Bier}}."
+      ],
+      "contrast": "المصري ساعات بيلف ويدور («معلش يعني، مش قصدي…») أو بيتكسف ومايسألش خالص، خصوصاً مع الستات. الممتحن الألماني عايز السؤال صريح وواضح، بس بأدب. وماتقولش {{Entschuldigung}} قبل كل سؤال، جملة تمهيد واحدة كفاية.",
+      "examples": [
+        { "de": "Darf ich fragen, wie viel Sie ungefähr rauchen?", "ar": "ممكن أسأل حضرتك بتدخن أد إيه تقريباً؟", "en": "May I ask roughly how much you smoke?" },
+        { "de": "Ich rauche etwa eine Schachtel am Tag.", "ar": "بشرب حوالي علبة في اليوم.", "en": "I smoke about a pack a day." },
+        { "de": "Das ist eine Routinefrage: Haben Sie schon einmal Drogen genommen?", "ar": "ده سؤال روتيني: خدت مخدرات قبل كده؟", "en": "This is a routine question: have you ever taken drugs?" }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "med-06-d01", "type": "cloze", "g": "med-06-g01", "de": "Darf ich Sie fragen, ___ Sie rauchen?", "answer": ["ob"], "options": ["ob", "wenn", "dass"], "ar": "ممكن أسأل حضرتك بتدخن ولا لأ؟", "why": "سؤال آه/لأ غير مباشر = {{ob}}. {{wenn}} للشرط بس." },
+    { "id": "med-06-d02", "type": "order", "g": "med-06-g01", "tokens": ["Darf", "ich", "fragen,", "wann", "Sie", "aufgehört", "haben?"], "ar": "ممكن أسأل حضرتك بطّلت إمتى؟", "why": "بعد {{wann}} الفعل المصرّف {{haben}} بيروح آخر الجملة." },
+    { "id": "med-06-d03", "type": "choice", "g": "med-06-g01", "q": { "ar": "أنهي جملة صح؟" }, "options": ["Können Sie mir sagen, wie viel Alkohol Sie trinken?", "Können Sie mir sagen, wie viel Alkohol trinken Sie?", "Können Sie mir sagen, ob wie viel Alkohol Sie trinken?"], "answer": 0, "why": "في السؤال غير المباشر الفعل في الآخر، ومافيش {{ob}} لو فيه أداة استفهام." },
+    { "id": "med-06-d04", "type": "translate", "g": "med-06-g01", "ar": "حضرتك عارفة آخر دورة كانت إمتى؟", "answer": ["Wissen Sie, wann Ihre letzte Regelblutung war?", "Wissen Sie, wann Ihre letzte Periode war?", "Wissen Sie, wann Ihre letzte Menstruation war?"], "why": "{{wann}} بتفضل، و {{war}} بتروح الآخر." },
+    { "id": "med-06-d05", "type": "cloze", "g": "med-06-g02", "de": "Mein Vater ist an ___ Herzinfarkt gestorben.", "answer": ["einem"], "options": ["einem", "einen", "einer"], "ar": "أبويا اتوفّى بجلطة في القلب.", "why": "{{an}} هنا بعدها Dativ، و {{der Herzinfarkt}} مذكر: {{einem}}." },
+    { "id": "med-06-d06", "type": "cloze", "g": "med-06-g02", "de": "___ ist Ihre Mutter gestorben?", "answer": ["Woran"], "options": ["Woran", "Was", "Wovon"], "ar": "والدتك اتوفّت بإيه؟", "why": "{{sterben an}}، فالسؤال {{Woran}}." },
+    { "id": "med-06-d07", "type": "choice", "g": "med-06-g02", "q": { "ar": "أنهي جملة صح؟" }, "options": ["Er ist an Krebs gestorben.", "Er hat an Krebs gestorben.", "Er ist von Krebs gestorben."], "answer": 0, "why": "{{sterben}} مع {{sein}}، وحرف الجر {{an}} مش {{von}}." },
+    { "id": "med-06-d08", "type": "translate", "g": "med-06-g02", "ar": "أمي بتعاني من الضغط العالي.", "answer": ["Meine Mutter leidet an Bluthochdruck.", "Meine Mutter leidet an hohem Blutdruck.", "Meine Mutter hat Bluthochdruck."], "why": "{{leiden an}} + Dativ، والمرض هنا من غير أداة." },
+    { "id": "med-06-d09", "type": "cloze", "g": "med-06-g03", "de": "Wie viel Alkohol trinken Sie ___?", "answer": ["ungefähr", "etwa"], "options": ["ungefähr", "genau", "schon"], "ar": "بتشرب كحول أد إيه تقريباً؟", "why": "{{ungefähr}} بيخلّي السؤال ألطف والمريض مش مطلوب منه رقم بالظبط." },
+    { "id": "med-06-d10", "type": "choice", "g": "med-06-g03", "q": { "ar": "عايز تسأل عن المخدرات بلطف. أنسب جملة إيه؟" }, "options": ["Das ist eine Routinefrage: Haben Sie schon einmal Drogen genommen?", "Sie nehmen doch Drogen, oder?", "Warum nehmen Sie Drogen?"], "answer": 0, "why": "قول إنه سؤال روتيني، وماتفترضش الإجابة." },
+    { "id": "med-06-d11", "type": "order", "g": "med-06-g03", "tokens": ["Darf", "ich", "Ihnen", "ein", "paar", "persönliche", "Fragen", "stellen?"], "ar": "ممكن أسأل حضرتك كام سؤال شخصي؟", "why": "{{Darf}} في الأول و {{stellen}} في الآخر." },
+    { "id": "med-06-d12", "type": "translate", "g": "med-06-g03", "ar": "بتشرب حوالي كام سيجارة في اليوم؟", "answer": ["Wie viele Zigaretten rauchen Sie ungefähr am Tag?", "Wie viele Zigaretten rauchen Sie am Tag ungefähr?", "Wie viele Zigaretten rauchen Sie etwa am Tag?", "Wie viele Zigaretten rauchen Sie am Tag etwa?", "Wie viele Zigaretten rauchen Sie ungefähr pro Tag?", "Wie viele Zigaretten rauchen Sie pro Tag ungefähr?", "Ungefähr wie viele Zigaretten rauchen Sie am Tag?"], "why": "{{rauchen}} مش {{trinken}}، و {{ungefähr}} = حوالي." },
+    { "id": "med-06-d13", "type": "choice", "q": { "ar": "المريضة بتقول: «جوزي اتوفّى من خمس سنين». تكتب في خانة الحالة الاجتماعية إيه؟" }, "options": ["verwitwet", "geschieden", "ledig"], "answer": 0, "why": "{{verwitwet}} = أرملة." },
+    { "id": "med-06-d14", "type": "cloze", "de": "Ich habe vor zehn Jahren mit dem Rauchen ___.", "answer": ["aufgehört"], "options": ["aufgehört", "aufgehören", "gehört auf"], "ar": "بطّلت سجاير من عشر سنين.", "why": "فعل منفصل: {{ge}} بتدخل بين {{auf}} و {{hört}}." },
+    { "id": "med-06-d15", "type": "choice", "q": { "ar": "عايز تسأل المريض بياخد أدوية إيه. تقول إيه؟" }, "options": ["Welche Medikamente nehmen Sie?", "Welche Drogen nehmen Sie?", "Welche Drogerie nehmen Sie?"], "answer": 0, "why": "{{Drogen}} = مخدرات بس، مش {{drugs}} بمعنى الأدوية." },
+    { "id": "med-06-d16", "type": "translate", "ar": "أنا على المعاش وعايش لوحدي.", "answer": ["Ich bin Rentner und lebe allein.", "Ich bin Rentnerin und lebe allein.", "Ich bin Rentner und wohne allein.", "Ich bin Rentnerin und wohne allein.", "Ich bin in Rente und lebe allein.", "Ich bin in Rente und wohne allein."], "why": "{{Rentner}} من غير أداة بعد {{bin}}." }
+  ],
+  "dialogue": {
+    "title": { "de": "Auf Station: Sozial- und Familienanamnese", "ar": "على القسم: تاريخ العيلة والحياة الاجتماعية" },
+    "voices": { "A": "m", "P": "f" },
+    "lines": [
+      { "s": "A", "de": "Frau Wagner, ich muss Ihnen jetzt noch ein paar persönliche Fragen stellen. Diese Fragen stelle ich allen Patienten.", "ar": "يا مدام فاجنر، لازم أسأل حضرتك كمان شوية أسئلة شخصية. الأسئلة دي بسألها لكل المرضى." },
+      { "s": "P", "de": "Ja, kein Problem.", "ar": "آه، مافيش مشكلة." },
+      { "s": "A", "de": "Darf ich Sie fragen, ob Sie rauchen?", "ar": "ممكن أسأل حضرتك بتدخني ولا لأ؟" },
+      { "s": "P", "de": "Ja, leider. Ungefähr eine Schachtel am Tag.", "ar": "آه، للأسف. حوالي علبة في اليوم." },
+      { "s": "A", "de": "Seit wann rauchen Sie?", "ar": "بتدخني من إمتى؟" },
+      { "s": "P", "de": "Ich habe mit achtzehn angefangen. Ich habe zweimal versucht aufzuhören, aber es hat nicht geklappt.", "ar": "بدأت وأنا عندي 18 سنة. حاولت أبطّل مرتين، بس ماعرفتش." },
+      { "s": "A", "de": "Und wie viel Alkohol trinken Sie ungefähr?", "ar": "وبتشربي كحول أد إيه تقريباً؟" },
+      { "s": "P", "de": "Am Wochenende ein oder zwei Gläser Wein, unter der Woche nichts.", "ar": "في آخر الأسبوع كاس أو اتنين نبيت، وباقي الأسبوع ولا حاجة." },
+      { "s": "A", "de": "Das ist eine Routinefrage: Haben Sie schon einmal Drogen genommen?", "ar": "ده سؤال روتيني: خدتي مخدرات قبل كده؟" },
+      { "s": "P", "de": "Nein, nie.", "ar": "لأ، خالص." },
+      { "s": "A", "de": "Gibt es in Ihrer Familie Erkrankungen wie Herzinfarkt, Schlaganfall oder Krebs?", "ar": "في حد في العيلة عنده أمراض زي جلطة القلب أو جلطة المخ أو السرطان؟" },
+      { "s": "P", "de": "Mein Vater ist mit 58 an einem Herzinfarkt gestorben. Meine Mutter lebt noch, sie leidet an Bluthochdruck.", "ar": "أبويا اتوفّى بجلطة في القلب وهو عنده 58 سنة. أمي لسه عايشة، وعندها ضغط عالي." },
+      { "s": "A", "de": "Das tut mir leid. Wie wohnen Sie? Leben Sie allein?", "ar": "الله يرحمه. حضرتك ساكنة إزاي؟ عايشة لوحدك؟" },
+      { "s": "P", "de": "Nein, ich bin verheiratet und wohne mit meinem Mann im dritten Stock. Einen Aufzug gibt es nicht.", "ar": "لأ، أنا متجوزة وساكنة مع جوزي في الدور التالت. ومافيش أسانسير." },
+      { "s": "A", "de": "Sind Sie berufstätig?", "ar": "حضرتك بتشتغلي؟" },
+      { "s": "P", "de": "Ja, ich arbeite als Verkäuferin. Im Moment habe ich viel Stress.", "ar": "آه، بشتغل بيّاعة. والأيام دي عندي ضغط كتير." },
+      { "s": "A", "de": "Darf ich noch fragen, wann Ihre letzte Regelblutung war?", "ar": "ممكن أسأل كمان آخر دورة جاتلك كانت إمتى؟" },
+      { "s": "P", "de": "Vor ungefähr einem Jahr. Ich bin in den Wechseljahren.", "ar": "من حوالي سنة. أنا في سن اليأس." }
+    ]
+  },
+  "culture": [
+    "في ألمانيا الأسئلة عن السجاير والكحول والمخدرات والدورة والحمل جزء عادي من التاريخ المرضي، والممتحن في الـ {{FSP}} مستني إنك تسألها كلها. ماتسيبهاش عشان مكسوف: جملة تمهيد واحدة، وبعدها سؤال صريح ومؤدب. والست بتجاوب عن نفسها، مش جوزها ولا حد من العيلة.",
+    "الـ {{Packungsjahre}} = عدد العلب في اليوم × عدد سنين التدخين، والعلبة = 20 سيجارة. مثلاً: علبة ونص في اليوم لمدة 20 سنة = 30 {{Packungsjahre}}. في التقرير بتكتب مثلاً: {{Nikotinabusus, ca. 30 py}}. ولو المريض بطّل، اكتب من إمتى: {{Ex-Raucher seit 2015}}.",
+    "في التقرير الألماني الجزء ده متقسّم: {{Noxen}} (السجاير والكحول والمخدرات)، {{Familienanamnese}} (أمراض العيلة)، و {{Sozialanamnese}} (الشغل، الحالة الاجتماعية، السكن: فيه سلم؟ فيه أسانسير؟ مين بيساعده؟). الجزء الاجتماعي ده مهم أوي قبل خروج مريض كبير في السن."
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "id": "a1-02",
+  "track": "general",
+  "level": "A1",
+  "title": { "de": "Zahlen, Alter, Beruf", "ar": "الأرقام والسن والشغل", "en": "Numbers, age, occupation" },
+  "goals": [
+    { "ar": "تعد من 0 لـ 100 وتقول رقم تليفونك وعنوانك." },
+    { "ar": "تقول سنك وشغلتك ومتجوز ولا لأ، وتسأل حد عن الحاجات دي." },
+    { "ar": "تصرّف أي فعل عادي مع كل الضماير، ومعاهم {{wir}} و {{ihr}} و {{sie}}، وتستخدم {{haben}}." },
+    { "ar": "تتهجّى اسمك وتسأل وتجاوب أسئلة آه ولأ." }
+  ],
+  "vocab": [
+    { "id": "a1-02-v01", "de": "null", "pos": "num", "ar": "صفر", "en": "zero", "ex": { "de": "Ich habe null Zeit.", "ar": "أنا ماعنديش وقت خالص.", "en": "I have zero time." } },
+    { "id": "a1-02-v02", "de": "eins", "pos": "num", "ar": "واحد", "en": "one", "ex": { "de": "Eins, zwei, drei – los!", "ar": "واحد، اتنين، تلاتة – يلا!", "en": "One, two, three – go!" }, "note": "لما تعد بتقول {{eins}}، لكن جوه رقم أكبر بتبقى {{ein}}: {{einundzwanzig}}." },
+    { "id": "a1-02-v03", "de": "zwei", "pos": "num", "ar": "اتنين", "en": "two", "ex": { "de": "Ich spreche zwei Sprachen.", "ar": "أنا بتكلم لغتين.", "en": "I speak two languages." }, "note": "في التليفون كتير بيقولوا {{zwo}} عشان ماتتلخبطش مع {{drei}}." },
+    { "id": "a1-02-v04", "de": "drei", "pos": "num", "ar": "تلاتة", "en": "three", "ex": { "de": "Sie hat drei Kinder.", "ar": "هي عندها تلات ولاد.", "en": "She has three children." } },
+    { "id": "a1-02-v05", "de": "vier", "pos": "num", "ar": "أربعة", "en": "four", "ex": { "de": "Mein Sohn ist vier.", "ar": "ابني عنده أربع سنين.", "en": "My son is four." }, "note": "الـ {{v}} هنا بتتنطق «ف»: «فير»." },
+    { "id": "a1-02-v06", "de": "fünf", "pos": "num", "ar": "خمسة", "en": "five", "ex": { "de": "Das macht fünf Euro.", "ar": "الحساب خمسة يورو.", "en": "That comes to five euros." } },
+    { "id": "a1-02-v07", "de": "sechs", "pos": "num", "ar": "ستة", "en": "six", "ex": { "de": "Wir haben sechs Patienten.", "ar": "عندنا ست عيانين.", "en": "We have six patients." }, "note": "{{chs}} هنا بتتنطق «كس»، والـ {{s}} اللي في الأول زاي: «زِكس»." },
+    { "id": "a1-02-v08", "de": "sieben", "pos": "num", "ar": "سبعة", "en": "seven", "ex": { "de": "Die Woche hat sieben Tage.", "ar": "الأسبوع فيه سبع أيام.", "en": "The week has seven days." } },
+    { "id": "a1-02-v09", "de": "acht", "pos": "num", "ar": "تمانية", "en": "eight", "ex": { "de": "Ich arbeite acht Stunden.", "ar": "أنا بشتغل تمن ساعات.", "en": "I work eight hours." } },
+    { "id": "a1-02-v10", "de": "neun", "pos": "num", "ar": "تسعة", "en": "nine", "ex": { "de": "Sie ist neun Jahre alt.", "ar": "هي عندها تسع سنين.", "en": "She is nine years old." }, "note": "ماتخلطش: {{neun}} = تسعة، و {{nein}} = لأ." },
+    { "id": "a1-02-v11", "de": "zehn", "pos": "num", "ar": "عشرة", "en": "ten", "ex": { "de": "Zehn Euro, bitte.", "ar": "عشرة يورو، لو سمحت.", "en": "Ten euros, please." } },
+    { "id": "a1-02-v12", "de": "elf", "pos": "num", "ar": "حداشر", "en": "eleven", "ex": { "de": "Herr Weber ist in Zimmer elf.", "ar": "أستاذ فيبر في أوضة 11.", "en": "Mr Weber is in room eleven." } },
+    { "id": "a1-02-v13", "de": "zwölf", "pos": "num", "ar": "اتناشر", "en": "twelve", "ex": { "de": "Wir arbeiten zwölf Stunden.", "ar": "إحنا بنشتغل 12 ساعة.", "en": "We work twelve hours." } },
+    { "id": "a1-02-v14", "de": "zwanzig", "pos": "num", "ar": "عشرين", "en": "twenty", "ex": { "de": "Sie ist zwanzig Jahre alt.", "ar": "هي عندها عشرين سنة.", "en": "She is twenty years old." } },
+    { "id": "a1-02-v15", "de": "hundert", "pos": "num", "ar": "مية", "en": "hundred", "ex": { "de": "Das kostet hundert Euro.", "ar": "ده بمية يورو.", "en": "That costs a hundred euros." }, "note": "ممكن تقول {{hundert}} أو {{einhundert}}، الاتنين صح." },
+    { "id": "a1-02-v16", "de": "das Jahr", "pos": "n", "g": "n", "pl": "die Jahre", "ar": "سنة", "en": "year", "ex": { "de": "Das Jahr hat zwölf Monate.", "ar": "السنة فيها 12 شهر.", "en": "The year has twelve months." }, "note": "مع السن بنقول {{Jahre}} بالجمع: {{Ich bin dreißig Jahre alt}}. وممكن تشيلها: {{Ich bin dreißig}}." },
+    { "id": "a1-02-v17", "de": "alt", "pos": "adj", "ar": "عنده ... سنة / قديم", "en": "old", "ex": { "de": "Wie alt ist er?", "ar": "هو عنده كام سنة؟", "en": "How old is he?" }, "note": "السؤال عن السن: {{Wie alt …?}} بالحرف «قد إيه كبير؟». ولوحدها {{alt}} معناها قديم أو كبير في السن." },
+    { "id": "a1-02-v18", "de": "der Beruf", "pos": "n", "g": "m", "pl": "die Berufe", "ar": "مهنة / شغلانة", "en": "occupation, profession", "ex": { "de": "Mein Beruf? Ich bin Ingenieur.", "ar": "شغلتي؟ أنا مهندس.", "en": "My job? I am an engineer." } },
+    { "id": "a1-02-v19", "de": "der Lehrer", "pos": "n", "g": "m", "pl": "die Lehrer", "ar": "مدرّس", "en": "teacher (male)", "ex": { "de": "Mein Vater ist Lehrer.", "ar": "أبويا مدرّس.", "en": "My father is a teacher." } },
+    { "id": "a1-02-v20", "de": "die Lehrerin", "pos": "n", "g": "f", "pl": "die Lehrerinnen", "ar": "مدرّسة", "en": "teacher (female)", "ex": { "de": "Sie ist Lehrerin in Kairo.", "ar": "هي مدرّسة في القاهرة.", "en": "She is a teacher in Cairo." }, "note": "عشان تعمل الوظيفة للست زوّد {{-in}}: من {{Lehrer}} لـ {{Lehrerin}}، والجمع {{-innen}}. نفس الحكاية مع {{Arzt}} و {{Ärztin}}." },
+    { "id": "a1-02-v21", "de": "der Ingenieur", "pos": "n", "g": "m", "pl": "die Ingenieure", "ar": "مهندس", "en": "engineer (male)", "ex": { "de": "Ahmed ist Ingenieur.", "ar": "أحمد مهندس.", "en": "Ahmed is an engineer." }, "note": "المهندسة: {{die Ingenieurin}}. الكلمة أصلها فرنساوي: الـ {{g}} زي الجيم الشامي (ژ)، و {{eu}} هنا قريبة من {{ö}}." },
+    { "id": "a1-02-v22", "de": "der Student", "pos": "n", "g": "m", "pl": "die Studenten", "ar": "طالب (في الجامعة)", "en": "student (male)", "ex": { "de": "Ich bin Student in Berlin.", "ar": "أنا طالب في برلين.", "en": "I am a student in Berlin." }, "note": "الطالبة: {{die Studentin}}. {{Student}} للجامعة بس؛ تلميذ المدرسة اسمه {{Schüler}}." },
+    { "id": "a1-02-v23", "de": "der Krankenpfleger", "pos": "n", "g": "m", "pl": "die Krankenpfleger", "ar": "ممرض", "en": "nurse (male)", "ex": { "de": "Er ist Krankenpfleger in der Klinik.", "ar": "هو ممرض في المستشفى.", "en": "He is a nurse at the hospital." }, "note": "الممرضة: {{die Krankenpflegerin}}. الاسم الرسمي الجديد للمهنة: {{Pflegefachmann}} و {{Pflegefachfrau}}." },
+    { "id": "a1-02-v24", "de": "der Apotheker", "pos": "n", "g": "m", "pl": "die Apotheker", "ar": "صيدلي", "en": "pharmacist (male)", "ex": { "de": "Mein Bruder ist Apotheker.", "ar": "أخويا صيدلي.", "en": "My brother is a pharmacist." }, "note": "الصيدلانية: {{die Apothekerin}}. والصيدلية نفسها: {{die Apotheke}}." },
+    { "id": "a1-02-v25", "de": "arbeiten", "pos": "v", "forms": "ich arbeite, du arbeitest, er arbeitet", "ar": "يشتغل", "en": "to work", "ex": { "de": "Ich arbeite in Hamburg.", "ar": "أنا بشتغل في هامبورج.", "en": "I work in Hamburg." }, "note": "الجذر بينتهي بـ {{t}}، فبنزوّد {{e}} عشان النطق: {{du arbeitest}}، {{er arbeitet}}." },
+    { "id": "a1-02-v26", "de": "studieren", "pos": "v", "forms": "ich studiere, du studierst, er studiert", "ar": "يدرس (في الجامعة)", "en": "to study (at university)", "ex": { "de": "Sie studiert Medizin.", "ar": "هي بتدرس طب.", "en": "She studies medicine." }, "note": "للجامعة بس. في كورس اللغة بتقول {{Ich lerne Deutsch}}، مش {{Ich studiere Deutsch}}." },
+    { "id": "a1-02-v27", "de": "machen", "pos": "v", "forms": "ich mache, du machst, er macht", "ar": "يعمل", "en": "to do, to make", "ex": { "de": "Was machst du?", "ar": "إنت بتعمل إيه؟", "en": "What are you doing?" }, "note": "{{Was machst du?}} ممكن تبقى «بتعمل إيه دلوقتي؟» أو «بتشتغل إيه؟» حسب الموقف." },
+    { "id": "a1-02-v28", "de": "haben", "pos": "v", "forms": "ich habe, du hast, er hat", "ar": "عنده", "en": "to have", "ex": { "de": "Hast du Zeit?", "ar": "إنت فاضي؟", "en": "Do you have time?" }, "note": "خد بالك: {{du hast}} و {{er hat}} من غير {{b}}." },
+    { "id": "a1-02-v29", "de": "buchstabieren", "pos": "v", "forms": "ich buchstabiere, du buchstabierst, er buchstabiert", "ar": "يتهجّى", "en": "to spell", "ex": { "de": "Ich buchstabiere: O, M, A, R.", "ar": "بتهجّى: {{O, M, A, R}}.", "en": "I'll spell it: O, M, A, R." }, "note": "أسامي الحروف غير الإنجليزي: {{E}} «إيه»، {{I}} «إي»، {{J}} «يوت»، {{V}} «فاو»، {{W}} «ڤيه». ولحرفين زي بعض قول {{Doppel-S}}." },
+    { "id": "a1-02-v30", "de": "die Telefonnummer", "pos": "n", "g": "f", "pl": "die Telefonnummern", "ar": "رقم التليفون", "en": "phone number", "ex": { "de": "Die Telefonnummer ist null, zwei, eins, eins.", "ar": "رقم التليفون صفر، اتنين، واحد، واحد.", "en": "The phone number is zero, two, one, one." }, "note": "كلمة مركّبة: {{Telefon}} + {{Nummer}}. الكلمة المركّبة بتاخد أداة آخر جزء فيها: {{die Nummer}}، يبقى {{die Telefonnummer}}." },
+    { "id": "a1-02-v31", "de": "die E-Mail", "pos": "n", "g": "f", "pl": "die E-Mails", "ar": "إيميل", "en": "e-mail", "ex": { "de": "Ich schreibe eine E-Mail.", "ar": "أنا بكتب إيميل.", "en": "I am writing an e-mail." } },
+    { "id": "a1-02-v32", "de": "die Adresse", "pos": "n", "g": "f", "pl": "die Adressen", "ar": "عنوان", "en": "address", "ex": { "de": "Die Adresse ist Lindenstraße zwölf.", "ar": "العنوان شارع ليندن رقم 12.", "en": "The address is Lindenstraße 12." }, "note": "بـ {{d}} واحدة و {{ss}} اتنين، عكس الإنجليزي {{address}}." },
+    { "id": "a1-02-v33", "de": "verheiratet", "pos": "adj", "ar": "متجوز / متجوزة", "en": "married", "ex": { "de": "Ich bin verheiratet.", "ar": "أنا متجوز.", "en": "I am married." }, "note": "مع {{sein}}، زي كل الصفات: {{Ich bin verheiratet}}." },
+    { "id": "a1-02-v34", "de": "ledig", "pos": "adj", "ar": "مش متجوز / أعزب", "en": "single, unmarried", "ex": { "de": "Er ist ledig.", "ar": "هو مش متجوز.", "en": "He is single." }, "note": "دي الكلمة الرسمية اللي في الاستمارات. في الكلام العادي ممكن تسمع {{Single}}." },
+    { "id": "a1-02-v35", "de": "was", "pos": "pron", "ar": "إيه", "en": "what", "ex": { "de": "Was ist das?", "ar": "إيه ده؟", "en": "What is that?" }, "note": "{{was}} = إيه، و {{wer}} = مين. اللي بيفكر بالإنجليزي بيلخبط {{wer}} مع {{where}}؛ فين بالألماني {{wo}}." }
+  ],
+  "phrases": [
+    { "id": "a1-02-p01", "de": "Wie alt sind Sie?", "ar": "حضرتك عندك كام سنة؟", "en": "How old are you? (formal)" },
+    { "id": "a1-02-p02", "de": "Wie alt bist du?", "ar": "إنت عندك كام سنة؟", "en": "How old are you? (informal)" },
+    { "id": "a1-02-p03", "de": "Ich bin dreißig Jahre alt.", "ar": "أنا عندي 30 سنة.", "en": "I am thirty years old.", "note": "السن بـ {{sein}}، مش {{haben}}." },
+    { "id": "a1-02-p04", "de": "Was sind Sie von Beruf?", "ar": "حضرتك بتشتغل إيه؟", "en": "What do you do for a living?" },
+    { "id": "a1-02-p05", "de": "Ich arbeite als Arzt.", "ar": "أنا شغال دكتور.", "en": "I work as a doctor.", "note": "{{als}} = «كـ». وبعدها الوظيفة من غير {{ein}}." },
+    { "id": "a1-02-p06", "de": "Wie ist Ihre Telefonnummer?", "ar": "رقم تليفون حضرتك كام؟", "en": "What is your phone number?", "note": "الألماني بيسأل عن الرقم والعنوان بـ {{wie}}، مش بـ {{was}}." },
+    { "id": "a1-02-p07", "de": "Wie ist Ihre Adresse?", "ar": "عنوان حضرتك إيه؟", "en": "What is your address?" },
+    { "id": "a1-02-p08", "de": "Wie ist Ihre E-Mail-Adresse?", "ar": "إيميل حضرتك إيه؟", "en": "What is your e-mail address?" },
+    { "id": "a1-02-p09", "de": "Buchstabieren Sie bitte.", "ar": "ممكن حضرتك تتهجّاه؟", "en": "Please spell it." },
+    { "id": "a1-02-p10", "de": "Noch einmal, bitte.", "ar": "تاني، لو سمحت.", "en": "Once more, please." },
+    { "id": "a1-02-p11", "de": "Langsam, bitte.", "ar": "بالراحة، لو سمحت.", "en": "Slowly, please." },
+    { "id": "a1-02-p12", "de": "Sind Sie verheiratet?", "ar": "حضرتك متجوز؟", "en": "Are you married?" },
+    { "id": "a1-02-p13", "de": "Nein, ich bin nicht verheiratet.", "ar": "لأ، أنا مش متجوز.", "en": "No, I am not married.", "note": "{{nicht}} = مش. و {{nein}} = لأ، وبتيجي في أول الجواب بس." },
+    { "id": "a1-02-p14", "de": "Ich habe eine Frage.", "ar": "عندي سؤال.", "en": "I have a question." },
+    { "id": "a1-02-p15", "de": "Haben Sie Zeit?", "ar": "حضرتك فاضي؟", "en": "Do you have time?" },
+    { "id": "a1-02-p16", "de": "Das ist richtig.", "ar": "ده صح.", "en": "That is correct." }
+  ],
+  "grammar": [
+    {
+      "id": "a1-02-g01",
+      "title": { "de": "Präsens: alle Personen", "ar": "المضارع مع كل الضماير" },
+      "explain": [
+        "في الوحدة اللي فاتت اتعلمت {{ich}} و {{du}} و {{er/sie}} و {{Sie}}. دلوقتي الجمع: {{wir}} = إحنا، {{ihr}} = إنتوا، {{sie}} = هما.",
+        "القاعدة: شيل {{-en}} من آخر المصدر وحط النهاية بتاعة الضمير. أسهل حاجة: {{wir}} و {{sie}} و {{Sie}} نفس شكل المصدر بالظبط: {{wir wohnen}}، {{sie wohnen}}.",
+        "{{ihr}} نهايته {{-t}} زي {{er}}: {{er wohnt}}، {{ihr wohnt}}.",
+        "لو الجذر بينتهي بـ {{t}} أو {{d}} زي {{arbeiten}}، بنزوّد {{e}} عشان تعرف تنطقها: {{du arbeitest}}، {{er arbeitet}}، {{ihr arbeitet}}.",
+        "المضارع الألماني معناه «بيعمل» و«بيعمل دلوقتي» الاتنين، زي المصري بالظبط. مافيش حاجة زي {{-ing}} بتاعة الإنجليزي."
+      ],
+      "table": { "head": ["Pronomen", "wohnen", "arbeiten", "studieren"], "rows": [["ich", "wohne", "arbeite", "studiere"], ["du", "wohnst", "arbeitest", "studierst"], ["er / sie / es", "wohnt", "arbeitet", "studiert"], ["wir", "wohnen", "arbeiten", "studieren"], ["ihr", "wohnt", "arbeitet", "studiert"], ["sie / Sie", "wohnen", "arbeiten", "studieren"]] },
+      "contrast": "اللي بيفكر بالإنجليزي بيقول {{Ich bin arbeite}} زي {{I am working}}، أو بيسيب الفعل من غير نهاية: {{wir arbeit}}. في الألماني كل ضمير ليه نهاية، ومافيش فعل مساعد قبل الفعل. وخد بالك من {{sie}} بحرف صغير: مع {{-t}} يبقى «هي» ({{sie wohnt}})، ومع {{-en}} يبقى «هما» ({{sie wohnen}}). آخر الفعل هو اللي بيفرّق.",
+      "examples": [
+        { "de": "Wir wohnen in Köln.", "ar": "إحنا ساكنين في كولونيا.", "en": "We live in Cologne." },
+        { "de": "Arbeitet ihr in Berlin?", "ar": "إنتوا بتشتغلوا في برلين؟", "en": "Do you (all) work in Berlin?" },
+        { "de": "Sie studieren Medizin.", "ar": "هما بيدرسوا طب.", "en": "They study medicine." },
+        { "de": "Er arbeitet in Hamburg.", "ar": "هو بيشتغل في هامبورج.", "en": "He works in Hamburg." }
+      ]
+    },
+    {
+      "id": "a1-02-g02",
+      "title": { "de": "haben und Ja/Nein-Fragen", "ar": "فعل «عنده» وأسئلة آه ولأ" },
+      "explain": [
+        "{{haben}} معناه «عنده». في المصري «عندي» مش فعل، لكن في الألماني ده فعل عادي بيتصرّف مع كل ضمير. وشكله شاذ شوية مع {{du}} و {{er}}: {{du hast}}، {{er hat}} من غير {{b}}.",
+        "سؤال آه ولأ: الفعل في الأول وبعده الضمير: {{Haben Sie Zeit?}} {{Sind Sie verheiratet?}} {{Arbeitest du hier?}} والصوت بيطلع لفوق في آخر السؤال.",
+        "الجواب بيبدأ بـ {{Ja}} أو {{Nein}}، وبعدها جملة كاملة والفعل في المكان التاني: {{Ja, ich habe Zeit.}}",
+        "عشان تنفي استخدم {{nicht}} = مش: {{Ich bin nicht verheiratet.}} {{Ich wohne nicht in Berlin.}} النفي بالتفصيل حتاخده في الوحدة الرابعة."
+      ],
+      "table": { "head": ["Pronomen", "haben"], "rows": [["ich", "habe"], ["du", "hast"], ["er / sie / es", "hat"], ["wir", "haben"], ["ihr", "habt"], ["sie / Sie", "haben"]] },
+      "contrast": "أشهر غلطة عند المصريين: السن. إحنا بنقول «عندي 30 سنة»، فبيطلع {{Ich habe dreißig Jahre}}، وده غلط. الألماني بيقول السن بـ {{sein}} و {{alt}}: {{Ich bin dreißig Jahre alt}}، زي الإنجليزي {{I am thirty years old}}. وفي سؤال آه ولأ مافيش كلمة زي {{do}} في الإنجليزي: الفعل نفسه بييجي الأول.",
+      "examples": [
+        { "de": "Ich habe eine Frage.", "ar": "عندي سؤال.", "en": "I have a question." },
+        { "de": "Hast du Zeit?", "ar": "إنت فاضي؟", "en": "Do you have time?" },
+        { "de": "Er hat Fieber.", "ar": "هو عنده سخونية.", "en": "He has a fever." },
+        { "de": "Sind Sie verheiratet? – Nein, ich bin ledig.", "ar": "حضرتك متجوز؟ – لأ، أنا مش متجوز.", "en": "Are you married? – No, I am single." }
+      ]
+    },
+    {
+      "id": "a1-02-g03",
+      "title": { "de": "Zahlen von 13 bis 100", "ar": "الأرقام من 13 لـ 100" },
+      "explain": [
+        "من 13 لـ 19: الرقم وبعده {{zehn}}: {{dreizehn}}، {{vierzehn}}، {{fünfzehn}}. خد بالك من اتنين: {{sechzehn}} من غير {{s}}، و {{siebzehn}} من غير {{en}}.",
+        "العشرات بتنتهي بـ {{-zig}}: {{zwanzig}}، {{vierzig}}، {{fünfzig}}. إلا 30 بـ {{ß}}: {{dreißig}}. ونفس الحذف هنا كمان: {{sechzig}}، {{siebzig}}.",
+        "خبر حلو: من 21 لـ 99 الألماني بيقول الآحاد الأول زي المصري بالظبط. «واحد وعشرين» = {{einundzwanzig}}، «خمسة وتلاتين» = {{fünfunddreißig}}. والرقم كله بيتكتب كلمة واحدة.",
+        "{{eins}} بتبقى {{ein}} جوه الرقم: {{einundzwanzig}} مش {{einsundzwanzig}}. و 100 = {{hundert}} أو {{einhundert}}."
+      ],
+      "table": { "head": ["Zahl", "Zehner", "Beispiel"], "rows": [["20", "zwanzig", "21 einundzwanzig"], ["30", "dreißig", "32 zweiunddreißig"], ["40", "vierzig", "43 dreiundvierzig"], ["50", "fünfzig", "54 vierundfünfzig"], ["60", "sechzig", "65 fünfundsechzig"], ["70", "siebzig", "76 sechsundsiebzig"], ["80", "achtzig", "87 siebenundachtzig"], ["90", "neunzig", "98 achtundneunzig"]] },
+      "contrast": "اللي بيفكر بالإنجليزي بيقول {{zwanzigeins}} زي {{twenty-one}}، وده غلط. فكّر بالمصري: الآحاد الأول. بس خد بالك وانت بتكتب: لما تسمع {{sechsundvierzig}} بتسمع الـ 6 الأول، فاستنى لآخر الكلمة قبل ما تكتب. ده مهم أوي في أرقام التليفون والجرعات.",
+      "examples": [
+        { "de": "Ich bin dreiundvierzig Jahre alt.", "ar": "أنا عندي 43 سنة.", "en": "I am forty-three years old." },
+        { "de": "Sie ist siebenundzwanzig.", "ar": "هي عندها 27 سنة.", "en": "She is twenty-seven." },
+        { "de": "Das kostet fünfundneunzig Euro.", "ar": "ده بـ 95 يورو.", "en": "That costs ninety-five euros." },
+        { "de": "Zimmer sechzehn, bitte.", "ar": "أوضة 16، لو سمحت.", "en": "Room sixteen, please." }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "a1-02-d01", "type": "cloze", "g": "a1-02-g01", "de": "Wir ___ in Berlin.", "answer": ["wohnen"], "options": ["wohnen", "wohnt", "wohnst"], "ar": "إحنا ساكنين في برلين.", "why": "مع {{wir}} الفعل نفس شكل المصدر." },
+    { "id": "a1-02-d02", "type": "cloze", "g": "a1-02-g01", "de": "Ihr ___ Medizin.", "answer": ["studiert"], "options": ["studiert", "studieren", "studierst"], "ar": "إنتوا بتدرسوا طب.", "why": "{{ihr}} نهايته {{-t}} زي {{er}}." },
+    { "id": "a1-02-d03", "type": "cloze", "g": "a1-02-g01", "de": "Er ___ in Köln.", "answer": ["arbeitet"], "options": ["arbeitet", "arbeit", "arbeiten"], "ar": "هو بيشتغل في كولونيا.", "why": "الجذر {{arbeit-}} بينتهي بـ {{t}}، فبنزوّد {{e}}: {{arbeitet}}." },
+    { "id": "a1-02-d04", "type": "order", "g": "a1-02-g01", "tokens": ["Wir", "arbeiten", "in", "Berlin."], "ar": "إحنا بنشتغل في برلين.", "why": "الفعل في المكان التاني، ومع {{wir}} زي المصدر." },
+    { "id": "a1-02-d05", "type": "translate", "g": "a1-02-g01", "ar": "هما ساكنين في ميونخ.", "answer": ["Sie wohnen in München."], "why": "«هما» = {{sie}}، والفعل بـ {{-en}}." },
+    { "id": "a1-02-d06", "type": "cloze", "g": "a1-02-g02", "de": "Ich ___ eine Frage.", "answer": ["habe"], "options": ["habe", "hast", "hat"], "ar": "عندي سؤال.", "why": "مع {{ich}}: {{habe}}." },
+    { "id": "a1-02-d07", "type": "cloze", "g": "a1-02-g02", "de": "___ du Zeit?", "answer": ["Hast"], "options": ["Hast", "Hat", "Habt"], "ar": "إنت فاضي؟", "why": "مع {{du}}: {{hast}}، والفعل الأول عشان سؤال آه ولأ." },
+    { "id": "a1-02-d08", "type": "cloze", "g": "a1-02-g02", "de": "Er ___ Fieber.", "answer": ["hat"], "options": ["hat", "habt", "hast"], "ar": "هو عنده سخونية.", "why": "مع {{er}}: {{hat}} من غير {{b}}." },
+    { "id": "a1-02-d09", "type": "choice", "g": "a1-02-g02", "q": { "ar": "عايز تقول للممرضة «أنا عندي 30 سنة». تقول إيه؟" }, "options": ["Ich bin dreißig Jahre alt.", "Ich habe dreißig Jahre.", "Ich habe dreißig Jahre alt."], "answer": 0, "why": "السن بـ {{sein}} و {{alt}}، مش {{haben}}." },
+    { "id": "a1-02-d10", "type": "translate", "g": "a1-02-g02", "ar": "حضرتك متجوز؟", "answer": ["Sind Sie verheiratet?"], "why": "سؤال آه ولأ: الفعل الأول، وبعده {{Sie}}." },
+    { "id": "a1-02-d11", "type": "cloze", "g": "a1-02-g02", "de": "Nein, ich bin ___ verheiratet.", "answer": ["nicht"], "options": ["nicht", "nein", "ja"], "ar": "لأ، أنا مش متجوز.", "why": "«مش» = {{nicht}}. {{nein}} في أول الجواب بس." },
+    { "id": "a1-02-d12", "type": "choice", "g": "a1-02-g03", "q": { "ar": "إزاي تقول 25 بالألماني؟" }, "options": ["fünfundzwanzig", "zwanzigfünf", "zweiundfünfzig"], "answer": 0, "why": "الآحاد الأول زي «خمسة وعشرين»." },
+    { "id": "a1-02-d13", "type": "cloze", "g": "a1-02-g03", "de": "Ich bin ___ Jahre alt.", "answer": ["vierunddreißig"], "options": ["vierunddreißig", "dreiundvierzig", "vierzigdrei"], "ar": "أنا عندي 34 سنة.", "why": "«أربعة وتلاتين»: {{vier}} + {{und}} + {{dreißig}}." },
+    { "id": "a1-02-d14", "type": "choice", "g": "a1-02-g03", "q": { "ar": "{{siebzehn}} يعني كام؟" }, "options": ["17", "70", "71"], "answer": 0, "why": "{{-zehn}} = من 13 لـ 19، و {{-zig}} = العشرات." },
+    { "id": "a1-02-d15", "type": "order", "g": "a1-02-g03", "tokens": ["Sie", "ist", "einundzwanzig", "Jahre", "alt."], "ar": "هي عندها 21 سنة.", "why": "{{einundzwanzig}} كلمة واحدة، و {{eins}} بتبقى {{ein}}." },
+    { "id": "a1-02-d16", "type": "translate", "ar": "أنا عندي 32 سنة.", "answer": ["Ich bin zweiunddreißig Jahre alt.", "Ich bin 32 Jahre alt.", "Ich bin zweiunddreißig.", "Ich bin 32."], "why": "السن بـ {{sein}}، والرقم الآحاد الأول." },
+    { "id": "a1-02-d17", "type": "translate", "ar": "هي طالبة في برلين.", "answer": ["Sie ist Studentin in Berlin.", "Sie studiert in Berlin."], "why": "الطالبة {{Studentin}}، ومن غير {{eine}} قبل الوظيفة." },
+    { "id": "a1-02-d18", "type": "choice", "q": { "ar": "إزاي تسأل مريض كبير عن سنّه؟" }, "options": ["Wie alt sind Sie?", "Wie alt bist du?", "Wie alt haben Sie?"], "answer": 0, "why": "مع المريض {{Sie}}، والسن بـ {{sein}}." }
+  ],
+  "dialogue": {
+    "title": { "de": "Im Personalbüro", "ar": "في شئون العاملين" },
+    "voices": { "S": "f", "H": "m" },
+    "lines": [
+      { "s": "S", "de": "Guten Tag, Herr Hassan! Hassan – wie buchstabiert man das?", "ar": "نهارك سعيد يا أستاذ حسن! «حسن» بيتهجّى إزاي؟" },
+      { "s": "H", "de": "H, A, Doppel-S, A, N.", "ar": "{{H}}، {{A}}، {{S}} مرتين، {{A}}، {{N}}." },
+      { "s": "S", "de": "Danke. Wie alt sind Sie?", "ar": "شكراً. حضرتك عندك كام سنة؟" },
+      { "s": "H", "de": "Ich bin vierunddreißig Jahre alt.", "ar": "عندي 34 سنة." },
+      { "s": "S", "de": "Sind Sie verheiratet?", "ar": "حضرتك متجوز؟" },
+      { "s": "H", "de": "Ja. Meine Frau ist Apothekerin.", "ar": "أيوه. مراتي صيدلانية." },
+      { "s": "S", "de": "Arbeitet sie auch hier in Köln?", "ar": "وهي بتشتغل هنا في كولونيا برضه؟" },
+      { "s": "H", "de": "Nein, noch nicht. Sie lernt Deutsch.", "ar": "لأ، لسه. هي بتتعلم ألماني." },
+      { "s": "S", "de": "Wie ist Ihre Telefonnummer?", "ar": "رقم تليفون حضرتك كام؟" },
+      { "s": "H", "de": "Null, eins, sieben, sechs, drei, acht, zwei, neun, eins, null.", "ar": "صفر، واحد، سبعة، ستة، تلاتة، تمانية، اتنين، تسعة، واحد، صفر." },
+      { "s": "S", "de": "Langsam, bitte. Noch einmal!", "ar": "بالراحة، لو سمحت. تاني!" },
+      { "s": "H", "de": "Null, eins, sieben, sechs – drei, acht, zwo, neun, eins, null.", "ar": "صفر، واحد، سبعة، ستة – تلاتة، تمانية، اتنين، تسعة، واحد، صفر." },
+      { "s": "S", "de": "Danke. Und Ihre Adresse?", "ar": "شكراً. وعنوان حضرتك؟" },
+      { "s": "H", "de": "Lindenstraße zwölf, hier in Köln.", "ar": "شارع ليندن رقم 12، هنا في كولونيا." },
+      { "s": "S", "de": "Super, das ist alles. Danke, Herr Hassan!", "ar": "تمام، كده خلاص. شكراً يا أستاذ حسن!" },
+      { "s": "H", "de": "Bitte schön. Auf Wiedersehen!", "ar": "العفو. مع السلامة!" }
+    ]
+  },
+  "pron": [
+    {
+      "focus": "z",
+      "explain": [
+        "حرف {{z}} في الألماني مش زاي: بيتنطق «تس» مع بعض في نفس واحد: {{zwei}}، {{zehn}}، {{zwölf}}، {{zwanzig}}.",
+        "الزاي العربي بتيجي من {{s}} قبل حرف متحرك: {{sieben}}، {{sechs}}. يعني الألماني عكس اللي متوقعه."
+      ],
+      "pairs": [["zehn", "sehen"], ["Zoo", "so"]],
+      "words": ["zwei", "zehn", "zwölf", "zwanzig", "sieben", "sechzig"]
+    },
+    {
+      "focus": "eu / äu",
+      "explain": [
+        "{{eu}} و {{äu}} بيتنطقوا «أوي»، زي {{oy}} في الإنجليزي {{boy}}: {{neun}}، {{Deutsch}}، {{heute}}.",
+        "ماتقراهاش «إيو» زي الإنجليزي. حتى {{Euro}} بتتنطق «أويرو» مش «يورو»."
+      ],
+      "pairs": [["neun", "nein"], ["heute", "Haut"]],
+      "words": ["neun", "neunzehn", "Deutsch", "heute", "Euro", "Häuser"]
+    },
+    {
+      "focus": "-ig",
+      "explain": [
+        "في آخر الكلمة {{-ig}} بتتنطق زي آخر {{ich}}، مش «إج»: {{zwanzig}}، {{dreißig}}، {{ledig}}.",
+        "في جنوب ألمانيا والنمسا حتسمع «إك» في الآخر. الاتنين مفهومين، بس في الامتحان اتكلم بصوت {{ich}}."
+      ],
+      "words": ["zwanzig", "dreißig", "vierzig", "sechzig", "ledig"]
+    }
+  ],
+  "culture": [
+    "في التليفون الألمان كتير بيقولوا {{zwo}} بدل {{zwei}} عشان ماتتلخبطش مع {{drei}}. وأرقام الموبايل بتبدأ بـ {{015}} أو {{016}} أو {{017}}، والناس بتقراها رقم رقم أو اتنين اتنين.",
+    "في امتحان {{Goethe A1}} في أول جزء من الكلام بتعرّف نفسك بكلمات مكتوبة على ورقة: {{Name}}، {{Alter}}، {{Land}}، {{Wohnort}}، {{Sprachen}}، {{Beruf}}، {{Hobby}}. وبعدها ممكن الممتحن يطلب منك تتهجّى اسمك أو تقول رقم تليفونك. جهّز الجمل دي من دلوقتي.",
+    "السؤال عن السن أو الجواز مع حد لسه عارفه يعتبر خصوصي في ألمانيا، فماتبدأش بيه الكلام. لكن في الاستمارات عادي جداً: {{Familienstand: ledig / verheiratet}}."
+  ]
+}

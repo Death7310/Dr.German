@@ -1,0 +1,1257 @@
+{
+  "id": "a1-03",
+  "track": "general",
+  "level": "A1",
+  "title": {
+    "de": "Meine Familie",
+    "ar": "عيلتي",
+    "en": "My family"
+  },
+  "goals": [
+    {
+      "ar": "تعرّف حد على عيلتك وتقول ده مين ودي مين."
+    },
+    {
+      "ar": "تسأل وتجاوب عن الإخوات والولاد والحالة الاجتماعية."
+    },
+    {
+      "ar": "تستخدم {{der/die/das}} و {{ein/kein}} و {{mein/dein/Ihr}} صح."
+    },
+    {
+      "ar": "تعرف جمع كلمات العيلة وتتعوّد تحفظ كل اسم بأداته وجمعه."
+    }
+  ],
+  "vocab": [
+    {
+      "id": "a1-03-v01",
+      "de": "die Familie",
+      "pos": "n",
+      "g": "f",
+      "pl": "die Familien",
+      "ar": "عيلة",
+      "en": "family",
+      "ex": {
+        "de": "Meine Familie ist groß.",
+        "ar": "عيلتي كبيرة.",
+        "en": "My family is big."
+      }
+    },
+    {
+      "id": "a1-03-v02",
+      "de": "der Vater",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Väter",
+      "ar": "أب (بابا)",
+      "en": "father",
+      "ex": {
+        "de": "Mein Vater ist Arzt.",
+        "ar": "بابا دكتور.",
+        "en": "My father is a doctor."
+      },
+      "note": "في الكلام مع العيلة بيقولوا {{Papa}}."
+    },
+    {
+      "id": "a1-03-v03",
+      "de": "die Mutter",
+      "pos": "n",
+      "g": "f",
+      "pl": "die Mütter",
+      "ar": "أم (ماما)",
+      "en": "mother",
+      "ex": {
+        "de": "Meine Mutter ist sehr nett.",
+        "ar": "ماما ذوق أوي.",
+        "en": "My mother is very nice."
+      },
+      "note": "في الكلام مع العيلة بيقولوا {{Mama}}."
+    },
+    {
+      "id": "a1-03-v04",
+      "de": "die Eltern",
+      "pos": "n",
+      "g": "pl",
+      "ar": "الوالدين (بابا وماما)",
+      "en": "parents",
+      "ex": {
+        "de": "Meine Eltern leben in Kairo.",
+        "ar": "أهلي عايشين في القاهرة.",
+        "en": "My parents live in Cairo."
+      },
+      "note": "جمع بس، مالهاش مفرد. ومعناها الأب والأم بس، مش العيلة كلها زي «أهلي» في المصري."
+    },
+    {
+      "id": "a1-03-v05",
+      "de": "der Bruder",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Brüder",
+      "ar": "أخ",
+      "en": "brother",
+      "ex": {
+        "de": "Mein Bruder heißt Karim.",
+        "ar": "أخويا اسمه كريم.",
+        "en": "My brother is called Karim."
+      }
+    },
+    {
+      "id": "a1-03-v06",
+      "de": "die Schwester",
+      "pos": "n",
+      "g": "f",
+      "pl": "die Schwestern",
+      "ar": "أخت",
+      "en": "sister",
+      "ex": {
+        "de": "Meine Schwester wohnt in Alexandria.",
+        "ar": "أختي ساكنة في إسكندرية.",
+        "en": "My sister lives in Alexandria."
+      },
+      "note": "في المستشفى المرضى الكبار لسه بينادوا الممرضة {{Schwester}}. إنت كدكتور قول {{Pflegekraft}} أو اسمها."
+    },
+    {
+      "id": "a1-03-v07",
+      "de": "die Geschwister",
+      "pos": "n",
+      "g": "pl",
+      "ar": "إخوات (ولاد وبنات)",
+      "en": "siblings",
+      "ex": {
+        "de": "Hast du Geschwister?",
+        "ar": "عندك إخوات؟",
+        "en": "Do you have siblings?"
+      },
+      "note": "كلمة واحدة للإخوات الولاد والبنات مع بعض، وجمع بس."
+    },
+    {
+      "id": "a1-03-v08",
+      "de": "der Sohn",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Söhne",
+      "ar": "ابن",
+      "en": "son",
+      "ex": {
+        "de": "Das ist mein Sohn Ali.",
+        "ar": "ده ابني علي.",
+        "en": "This is my son Ali."
+      }
+    },
+    {
+      "id": "a1-03-v09",
+      "de": "die Tochter",
+      "pos": "n",
+      "g": "f",
+      "pl": "die Töchter",
+      "ar": "بنت (ابنة)",
+      "en": "daughter",
+      "ex": {
+        "de": "Meine Tochter ist fünf Jahre alt.",
+        "ar": "بنتي عندها 5 سنين.",
+        "en": "My daughter is five years old."
+      }
+    },
+    {
+      "id": "a1-03-v10",
+      "de": "das Kind",
+      "pos": "n",
+      "g": "n",
+      "pl": "die Kinder",
+      "ar": "طفل / عيّل",
+      "en": "child",
+      "ex": {
+        "de": "Wir haben zwei Kinder.",
+        "ar": "إحنا عندنا طفلين.",
+        "en": "We have two children."
+      },
+      "note": "{{das Kind}} محايد، سواء ولد أو بنت."
+    },
+    {
+      "id": "a1-03-v11",
+      "de": "das Baby",
+      "pos": "n",
+      "g": "n",
+      "pl": "die Babys",
+      "ar": "بيبي (طفل رضيع)",
+      "en": "baby",
+      "ex": {
+        "de": "Das Baby heißt Mia.",
+        "ar": "البيبي اسمها ميا.",
+        "en": "The baby is called Mia."
+      }
+    },
+    {
+      "id": "a1-03-v12",
+      "de": "das Mädchen",
+      "pos": "n",
+      "g": "n",
+      "pl": "die Mädchen",
+      "ar": "بنت (صغيرة)",
+      "en": "girl",
+      "ex": {
+        "de": "Das Mädchen ist acht Jahre alt.",
+        "ar": "البنت عندها 8 سنين.",
+        "en": "The girl is eight years old."
+      },
+      "note": "محايد عشان آخرها {{-chen}}. أي كلمة بتخلص بـ {{-chen}} بتاخد {{das}}."
+    },
+    {
+      "id": "a1-03-v13",
+      "de": "der Junge",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Jungen",
+      "ar": "ولد",
+      "en": "boy",
+      "ex": {
+        "de": "Der Junge ist zehn Jahre alt.",
+        "ar": "الولد عنده 10 سنين.",
+        "en": "The boy is ten years old."
+      },
+      "note": "في الكلام حتسمع الجمع {{Jungs}} كمان."
+    },
+    {
+      "id": "a1-03-v14",
+      "de": "der Mann",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Männer",
+      "ar": "جوز (زوج) / راجل",
+      "en": "husband / man",
+      "ex": {
+        "de": "Mein Mann ist auch Arzt.",
+        "ar": "جوزي دكتور برضه.",
+        "en": "My husband is a doctor too."
+      },
+      "note": "{{Mann}} لوحدها يعني راجل، ومع {{mein}} أو {{Ihr}} يعني جوز."
+    },
+    {
+      "id": "a1-03-v15",
+      "de": "die Ehefrau",
+      "pos": "n",
+      "g": "f",
+      "pl": "die Ehefrauen",
+      "ar": "زوجة (مرات)",
+      "en": "wife",
+      "ex": {
+        "de": "Das ist meine Ehefrau Mona.",
+        "ar": "دي مراتي منى.",
+        "en": "This is my wife Mona."
+      },
+      "note": "{{Ehefrau}} رسمية شوية. في الكلام العادي بيقولوا {{meine Frau}} = مراتي."
+    },
+    {
+      "id": "a1-03-v16",
+      "de": "der Großvater",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Großväter",
+      "ar": "جد",
+      "en": "grandfather",
+      "ex": {
+        "de": "Mein Großvater ist sehr alt.",
+        "ar": "جدي كبير في السن أوي.",
+        "en": "My grandfather is very old."
+      },
+      "note": "في الكلام: {{Opa}}."
+    },
+    {
+      "id": "a1-03-v17",
+      "de": "die Großmutter",
+      "pos": "n",
+      "g": "f",
+      "pl": "die Großmütter",
+      "ar": "جدة (تيتة)",
+      "en": "grandmother",
+      "ex": {
+        "de": "Meine Großmutter ist 80 Jahre alt.",
+        "ar": "تيتة عندها 80 سنة.",
+        "en": "My grandmother is 80 years old."
+      },
+      "note": "في الكلام: {{Oma}}."
+    },
+    {
+      "id": "a1-03-v18",
+      "de": "der Onkel",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Onkel",
+      "ar": "عم / خال",
+      "en": "uncle",
+      "ex": {
+        "de": "Mein Onkel wohnt in Berlin.",
+        "ar": "عمي ساكن في برلين.",
+        "en": "My uncle lives in Berlin."
+      },
+      "note": "كلمة واحدة للعم والخال."
+    },
+    {
+      "id": "a1-03-v19",
+      "de": "die Tante",
+      "pos": "n",
+      "g": "f",
+      "pl": "die Tanten",
+      "ar": "عمة / خالة",
+      "en": "aunt",
+      "ex": {
+        "de": "Meine Tante ist Ärztin.",
+        "ar": "خالتي دكتورة.",
+        "en": "My aunt is a doctor."
+      },
+      "note": "كلمة واحدة للعمة والخالة."
+    },
+    {
+      "id": "a1-03-v20",
+      "de": "der Freund",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Freunde",
+      "ar": "صاحب",
+      "en": "friend (male)",
+      "ex": {
+        "de": "Das ist Jonas, ein Freund aus Berlin.",
+        "ar": "ده يوناس، واحد صاحبي من برلين.",
+        "en": "This is Jonas, a friend from Berlin."
+      },
+      "note": "خد بالك: {{mein Freund}} من بنت غالباً معناها حبيبها. للصاحب العادي قول {{ein Freund}}."
+    },
+    {
+      "id": "a1-03-v21",
+      "de": "die Freundin",
+      "pos": "n",
+      "g": "f",
+      "pl": "die Freundinnen",
+      "ar": "صاحبة",
+      "en": "friend (female)",
+      "ex": {
+        "de": "Sara ist eine Freundin aus Kairo.",
+        "ar": "سارة واحدة صاحبتي من القاهرة.",
+        "en": "Sara is a friend from Cairo."
+      },
+      "note": "نفس الحكاية: {{meine Freundin}} من راجل غالباً معناها حبيبته."
+    },
+    {
+      "id": "a1-03-v22",
+      "de": "das Foto",
+      "pos": "n",
+      "g": "n",
+      "pl": "die Fotos",
+      "ar": "صورة",
+      "en": "photo",
+      "ex": {
+        "de": "Das Foto ist sehr schön.",
+        "ar": "الصورة حلوة أوي.",
+        "en": "The photo is very nice."
+      },
+      "note": "«صورة» مؤنثة في العربي، بس {{das Foto}} محايد."
+    },
+    {
+      "id": "a1-03-v23",
+      "de": "groß",
+      "pos": "adj",
+      "ar": "كبير / طويل",
+      "en": "big / tall",
+      "ex": {
+        "de": "Mein Bruder ist sehr groß.",
+        "ar": "أخويا طويل أوي.",
+        "en": "My brother is very tall."
+      },
+      "note": "مع الناس {{groß}} معناها طويل. ولاحظ الـ {{ß}}."
+    },
+    {
+      "id": "a1-03-v24",
+      "de": "klein",
+      "pos": "adj",
+      "ar": "صغير / قصير",
+      "en": "small / short",
+      "ex": {
+        "de": "Das Kind ist sehr klein.",
+        "ar": "الطفل صغير أوي.",
+        "en": "The child is very small."
+      }
+    },
+    {
+      "id": "a1-03-v25",
+      "de": "jung",
+      "pos": "adj",
+      "ar": "صغير في السن / شاب",
+      "en": "young",
+      "ex": {
+        "de": "Meine Mutter ist noch jung.",
+        "ar": "ماما لسه صغيرة في السن.",
+        "en": "My mother is still young."
+      }
+    },
+    {
+      "id": "a1-03-v26",
+      "de": "nett",
+      "pos": "adj",
+      "ar": "لطيف / ذوق",
+      "en": "nice / kind",
+      "ex": {
+        "de": "Deine Familie ist sehr nett.",
+        "ar": "عيلتك ذوق أوي.",
+        "en": "Your family is very nice."
+      }
+    },
+    {
+      "id": "a1-03-v28",
+      "de": "das",
+      "pos": "pron",
+      "ar": "ده / دي / دول (للإشارة)",
+      "en": "this / that",
+      "ex": {
+        "de": "Das ist meine Tochter.",
+        "ar": "دي بنتي.",
+        "en": "This is my daughter."
+      },
+      "note": "مابتتغيرش: {{Das ist mein Vater}}، {{Das ist meine Mutter}}، {{Das sind meine Eltern}}."
+    },
+    {
+      "id": "a1-03-v29",
+      "de": "hier",
+      "pos": "adv",
+      "ar": "هنا",
+      "en": "here",
+      "ex": {
+        "de": "Hier wohnen meine Eltern.",
+        "ar": "أهلي ساكنين هنا.",
+        "en": "My parents live here."
+      }
+    },
+    {
+      "id": "a1-03-v30",
+      "de": "dort",
+      "pos": "adv",
+      "ar": "هناك",
+      "en": "there",
+      "ex": {
+        "de": "Mein Bruder lebt dort.",
+        "ar": "أخويا عايش هناك.",
+        "en": "My brother lives there."
+      }
+    },
+    {
+      "id": "a1-03-v31",
+      "de": "leben",
+      "pos": "v",
+      "forms": "ich lebe, du lebst, er lebt",
+      "ar": "يعيش",
+      "en": "to live",
+      "ex": {
+        "de": "Meine Familie lebt in Ägypten.",
+        "ar": "عيلتي عايشة في مصر.",
+        "en": "My family lives in Egypt."
+      },
+      "note": "{{wohnen}} = ساكن في مكان أو عنوان. {{leben}} = عايش في بلد، أو لسه عايش."
+    },
+    {
+      "id": "a1-03-v32",
+      "de": "lieben",
+      "pos": "v",
+      "forms": "ich liebe, du liebst, er liebt",
+      "ar": "يحب",
+      "en": "to love",
+      "ex": {
+        "de": "Ich liebe meine Familie.",
+        "ar": "أنا بحب عيلتي.",
+        "en": "I love my family."
+      },
+      "note": "كلمة قوية، للناس اللي بتحبهم بجد."
+    },
+    {
+      "id": "a1-03-v33",
+      "de": "noch",
+      "pos": "adv",
+      "ar": "لسه",
+      "en": "still",
+      "ex": {
+        "de": "Mein Großvater lebt noch.",
+        "ar": "جدي لسه عايش.",
+        "en": "My grandfather is still alive."
+      }
+    },
+    {
+      "id": "a1-03-v34",
+      "de": "schon",
+      "pos": "adv",
+      "ar": "خلاص / بالفعل",
+      "en": "already",
+      "ex": {
+        "de": "Meine Tochter ist schon verheiratet.",
+        "ar": "بنتي اتجوزت خلاص.",
+        "en": "My daughter is already married."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-03-p01",
+      "de": "Das ist meine Familie.",
+      "ar": "دي عيلتي.",
+      "en": "This is my family."
+    },
+    {
+      "id": "a1-03-p02",
+      "de": "Das sind meine Eltern.",
+      "ar": "دول أهلي (بابا وماما).",
+      "en": "These are my parents."
+    },
+    {
+      "id": "a1-03-p03",
+      "de": "Das ist meine Frau.",
+      "ar": "دي مراتي.",
+      "en": "This is my wife."
+    },
+    {
+      "id": "a1-03-p04",
+      "de": "Das ist mein Mann.",
+      "ar": "ده جوزي.",
+      "en": "This is my husband."
+    },
+    {
+      "id": "a1-03-p05",
+      "de": "Wer ist das?",
+      "ar": "مين ده؟ / مين دي؟",
+      "en": "Who is that?"
+    },
+    {
+      "id": "a1-03-p06",
+      "de": "Haben Sie Kinder?",
+      "ar": "حضرتك عندك ولاد؟",
+      "en": "Do you have children?"
+    },
+    {
+      "id": "a1-03-p07",
+      "de": "Ja, ich habe zwei Kinder.",
+      "ar": "أيوه، عندي طفلين.",
+      "en": "Yes, I have two children."
+    },
+    {
+      "id": "a1-03-p08",
+      "de": "Nein, ich habe keine Kinder.",
+      "ar": "لأ، ماعنديش ولاد.",
+      "en": "No, I don't have any children."
+    },
+    {
+      "id": "a1-03-p09",
+      "de": "Hast du Geschwister?",
+      "ar": "عندك إخوات؟",
+      "en": "Do you have siblings?"
+    },
+    {
+      "id": "a1-03-p10",
+      "de": "Ich habe eine Schwester und einen Bruder.",
+      "ar": "عندي أخت وأخ.",
+      "en": "I have a sister and a brother.",
+      "note": "مع {{haben}} المذكر بيبقى {{einen}}. حنشرح ده في الوحدة 4؛ احفظ الجملة كده دلوقتي."
+    },
+    {
+      "id": "a1-03-p11",
+      "de": "Ich bin Einzelkind.",
+      "ar": "أنا ماعنديش إخوات (وحيد).",
+      "en": "I am an only child.",
+      "alt": [
+        "Ich bin ein Einzelkind."
+      ]
+    },
+    {
+      "id": "a1-03-p12",
+      "de": "Ich bin verheiratet.",
+      "ar": "أنا متجوز.",
+      "en": "I am married."
+    },
+    {
+      "id": "a1-03-p13",
+      "de": "Ich bin ledig.",
+      "ar": "أنا مش متجوز (سنجل).",
+      "en": "I am single.",
+      "note": "الكلمة دي حتلاقيها في كل الاستمارات."
+    },
+    {
+      "id": "a1-03-p14",
+      "de": "Wie alt ist Ihre Tochter?",
+      "ar": "بنت حضرتك عندها كام سنة؟",
+      "en": "How old is your daughter?"
+    },
+    {
+      "id": "a1-03-p15",
+      "de": "Wie heißt dein Bruder?",
+      "ar": "أخوك اسمه إيه؟",
+      "en": "What is your brother's name?"
+    },
+    {
+      "id": "a1-03-p16",
+      "de": "Ihre Familie ist sehr nett.",
+      "ar": "عيلة حضرتك ذوق أوي.",
+      "en": "Your family is very nice."
+    },
+    {
+      "id": "a1-03-p17",
+      "de": "Wie geht es Ihrer Familie?",
+      "ar": "العيلة عاملة إيه؟ (لحضرتك)",
+      "en": "How is your family?",
+      "note": "احفظها جملة جاهزة: {{Ihrer}} هنا شكل حناخده بعدين."
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-03-g01",
+      "title": {
+        "de": "der, die, das – ein, kein",
+        "ar": "أدوات التعريف والتنكير والنفي"
+      },
+      "explain": [
+        "كل اسم في الألماني ليه نوع من تلاتة: مذكر {{der}}، مؤنث {{die}}، أو محايد {{das}}. وفي الجمع الأداة دايماً {{die}}.",
+        "النوع ده ماتقدرش تاخده من العربي. «بنت» مؤنثة عندنا، بس {{das Mädchen}} محايد. «طفل» مذكر، بس {{das Kind}} محايد. و«صورة» مؤنثة، بس {{das Foto}} محايد. عشان كده احفظ كل اسم بأداته: مش {{Kind}}، لأ {{das Kind}}.",
+        "{{ein}} و {{eine}} زي «واحد/واحدة»: {{ein Vater}}، {{eine Mutter}}، {{ein Kind}}. المذكر والمحايد {{ein}}، المؤنث {{eine}}. وفي الجمع مافيش {{ein}} خالص: {{Kinder}} بس.",
+        "النفي قبل الاسم بـ {{kein}} أو {{keine}}، بنفس نهاية {{ein}}: {{Er ist kein Arzt}}. وفي الجمع {{keine}}: {{Ich habe keine Kinder}}. ماتقولش {{nicht ein}}.",
+        "لما بتشاور وتعرّف حد، {{das}} ثابتة مهما كان النوع: {{Das ist mein Vater}}، {{Das ist meine Mutter}}. وللجمع بس الفعل بيتغير: {{Das sind meine Eltern}}."
+      ],
+      "table": {
+        "head": [
+          "",
+          "maskulin",
+          "feminin",
+          "neutral",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "bestimmt",
+            "der Vater",
+            "die Mutter",
+            "das Kind",
+            "die Kinder"
+          ],
+          [
+            "unbestimmt",
+            "ein Vater",
+            "eine Mutter",
+            "ein Kind",
+            "Kinder"
+          ],
+          [
+            "negativ",
+            "kein Vater",
+            "keine Mutter",
+            "kein Kind",
+            "keine Kinder"
+          ]
+        ]
+      },
+      "contrast": "غلطتين مشهورتين عند المصريين: الأولى إنك تاخد النوع من العربي، فتقول {{die Mädchen}} للبنت الواحدة أو {{die Foto}} عشان «صورة» مؤنثة. التانية إنك تغيّر {{das}} زي ما بنغيّر ده ودي، فتقول {{Die ist meine Mutter}}. الصح {{Das ist meine Mutter}}. واللي بيفكر بالإنجليزي بيرمي الأداة خالص، لأن الإنجليزي فيه {{the}} واحدة لكل حاجة.",
+      "examples": [
+        {
+          "de": "Das Kind ist klein.",
+          "ar": "الطفل صغير.",
+          "en": "The child is small."
+        },
+        {
+          "de": "Das ist eine Freundin aus Kairo.",
+          "ar": "دي واحدة صاحبتي من القاهرة.",
+          "en": "This is a friend from Cairo."
+        },
+        {
+          "de": "Er ist kein Arzt.",
+          "ar": "هو مش دكتور.",
+          "en": "He is not a doctor."
+        },
+        {
+          "de": "Ich habe keine Geschwister.",
+          "ar": "ماعنديش إخوات.",
+          "en": "I don't have any siblings."
+        }
+      ]
+    },
+    {
+      "id": "a1-03-g02",
+      "title": {
+        "de": "mein, dein, Ihr, sein, ihr",
+        "ar": "الملكية: بتاعي وبتاعك وبتاعه"
+      },
+      "explain": [
+        "في المصري الملكية حرف في آخر الكلمة: أبويا، أبوك، أبوه، أبوها. في الألماني كلمة لوحدها قبل الاسم: {{mein Vater}}، {{dein Vater}}، {{sein Vater}}، {{ihr Vater}}.",
+        "{{mein}} = بتاعي، {{dein}} = بتاعك (إنت أو إنتي)، {{Ihr}} بحرف كبير = بتاع حضرتك، {{sein}} = بتاعه، {{ihr}} بحرف صغير = بتاعها.",
+        "النهاية بتمشي زي {{ein}} بالظبط وبتتبع الاسم: مع المذكر والمحايد من غير نهاية ({{mein Sohn}}، {{mein Kind}})، ومع المؤنث والجمع بنزوّد {{-e}} ({{meine Tochter}}، {{meine Eltern}}).",
+        "يعني اسأل نفسك سؤالين: مين صاحب الحاجة؟ ده بيحدد {{sein}} ولا {{ihr}}. والاسم نوعه إيه؟ ده بيحدد فيه {{-e}} ولا لأ. أمه = {{seine Mutter}}، أبوها = {{ihr Vater}}."
+      ],
+      "table": {
+        "head": [
+          "",
+          "der Vater",
+          "die Mutter",
+          "das Kind",
+          "die Eltern"
+        ],
+        "rows": [
+          [
+            "ich",
+            "mein Vater",
+            "meine Mutter",
+            "mein Kind",
+            "meine Eltern"
+          ],
+          [
+            "du",
+            "dein Vater",
+            "deine Mutter",
+            "dein Kind",
+            "deine Eltern"
+          ],
+          [
+            "er",
+            "sein Vater",
+            "seine Mutter",
+            "sein Kind",
+            "seine Eltern"
+          ],
+          [
+            "sie",
+            "ihr Vater",
+            "ihre Mutter",
+            "ihr Kind",
+            "ihre Eltern"
+          ],
+          [
+            "Sie",
+            "Ihr Vater",
+            "Ihre Mutter",
+            "Ihr Kind",
+            "Ihre Eltern"
+          ]
+        ]
+      },
+      "contrast": "اللي بيفكر بالعربي ساعات بيخلّي النهاية تتبع اللي بيتكلم: الست تقول {{meine Vater}} والراجل يقول {{mein Mutter}}، والاتنين غلط. النهاية بتتبع الاسم بس: {{mein Vater}} و {{meine Mutter}} للكل. واللي بيفكر بالإنجليزي فاكر إنها زي {{my}} مابتتغيرش، فبينسى الـ {{-e}}. وخد بالك: {{sein}} هنا معناها «بتاعه»، مش الفعل «يكون».",
+      "examples": [
+        {
+          "de": "Mein Sohn heißt Ali.",
+          "ar": "ابني اسمه علي.",
+          "en": "My son is called Ali."
+        },
+        {
+          "de": "Wie heißt deine Tochter?",
+          "ar": "بنتك اسمها إيه؟",
+          "en": "What is your daughter's name?"
+        },
+        {
+          "de": "Ist das Ihr Mann?",
+          "ar": "ده جوز حضرتك؟",
+          "en": "Is that your husband?"
+        },
+        {
+          "de": "Lina und ihr Bruder sind hier.",
+          "ar": "لينا وأخوها هنا.",
+          "en": "Lina and her brother are here."
+        },
+        {
+          "de": "Ali liebt seine Mutter.",
+          "ar": "علي بيحب مامته.",
+          "en": "Ali loves his mother."
+        }
+      ]
+    },
+    {
+      "id": "a1-03-g03",
+      "title": {
+        "de": "Plural",
+        "ar": "الجمع"
+      },
+      "explain": [
+        "الجمع في الألماني مش قاعدة واحدة زي {{-s}} في الإنجليزي. فيه كذا شكل، وأحسن حل إنك تحفظ الجمع مع كل اسم من أول يوم: {{das Kind, die Kinder}}.",
+        "الخبر الحلو: أداة الجمع دايماً {{die}}، مهما كان نوع الكلمة: {{der Sohn}} ← {{die Söhne}}، {{das Kind}} ← {{die Kinder}}.",
+        "علامات بتساعد: أغلب المؤنث بياخد {{-n}} أو {{-en}} ({{die Schwestern}}، {{die Tanten}})، واللي بيخلص بـ {{-in}} بياخد {{-innen}} ({{die Freundinnen}}). اللي بيخلص بـ {{-er}} أو {{-el}} أو {{-chen}} غالباً مابيزيدش حاجة، وساعات بياخد نقطتين بس ({{die Onkel}}، {{die Väter}}). والكلمات الأجنبية بتاخد {{-s}} ({{die Babys}}، {{die Fotos}}).",
+        "النقطتين فوق {{a}} و {{o}} و {{u}} ({{Umlaut}}) جزء من الجمع، مش زينة: {{der Bruder}} ← {{die Brüder}}. لو نسيتهم الكلمة تبقى غلط."
+      ],
+      "table": {
+        "head": [
+          "Endung",
+          "Singular",
+          "Plural"
+        ],
+        "rows": [
+          [
+            "-e",
+            "der Freund",
+            "die Freunde"
+          ],
+          [
+            "¨-e",
+            "der Sohn",
+            "die Söhne"
+          ],
+          [
+            "-er",
+            "das Kind",
+            "die Kinder"
+          ],
+          [
+            "¨-er",
+            "der Mann",
+            "die Männer"
+          ],
+          [
+            "-n / -en",
+            "die Schwester",
+            "die Schwestern"
+          ],
+          [
+            "-nen",
+            "die Freundin",
+            "die Freundinnen"
+          ],
+          [
+            "-s",
+            "das Baby",
+            "die Babys"
+          ],
+          [
+            "–",
+            "der Onkel",
+            "die Onkel"
+          ],
+          [
+            "¨",
+            "der Vater",
+            "die Väter"
+          ]
+        ]
+      },
+      "contrast": "إحنا متعودين على جمع التكسير في العربي (ولد ← ولاد، دكتور ← دكاترة)، فحفظ الجمع مش حاجة جديدة علينا. الغلطة المشهورة عند اللي بيفكر بالإنجليزي إنه يحط {{-s}} على كل حاجة: {{Kinds}}، {{Schwesters}}. وكمان مافيش مثنى في الألماني: «أختين» = {{zwei Schwestern}}. ومش زي العربي اللي بنقول فيه «عشرين طفل» بالمفرد: بالألماني بعد أي رقم أكبر من واحد جمع، {{zwanzig Kinder}}.",
+      "examples": [
+        {
+          "de": "Wir haben drei Kinder.",
+          "ar": "إحنا عندنا 3 أطفال.",
+          "en": "We have three children."
+        },
+        {
+          "de": "Meine Schwestern wohnen in Kairo.",
+          "ar": "إخواتي البنات ساكنين في القاهرة.",
+          "en": "My sisters live in Cairo."
+        },
+        {
+          "de": "Meine Freundinnen sind Ärztinnen.",
+          "ar": "صاحباتي دكاترة.",
+          "en": "My friends are doctors."
+        },
+        {
+          "de": "Meine Söhne sind schon groß.",
+          "ar": "ولادي كبروا خلاص.",
+          "en": "My sons are already grown up."
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "id": "a1-03-d01",
+      "type": "cloze",
+      "g": "a1-03-g01",
+      "de": "___ Mädchen heißt Lina.",
+      "answer": [
+        "Das"
+      ],
+      "options": [
+        "Der",
+        "Die",
+        "Das"
+      ],
+      "ar": "البنت اسمها لينا.",
+      "why": "{{Mädchen}} محايدة رغم إنها بنت، عشان آخرها {{-chen}}."
+    },
+    {
+      "id": "a1-03-d02",
+      "type": "cloze",
+      "g": "a1-03-g01",
+      "de": "Das ist ___ Foto.",
+      "answer": [
+        "ein"
+      ],
+      "options": [
+        "ein",
+        "eine"
+      ],
+      "ar": "دي صورة.",
+      "why": "{{das Foto}} محايد، فبنقول {{ein}} حتى لو «صورة» مؤنثة في العربي."
+    },
+    {
+      "id": "a1-03-d03",
+      "type": "cloze",
+      "g": "a1-03-g01",
+      "de": "Er ist ___ Arzt.",
+      "answer": [
+        "kein"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht ein"
+      ],
+      "ar": "هو مش دكتور.",
+      "why": "النفي قبل الاسم بـ {{kein}}، ومع المذكر من غير {{-e}}."
+    },
+    {
+      "id": "a1-03-d04",
+      "type": "cloze",
+      "g": "a1-03-g01",
+      "de": "Wir haben ___ Kinder.",
+      "answer": [
+        "keine"
+      ],
+      "options": [
+        "kein",
+        "keine",
+        "nicht"
+      ],
+      "ar": "إحنا ماعندناش ولاد.",
+      "why": "في الجمع دايماً {{keine}}."
+    },
+    {
+      "id": "a1-03-d05",
+      "type": "choice",
+      "g": "a1-03-g01",
+      "q": {
+        "ar": "بتشاور على أبوك وأمك في صورة. تقول إيه؟"
+      },
+      "options": [
+        "Das sind meine Eltern.",
+        "Das ist meine Eltern.",
+        "Die ist meine Eltern."
+      ],
+      "answer": 0,
+      "why": "{{das}} ثابتة، بس مع الجمع الفعل {{sind}}."
+    },
+    {
+      "id": "a1-03-d06",
+      "type": "cloze",
+      "g": "a1-03-g02",
+      "de": "Das ist ___ Mutter.",
+      "answer": [
+        "meine"
+      ],
+      "options": [
+        "mein",
+        "meine"
+      ],
+      "ar": "دي ماما.",
+      "why": "{{Mutter}} مؤنثة فبنزوّد {{-e}}، سواء اللي بيتكلم راجل أو ست."
+    },
+    {
+      "id": "a1-03-d07",
+      "type": "cloze",
+      "g": "a1-03-g02",
+      "de": "Omar und ___ Frau wohnen in Berlin.",
+      "answer": [
+        "seine"
+      ],
+      "options": [
+        "sein",
+        "seine",
+        "ihre"
+      ],
+      "ar": "عمر ومراته ساكنين في برلين.",
+      "why": "صاحب الحاجة راجل ← {{sein}}، والاسم مؤنث ← {{seine}}."
+    },
+    {
+      "id": "a1-03-d08",
+      "type": "cloze",
+      "g": "a1-03-g02",
+      "de": "Sara und ___ Bruder kommen aus Kairo.",
+      "answer": [
+        "ihr"
+      ],
+      "options": [
+        "ihr",
+        "ihre",
+        "sein"
+      ],
+      "ar": "سارة وأخوها من القاهرة.",
+      "why": "صاحبة الحاجة ست ← {{ihr}}، والاسم مذكر ← من غير {{-e}}."
+    },
+    {
+      "id": "a1-03-d09",
+      "type": "cloze",
+      "g": "a1-03-g02",
+      "de": "Frau Weber, wie heißt ___ Sohn?",
+      "answer": [
+        "Ihr"
+      ],
+      "options": [
+        "Ihr",
+        "Ihre",
+        "dein"
+      ],
+      "ar": "يا مدام فيبر، ابن حضرتك اسمه إيه؟",
+      "why": "«بتاع حضرتك» = {{Ihr}} بحرف كبير، و{{Sohn}} مذكر."
+    },
+    {
+      "id": "a1-03-d10",
+      "type": "translate",
+      "g": "a1-03-g02",
+      "ar": "أختك اسمها إيه؟",
+      "answer": [
+        "Wie heißt deine Schwester?"
+      ],
+      "why": "«بتاعك» = {{dein}}، و{{Schwester}} مؤنثة ← {{deine}}."
+    },
+    {
+      "id": "a1-03-d11",
+      "type": "order",
+      "g": "a1-03-g02",
+      "tokens": [
+        "Das",
+        "sind",
+        "meine",
+        "Kinder."
+      ],
+      "ar": "دول ولادي.",
+      "why": "الجمع بياخد {{meine}} والفعل {{sind}}."
+    },
+    {
+      "id": "a1-03-d12",
+      "type": "choice",
+      "g": "a1-03-g03",
+      "q": {
+        "ar": "إيه جمع {{das Kind}}؟"
+      },
+      "options": [
+        "die Kinder",
+        "die Kinds",
+        "das Kinder"
+      ],
+      "answer": 0,
+      "why": "الجمع {{-er}}، وأداة الجمع دايماً {{die}}."
+    },
+    {
+      "id": "a1-03-d13",
+      "type": "cloze",
+      "g": "a1-03-g03",
+      "de": "Ich habe zwei ___.",
+      "answer": [
+        "Schwestern"
+      ],
+      "options": [
+        "Schwester",
+        "Schwestern",
+        "Schwesters"
+      ],
+      "ar": "عندي أختين.",
+      "why": "مافيش مثنى: بعد {{zwei}} جمع عادي، والمؤنث هنا بياخد {{-n}}."
+    },
+    {
+      "id": "a1-03-d14",
+      "type": "cloze",
+      "g": "a1-03-g03",
+      "de": "Meine ___ sind Ärzte.",
+      "answer": [
+        "Brüder"
+      ],
+      "options": [
+        "Bruder",
+        "Brüder",
+        "Bruders"
+      ],
+      "ar": "إخواتي الولاد دكاترة.",
+      "why": "الجمع هنا بالنقطتين بس: {{Bruder}} ← {{Brüder}}."
+    },
+    {
+      "id": "a1-03-d15",
+      "type": "translate",
+      "g": "a1-03-g03",
+      "ar": "عندي اتنين صحاب في برلين.",
+      "answer": [
+        "Ich habe zwei Freunde in Berlin.",
+        "In Berlin habe ich zwei Freunde."
+      ],
+      "why": "جمع {{Freund}} هو {{Freunde}}، مش {{Freunds}}."
+    },
+    {
+      "id": "a1-03-d16",
+      "type": "translate",
+      "ar": "دي بنتي. هي عندها 6 سنين.",
+      "answer": [
+        "Das ist meine Tochter. Sie ist sechs Jahre alt.",
+        "Das ist meine Tochter. Sie ist 6 Jahre alt.",
+        "Das ist meine Tochter. Sie ist sechs.",
+        "Das ist meine Tochter. Sie ist 6."
+      ],
+      "why": "{{Das ist}} ثابتة، و{{Tochter}} مؤنثة ← {{meine}}."
+    },
+    {
+      "id": "a1-03-d17",
+      "type": "order",
+      "tokens": [
+        "Meine",
+        "Eltern",
+        "leben",
+        "in",
+        "Ägypten."
+      ],
+      "alt": [
+        "In Ägypten leben meine Eltern."
+      ],
+      "ar": "أهلي عايشين في مصر.",
+      "why": "الفعل في المكان التاني، و{{Eltern}} جمع ← {{meine}} و{{leben}}."
+    },
+    {
+      "id": "a1-03-d18",
+      "type": "choice",
+      "q": {
+        "ar": "زميل بيسألك {{Sind Sie verheiratet?}} وإنت مش متجوز. تقول إيه؟"
+      },
+      "options": [
+        "Nein, ich bin ledig.",
+        "Nein, ich bin kein verheiratet.",
+        "Ja, ich bin ledig."
+      ],
+      "answer": 0,
+      "why": "{{kein}} بييجي قبل اسم بس، مش قبل صفة زي {{verheiratet}}."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "de": "Im Pausenraum: Familienfotos",
+      "ar": "في أوضة الاستراحة: صور العيلة"
+    },
+    "voices": {
+      "L": "m",
+      "N": "f"
+    },
+    "lines": [
+      {
+        "s": "L",
+        "de": "Frau Saleh, ist das Ihre Familie?",
+        "ar": "يا دكتورة صالح، دي عيلة حضرتك؟"
+      },
+      {
+        "s": "N",
+        "de": "Ja, das ist meine Familie in Kairo.",
+        "ar": "أيوه، دي عيلتي في القاهرة."
+      },
+      {
+        "s": "L",
+        "de": "Und wer ist das? Ist das Ihr Mann?",
+        "ar": "وده مين؟ ده جوز حضرتك؟"
+      },
+      {
+        "s": "N",
+        "de": "Nein, das ist mein Bruder Karim. Er ist auch Arzt.",
+        "ar": "لأ، ده أخويا كريم. هو دكتور برضه."
+      },
+      {
+        "s": "L",
+        "de": "Und die Frau hier?",
+        "ar": "والست دي؟"
+      },
+      {
+        "s": "N",
+        "de": "Das ist meine Mutter. Sie ist sehr nett.",
+        "ar": "دي ماما. هي ذوق أوي."
+      },
+      {
+        "s": "L",
+        "de": "Sie ist noch sehr jung!",
+        "ar": "دي لسه صغيرة أوي!"
+      },
+      {
+        "s": "N",
+        "de": "Ja, sie ist 52. Und das sind meine Kinder, Ali und Lina.",
+        "ar": "أيوه، عندها 52 سنة. ودول ولادي، علي ولينا."
+      },
+      {
+        "s": "L",
+        "de": "Sie haben zwei Kinder! Wie alt sind sie?",
+        "ar": "حضرتك عندك طفلين! عندهم كام سنة؟"
+      },
+      {
+        "s": "N",
+        "de": "Ali ist acht und Lina ist vier. Haben Sie Kinder?",
+        "ar": "علي عنده 8 سنين ولينا عندها 4. وحضرتك عندك ولاد؟"
+      },
+      {
+        "s": "L",
+        "de": "Nein, ich habe keine Kinder. Ich bin ledig.",
+        "ar": "لأ، ماعنديش ولاد. أنا مش متجوز."
+      },
+      {
+        "s": "N",
+        "de": "Und Ihre Eltern? Wo leben sie?",
+        "ar": "وأهل حضرتك؟ عايشين فين؟"
+      },
+      {
+        "s": "L",
+        "de": "Meine Eltern leben in Köln. Meine Familie ist klein.",
+        "ar": "أهلي عايشين في كولونيا. عيلتي صغيرة."
+      },
+      {
+        "s": "N",
+        "de": "Meine Familie ist groß. Ich habe fünf Geschwister!",
+        "ar": "عيلتي أنا كبيرة. عندي 5 إخوات!"
+      },
+      {
+        "s": "L",
+        "de": "Und Ihre Kinder? Sind sie auch hier in Deutschland?",
+        "ar": "وولاد حضرتك؟ هما هنا في ألمانيا برضه؟"
+      },
+      {
+        "s": "N",
+        "de": "Nein, sie sind noch in Kairo. Mein Mann ist auch dort.",
+        "ar": "لأ، لسه في القاهرة. وجوزي هناك برضه."
+      }
+    ]
+  },
+  "pron": [
+    {
+      "focus": "lang / kurz",
+      "explain": [
+        "العربي فيه حركة قصيرة زي الضمة وحركة طويلة زي واو المد، والألماني نفس الفكرة بالظبط. في {{Bruder}} الـ {{u}} طويلة، وفي {{Mutter}} الـ {{u}} قصيرة.",
+        "القاعدة: لو بعد الحركة حرف متكرر ({{tt}}، {{ss}}، {{ck}}) أو حرفين ساكنين، بتبقى قصيرة: {{Mutter}}، {{Schwester}}، {{Tochter}}. لو بعدها حرف واحد أو {{h}}، بتبقى طويلة: {{Vater}}، {{Sohn}}، {{Bruder}}.",
+        "الطول بيغيّر المعنى، زي العربي: {{Staat}} يعني دولة و {{Stadt}} يعني مدينة. ماتمطّش كل الحركات."
+      ],
+      "pairs": [
+        [
+          "Bruder",
+          "Mutter"
+        ],
+        [
+          "Staat",
+          "Stadt"
+        ],
+        [
+          "Miete",
+          "Mitte"
+        ]
+      ],
+      "words": [
+        "Vater",
+        "Sohn",
+        "Bruder",
+        "Mutter",
+        "Tochter",
+        "Schwester"
+      ]
+    },
+    {
+      "focus": "-er am Ende",
+      "explain": [
+        "{{-er}} في آخر الكلمة مابتتنطقش «إر» بالراء. بتتنطق صوت قصير مفتوح قريب من الألف: {{Vater}}، {{Mutter}}، {{Bruder}}.",
+        "الغلطة المشهورة إنك تنطق الراء العربي وتضغط عليها. في الألماني الراء في آخر الكلمة بتختفي تقريباً، ونفس الكلام في {{der}} و {{er}} و {{Eltern}}."
+      ],
+      "words": [
+        "Vater",
+        "Mutter",
+        "Bruder",
+        "Schwester",
+        "Tochter",
+        "Kinder",
+        "Geschwister",
+        "Eltern"
+      ]
+    }
+  ],
+  "culture": [
+    "لو عايز تجيب جوزك أو مراتك ألمانيا ({{Familiennachzug}})، غالباً الطرف التاني لازم يقدّم شهادة ألماني {{A1}} قبل الفيزا. فيه استثناءات مهمة: لو إنت جاي بـ {{Blaue Karte EU}} أو بتصريح شغل كمتخصص، الشرط ده غالباً مش مطلوب؛ اسأل السفارة. وفي كل الأحوال الكلمات دي مش ليك لوحدك؛ ذاكرها مع عيلتك.",
+    "في الاستمارات الألمانية حتلاقي خانة {{Familienstand}} يعني الحالة الاجتماعية: {{ledig}} = مش متجوز، {{verheiratet}} = متجوز، {{geschieden}} = مطلّق.",
+    "الألمان بيسألوا عادي {{Haben Sie Kinder?}}، بس أسئلة زي «ليه ماتجوزتش لحد دلوقتي؟» أو «ليه ماعندكش ولاد؟» بتتحسب تدخّل في الخصوصية، حتى بين الزملا. سيب الشخص هو اللي يحكي."
+  ]
+}

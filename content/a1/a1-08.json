@@ -1,0 +1,208 @@
+{
+  "id": "a1-08",
+  "track": "general",
+  "level": "A1",
+  "title": { "de": "In der Stadt unterwegs", "ar": "في المدينة والمواصلات", "en": "Getting around town" },
+  "goals": [
+    { "ar": "تسأل عن الطريق وتفهم الوصف: يمين، شمال، على طول." },
+    { "ar": "تقول إنت رايح فين وبإيه: {{mit dem Bus}}، {{zu Fuß}}." },
+    { "ar": "تستخدم {{zum}} و {{zur}} و {{nach}} و {{zu Hause}} صح." },
+    { "ar": "تشتري تذكرة وتسأل تغيّر فين وتنزل فين." }
+  ],
+  "vocab": [
+    { "id": "a1-08-v01", "de": "der Bahnhof", "pos": "n", "g": "m", "pl": "die Bahnhöfe", "ar": "محطة القطر", "en": "railway station", "ex": { "de": "Ich fahre zum Bahnhof.", "ar": "أنا رايح المحطة.", "en": "I am going to the station." }, "note": "المحطة الرئيسية في أي مدينة اسمها {{der Hauptbahnhof}}، ومكتوبة على اليافطات {{Hbf}}." },
+    { "id": "a1-08-v02", "de": "die Haltestelle", "pos": "n", "g": "f", "pl": "die Haltestellen", "ar": "محطة (أتوبيس أو ترام)", "en": "stop (bus, tram)", "ex": { "de": "Die Haltestelle ist nicht weit.", "ar": "المحطة مش بعيدة.", "en": "The stop is not far." }, "note": "{{Haltestelle}} للأتوبيس والترام والمترو، و {{Bahnhof}} لمحطة القطر." },
+    { "id": "a1-08-v03", "de": "der Bus", "pos": "n", "g": "m", "pl": "die Busse", "ar": "أتوبيس", "en": "bus", "ex": { "de": "Der Bus kommt um acht.", "ar": "الأتوبيس جاي الساعة 8.", "en": "The bus comes at eight." } },
+    { "id": "a1-08-v04", "de": "die U-Bahn", "pos": "n", "g": "f", "pl": "die U-Bahnen", "ar": "المترو (تحت الأرض)", "en": "underground, subway", "ex": { "de": "Ich fahre mit der U-Bahn.", "ar": "أنا بركب المترو.", "en": "I take the underground." }, "note": "{{U-Bahn}} مترو تحت الأرض. و {{S-Bahn}} قطر المدينة اللي بيوصل لحد برّه المدينة." },
+    { "id": "a1-08-v05", "de": "der Zug", "pos": "n", "g": "m", "pl": "die Züge", "ar": "قطر", "en": "train", "ex": { "de": "Der Zug fährt nach München.", "ar": "القطر رايح ميونخ.", "en": "The train goes to Munich." } },
+    { "id": "a1-08-v06", "de": "die Straßenbahn", "pos": "n", "g": "f", "pl": "die Straßenbahnen", "ar": "ترام", "en": "tram", "ex": { "de": "Die Straßenbahn fährt zum Krankenhaus.", "ar": "الترام بيروح المستشفى.", "en": "The tram goes to the hospital." }, "note": "بيقولوا كمان {{die Tram}}." },
+    { "id": "a1-08-v07", "de": "die Fahrkarte", "pos": "n", "g": "f", "pl": "die Fahrkarten", "ar": "تذكرة (مواصلات)", "en": "ticket", "ex": { "de": "Ich möchte eine Fahrkarte, bitte.", "ar": "عايز تذكرة، لو سمحت.", "en": "I would like a ticket, please." }, "note": "بيقولوا كمان {{das Ticket}}." },
+    { "id": "a1-08-v08", "de": "das Auto", "pos": "n", "g": "n", "pl": "die Autos", "ar": "عربية", "en": "car", "ex": { "de": "Ich habe kein Auto.", "ar": "ماعنديش عربية.", "en": "I don't have a car." } },
+    { "id": "a1-08-v09", "de": "das Fahrrad", "pos": "n", "g": "n", "pl": "die Fahrräder", "ar": "عجلة", "en": "bicycle", "ex": { "de": "Er fährt mit dem Fahrrad zur Arbeit.", "ar": "هو بيروح الشغل بالعجلة.", "en": "He cycles to work." } },
+    { "id": "a1-08-v10", "de": "die Straße", "pos": "n", "g": "f", "pl": "die Straßen", "ar": "شارع", "en": "street", "ex": { "de": "Die Straße ist sehr laut.", "ar": "الشارع دوشة أوي.", "en": "The street is very loud." } },
+    { "id": "a1-08-v11", "de": "der Platz", "pos": "n", "g": "m", "pl": "die Plätze", "ar": "ميدان", "en": "square", "ex": { "de": "Der Platz ist sehr schön.", "ar": "الميدان حلو أوي.", "en": "The square is very beautiful." }, "note": "{{Platz}} كمان معناها «مكان» أو «كرسي فاضي»: {{Ist der Platz frei?}}" },
+    { "id": "a1-08-v12", "de": "die Ampel", "pos": "n", "g": "f", "pl": "die Ampeln", "ar": "إشارة المرور", "en": "traffic light", "ex": { "de": "Die Ampel ist rot.", "ar": "الإشارة حمرا.", "en": "The traffic light is red." } },
+    { "id": "a1-08-v13", "de": "die Kreuzung", "pos": "n", "g": "f", "pl": "die Kreuzungen", "ar": "تقاطع", "en": "crossroads, junction", "ex": { "de": "Das Krankenhaus ist an der Kreuzung.", "ar": "المستشفى عند التقاطع.", "en": "The hospital is at the junction." } },
+    { "id": "a1-08-v14", "de": "das Krankenhaus", "pos": "n", "g": "n", "pl": "die Krankenhäuser", "ar": "مستشفى", "en": "hospital", "ex": { "de": "Wo ist das Krankenhaus, bitte?", "ar": "المستشفى فين، لو سمحت؟", "en": "Where is the hospital, please?" }, "note": "المستشفى الكبيرة اسمها كمان {{das Klinikum}}، وبيقولوا {{die Klinik}}." },
+    { "id": "a1-08-v15", "de": "die Bank", "pos": "n", "g": "f", "pl": "die Banken", "ar": "بنك", "en": "bank", "ex": { "de": "Ich gehe zur Bank.", "ar": "أنا رايح البنك.", "en": "I am going to the bank." }, "note": "الجمع {{die Banken}}. أما {{die Bänke}} فمعناها دكك تقعد عليها في الجنينة." },
+    { "id": "a1-08-v16", "de": "die Post", "pos": "n", "g": "f", "pl": "-", "ar": "البوسطة", "en": "post office", "ex": { "de": "Die Post ist dort.", "ar": "البوسطة هناك.", "en": "The post office is over there." } },
+    { "id": "a1-08-v17", "de": "die Ecke", "pos": "n", "g": "f", "pl": "die Ecken", "ar": "ناصية", "en": "corner", "ex": { "de": "Die Bank ist an der Ecke.", "ar": "البنك على الناصية.", "en": "The bank is on the corner." } },
+    { "id": "a1-08-v18", "de": "die Brücke", "pos": "n", "g": "f", "pl": "die Brücken", "ar": "كوبري", "en": "bridge", "ex": { "de": "Gehen Sie über die Brücke.", "ar": "اعدّي الكوبري.", "en": "Go over the bridge." } },
+    { "id": "a1-08-v19", "de": "links", "pos": "adv", "ar": "شمال", "en": "left", "ex": { "de": "Die Post ist links.", "ar": "البوسطة على الشمال.", "en": "The post office is on the left." }, "note": "عشان ماتتلخبطش: {{links}} فيها {{l}} زي {{left}}، و {{rechts}} فيها {{r}} زي {{right}}." },
+    { "id": "a1-08-v20", "de": "rechts", "pos": "adv", "ar": "يمين", "en": "right", "ex": { "de": "Biegen Sie hier rechts ab.", "ar": "حوّد يمين هنا.", "en": "Turn right here." } },
+    { "id": "a1-08-v21", "de": "geradeaus", "pos": "adv", "ar": "على طول (قدّامك)", "en": "straight ahead", "ex": { "de": "Gehen Sie immer geradeaus.", "ar": "امشي على طول على طول.", "en": "Keep going straight ahead." } },
+    { "id": "a1-08-v22", "de": "nah", "pos": "adj", "ar": "قريب", "en": "near, close", "ex": { "de": "Der Bahnhof ist sehr nah.", "ar": "المحطة قريبة أوي.", "en": "The station is very close." } },
+    { "id": "a1-08-v23", "de": "weit", "pos": "adj", "ar": "بعيد", "en": "far", "ex": { "de": "Die Bank ist nicht weit.", "ar": "البنك مش بعيد.", "en": "The bank is not far." } },
+    { "id": "a1-08-v24", "de": "fahren", "pos": "v", "forms": "ich fahre, du fährst, er fährt", "ar": "يروح بمواصلة / يسوق", "en": "to go (by vehicle), to drive", "ex": { "de": "Ich fahre mit dem Bus.", "ar": "أنا بروح بالأتوبيس.", "en": "I go by bus." }, "note": "{{fahren}} لما تكون راكب أي حاجة. ومع {{du}} و {{er}} الـ {{a}} بتبقى {{ä}}: {{du fährst}}، {{er fährt}}." },
+    { "id": "a1-08-v25", "de": "gehen", "pos": "v", "forms": "ich gehe, du gehst, er geht", "ar": "يروح (ماشي) / يمشي", "en": "to go (on foot), to walk", "ex": { "de": "Wir gehen zum Bahnhof.", "ar": "إحنا رايحين المحطة مشي.", "en": "We are walking to the station." }, "note": "{{gehen}} = على رجلك. لو راكب حاجة قول {{fahren}}." },
+    { "id": "a1-08-v26", "de": "umsteigen", "pos": "v", "forms": "ich steige um, du steigst um, er steigt um", "ar": "يغيّر (من مواصلة لمواصلة)", "en": "to change (trains, buses)", "ex": { "de": "Ich steige am Hauptbahnhof um.", "ar": "أنا بغيّر في المحطة الرئيسية.", "en": "I change at the main station." }, "note": "فعل منفصل: الـ {{um}} بتروح آخر الجملة." },
+    { "id": "a1-08-v27", "de": "einsteigen", "pos": "v", "forms": "ich steige ein, du steigst ein, er steigt ein", "ar": "يركب", "en": "to get on, to board", "ex": { "de": "Wir steigen hier ein.", "ar": "إحنا حنركب من هنا.", "en": "We get on here." } },
+    { "id": "a1-08-v28", "de": "aussteigen", "pos": "v", "forms": "ich steige aus, du steigst aus, er steigt aus", "ar": "ينزل (من مواصلة)", "en": "to get off", "ex": { "de": "Wo steigen Sie aus?", "ar": "حضرتك حتنزل فين؟", "en": "Where are you getting off?" } },
+    { "id": "a1-08-v29", "de": "abbiegen", "pos": "v", "forms": "ich biege ab, du biegst ab, er biegt ab", "ar": "يحوّد / يلف", "en": "to turn (left/right)", "ex": { "de": "Hier biegen Sie links ab.", "ar": "هنا حوّد شمال.", "en": "Turn left here." }, "note": "فعل منفصل: {{Biegen Sie links ab}}. ماتنساش {{ab}} في الآخر." },
+    { "id": "a1-08-v30", "de": "dann", "pos": "adv", "ar": "بعدين / وبعد كده", "en": "then", "ex": { "de": "Dann gehen Sie geradeaus.", "ar": "وبعد كده امشي على طول.", "en": "Then go straight ahead." }, "note": "بعد {{dann}} الفعل على طول: {{Dann gehen Sie}}." },
+    { "id": "a1-08-v31", "de": "zuerst", "pos": "adv", "ar": "الأول", "en": "first", "ex": { "de": "Zuerst fahre ich mit dem Bus.", "ar": "الأول بركب الأتوبيس.", "en": "First I take the bus." } },
+    { "id": "a1-08-v32", "de": "bis", "pos": "prep", "ar": "لحد", "en": "until, as far as", "ex": { "de": "Gehen Sie bis zur Ampel.", "ar": "امشي لحد الإشارة.", "en": "Go as far as the traffic light." }, "note": "مع مكان بتقول {{bis zum}} أو {{bis zur}}." },
+    { "id": "a1-08-v33", "de": "zu", "pos": "prep", "ar": "لـ / على (اتجاه)", "en": "to", "ex": { "de": "Wie komme ich zur Post?", "ar": "أروح البوسطة إزاي؟", "en": "How do I get to the post office?" }, "note": "بعده {{Dativ}}: {{zum}} للمذكر والمحايد، {{zur}} للمؤنث. ده غير {{zu}} بمعنى «زيادة عن اللزوم» في {{zu teuer}}." },
+    { "id": "a1-08-v34", "de": "bei", "pos": "prep", "ar": "عند", "en": "at (someone's place)", "ex": { "de": "Ich bin beim Arzt.", "ar": "أنا عند الدكتور.", "en": "I am at the doctor's." }, "note": "{{bei}} = عند، مش {{by}} بتاعة الإنجليزي. «بالأتوبيس» = {{mit dem Bus}}." },
+    { "id": "a1-08-v35", "de": "wohin", "pos": "adv", "ar": "على فين", "en": "where to", "ex": { "de": "Wohin fahren Sie?", "ar": "حضرتك رايح فين؟", "en": "Where are you going?" }, "note": "{{wo}} = فين (المكان اللي إنت فيه)، {{wohin}} = على فين (رايح فين)." }
+  ],
+  "phrases": [
+    { "id": "a1-08-p01", "de": "Entschuldigung, wo ist der Bahnhof?", "ar": "لو سمحت، المحطة فين؟", "en": "Excuse me, where is the station?" },
+    { "id": "a1-08-p02", "de": "Wie komme ich zum Krankenhaus?", "ar": "أروح المستشفى إزاي؟", "en": "How do I get to the hospital?", "note": "جملة تنفع لأي مكان: {{Wie komme ich zum …?}} للمذكر والمحايد، {{Wie komme ich zur …?}} للمؤنث." },
+    { "id": "a1-08-p03", "de": "Ich bin neu hier.", "ar": "أنا جديد هنا.", "en": "I'm new here." },
+    { "id": "a1-08-p04", "de": "Ist das weit?", "ar": "ده بعيد؟", "en": "Is it far?" },
+    { "id": "a1-08-p05", "de": "Nein, das ist ganz nah.", "ar": "لأ، ده قريب خالص.", "en": "No, it's very close." },
+    { "id": "a1-08-p06", "de": "Gehen Sie immer geradeaus.", "ar": "امشي على طول على طول.", "en": "Keep going straight ahead." },
+    { "id": "a1-08-p07", "de": "Biegen Sie an der Ampel links ab.", "ar": "حوّد شمال عند الإشارة.", "en": "Turn left at the traffic light." },
+    { "id": "a1-08-p08", "de": "Nehmen Sie die erste Straße rechts.", "ar": "خش أول شارع يمين.", "en": "Take the first street on the right.", "note": "{{die erste Straße}} = أول شارع، {{die zweite Straße}} = تاني شارع." },
+    { "id": "a1-08-p09", "de": "Ich gehe zu Fuß.", "ar": "أنا حروح مشي.", "en": "I'm walking. / I'll go on foot.", "note": "«مشي» = {{zu Fuß}}، مش {{mit dem Fuß}}." },
+    { "id": "a1-08-p10", "de": "Zehn Minuten zu Fuß.", "ar": "10 دقايق مشي.", "en": "Ten minutes on foot." },
+    { "id": "a1-08-p11", "de": "Gibt es hier eine Haltestelle?", "ar": "فيه محطة أتوبيس هنا؟", "en": "Is there a stop around here?" },
+    { "id": "a1-08-p12", "de": "Welcher Bus fährt zum Bahnhof?", "ar": "أنهي أتوبيس بيروح المحطة؟", "en": "Which bus goes to the station?" },
+    { "id": "a1-08-p13", "de": "Eine Fahrkarte nach Köln, bitte.", "ar": "تذكرة لكولونيا، لو سمحت.", "en": "A ticket to Cologne, please." },
+    { "id": "a1-08-p14", "de": "Wo steige ich um?", "ar": "أغيّر فين؟", "en": "Where do I change?" },
+    { "id": "a1-08-p15", "de": "Wo steige ich aus?", "ar": "أنزل فين؟", "en": "Where do I get off?" },
+    { "id": "a1-08-p16", "de": "Wie lange dauert das?", "ar": "ده بياخد وقت قد إيه؟", "en": "How long does it take?" }
+  ],
+  "grammar": [
+    {
+      "id": "a1-08-g01",
+      "title": { "de": "Dativ nach mit, zu, bei, von, aus, nach", "ar": "حروف بتغيّر الأداة دايماً" },
+      "explain": [
+        "في وحدة السكن شفت {{in der Küche}} و {{im Bad}}. الشكل ده اسمه {{Dativ}}. فيه حروف بتاخد {{Dativ}} دايماً، مهما كانت الجملة: {{mit}} (بـ / مع)، {{zu}} (لـ / على)، {{bei}} (عند)، {{von}} (من)، {{aus}} (من جوه، أو من بلد)، {{nach}} (على مدينة أو بلد).",
+        "الأداة بتتغير كده: {{der}} و {{das}} بيبقوا {{dem}}، و {{die}} بتبقى {{der}}. و {{ein}} بيبقى {{einem}}، و {{eine}} بتبقى {{einer}}: {{mit einem Freund}}، {{mit einer Freundin}}.",
+        "في الجمع {{die}} بتبقى {{den}}، والكلمة بتاخد {{-n}} في الآخر: {{mit den Kindern}}.",
+        "وفيه حروف بتتلزق في الأداة: {{zu dem}} ← {{zum}}، {{zu der}} ← {{zur}}، {{bei dem}} ← {{beim}}، {{von dem}} ← {{vom}}. الألمان بيقولوا الشكل الملزوق على طول: {{zum Bahnhof}}، {{zur Post}}، {{beim Arzt}}."
+      ],
+      "table": {
+        "head": ["", "der → dem", "das → dem", "die → der"],
+        "rows": [
+          ["mit", "mit dem Bus", "mit dem Auto", "mit der U-Bahn"],
+          ["zu", "zum Bahnhof", "zum Krankenhaus", "zur Post"],
+          ["bei", "beim Arzt", "beim Frühstück", "bei der Bank"],
+          ["von", "vom Bahnhof", "vom Krankenhaus", "von der Arbeit"]
+        ]
+      },
+      "contrast": "بالمصري بنقول «بالأتوبيس» من غير أداة، وبالإنجليزي {{by bus}}. فالمصري بيقول {{mit Bus}}، واللي بيفكر إنجليزي بيقول {{bei Bus}}. الاتنين غلط. الصح {{mit dem Bus}}: لازم أداة، ولازم {{dem}} مش {{den}} زي الأكوزاتيف. و {{bei}} معناها «عند» بس: {{beim Arzt}} = عند الدكتور.",
+      "examples": [
+        { "de": "Ich fahre mit dem Bus.", "ar": "أنا بروح بالأتوبيس.", "en": "I go by bus." },
+        { "de": "Sie fährt mit der U-Bahn.", "ar": "هي بتركب المترو.", "en": "She takes the underground." },
+        { "de": "Ich gehe zum Bahnhof.", "ar": "أنا رايح المحطة.", "en": "I am walking to the station." },
+        { "de": "Er ist heute beim Arzt.", "ar": "هو عند الدكتور النهارده.", "en": "He is at the doctor's today." },
+        { "de": "Ich komme vom Krankenhaus.", "ar": "أنا جاي من المستشفى.", "en": "I am coming from the hospital." }
+      ]
+    },
+    {
+      "id": "a1-08-g02",
+      "title": { "de": "nach, zu oder in? gehen oder fahren?", "ar": "رايح فين وإزاي؟" },
+      "explain": [
+        "سؤال الاتجاه {{Wohin?}} (على فين؟) غير سؤال المكان {{Wo?}} (فين؟). بالمصري بنقول «رايح برلين» و«رايح البنك» من غير أي حرف. بالألماني لازم حرف، والحرف بيختلف حسب المكان.",
+        "{{nach}} للمدن والبلاد: {{nach Berlin}}، {{nach Ägypten}}، {{nach Deutschland}}.",
+        "{{zu}} للأماكن جوه المدينة وللناس: {{zum Bahnhof}}، {{zur Bank}}، {{zum Arzt}}، {{zu Frau Weber}}.",
+        "{{in}} للمكان اللي إنت فيه، مع {{Wo?}}: {{Ich wohne in Berlin}}. ومع الناس {{bei}}: {{Ich bin bei Frau Weber}}.",
+        "البيت ليه جملتين ثابتين: {{nach Hause}} = على البيت (رايح)، و {{zu Hause}} = في البيت (موجود): {{Ich gehe nach Hause}}، {{Ich bin zu Hause}}.",
+        "وكمان الفعل: كلمة «رايح» ليها فعلين بالألماني. {{gehen}} لما تكون ماشي على رجلك، و {{fahren}} لما تكون راكب أي حاجة: عربية، أتوبيس، قطر، عجلة."
+      ],
+      "table": {
+        "head": ["Wohin?", "Wo?"],
+        "rows": [
+          ["nach Berlin", "in Berlin"],
+          ["zur Post", "in der Post"],
+          ["zu Frau Weber", "bei Frau Weber"],
+          ["nach Hause", "zu Hause"]
+        ]
+      },
+      "contrast": "أشهر غلطتين: {{Ich gehe zu Hause}} (الصح {{nach Hause}})، و {{Ich fahre zu Berlin}} عشان {{to Berlin}} بالإنجليزي (الصح {{nach Berlin}}). وخد بالك: {{Ich gehe nach Hamburg}} وإنت في القاهرة معناها إنك ماشي على رجلك لحد هامبورج! للسفر دايماً {{fahren}}.",
+      "examples": [
+        { "de": "Morgen fahre ich nach Hamburg.", "ar": "بكرة أنا مسافر هامبورج.", "en": "Tomorrow I'm going to Hamburg." },
+        { "de": "Ich gehe zur Bank.", "ar": "أنا رايح البنك.", "en": "I'm going to the bank." },
+        { "de": "Ich wohne in Köln.", "ar": "أنا ساكن في كولونيا.", "en": "I live in Cologne." },
+        { "de": "Jetzt gehe ich nach Hause.", "ar": "أنا مروّح دلوقتي.", "en": "I'm going home now." },
+        { "de": "Am Sonntag bin ich zu Hause.", "ar": "يوم الحد أنا في البيت.", "en": "On Sunday I'm at home." }
+      ]
+    },
+    {
+      "id": "a1-08-g03",
+      "title": { "de": "Den Weg beschreiben", "ar": "وصف الطريق" },
+      "explain": [
+        "عشان توصف الطريق بتستخدم الأمر بصيغة {{Sie}}، يعني الفعل الأول وبعده {{Sie}}: {{Gehen Sie geradeaus}}، {{Nehmen Sie den Bus}}.",
+        "الأفعال المنفصلة زي {{abbiegen}} و {{umsteigen}} و {{aussteigen}}: الجزء الصغير بيروح آخر الجملة: {{Biegen Sie links ab}}، {{Steigen Sie hier aus}}.",
+        "عشان ترتب الخطوات: {{zuerst}} (الأول)، {{dann}} (بعدين)، {{bis}} (لحد). لو بدأت بـ {{dann}} أو {{zuerst}}، الفعل ييجي بعدها على طول عشان يفضل في المكان التاني: {{Dann biegen Sie rechts ab}}.",
+        "عند الإشارة والتقاطع والناصية بتقول {{an}} مع {{Dativ}}: {{an der Ampel}}، {{an der Kreuzung}}، {{an der Ecke}}، و {{am Bahnhof}} ({{an dem}}). و {{bis}} بتيجي مع {{zum}} أو {{zur}}: {{bis zur Ampel}}، {{bis zum Platz}}."
+      ],
+      "contrast": "بالإنجليزي {{then you turn}}، فاللي بيفكر إنجليزي بيقول {{Dann Sie biegen ab}}. غلط: بعد {{dann}} الفعل الأول، وبعده {{Sie}}: {{Dann biegen Sie ab}}. وبالمصري «حوّد» و«لف» و«خش» كلهم معنى واحد؛ بالألماني {{abbiegen}}، وماتنساش {{ab}} في الآخر: {{Biegen Sie links}} لوحدها ناقصة.",
+      "examples": [
+        { "de": "Gehen Sie geradeaus bis zur Ampel.", "ar": "امشي على طول لحد الإشارة.", "en": "Go straight ahead to the traffic light." },
+        { "de": "An der Ampel biegen Sie links ab.", "ar": "عند الإشارة حوّد شمال.", "en": "At the traffic light, turn left." },
+        { "de": "Dann gehen Sie über die Brücke.", "ar": "وبعد كده اعدّي الكوبري.", "en": "Then go over the bridge." },
+        { "de": "Steigen Sie am Bahnhof um.", "ar": "غيّر في المحطة.", "en": "Change at the station." }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "a1-08-d01", "type": "cloze", "g": "a1-08-g01", "de": "Ich fahre mit ___ Bus.", "answer": ["dem"], "options": ["dem", "den", "der"], "ar": "أنا بروح بالأتوبيس.", "why": "{{der Bus}} مذكر، وبعد {{mit}} دايماً {{Dativ}}: {{dem}}." },
+    { "id": "a1-08-d02", "type": "cloze", "g": "a1-08-g01", "de": "Wir fahren mit ___ Straßenbahn.", "answer": ["der"], "options": ["dem", "der", "die"], "ar": "إحنا بنركب الترام.", "why": "{{die Straßenbahn}} مؤنث، و {{die}} بعد {{mit}} بتبقى {{der}}." },
+    { "id": "a1-08-d03", "type": "cloze", "g": "a1-08-g01", "de": "Ich gehe ___ Bank.", "answer": ["zur"], "options": ["zur", "zum", "zu"], "ar": "أنا رايح البنك.", "why": "{{die Bank}} مؤنث: {{zu der}} ← {{zur}}." },
+    { "id": "a1-08-d04", "type": "cloze", "g": "a1-08-g01", "de": "Er ist heute ___ Arzt.", "answer": ["beim"], "options": ["beim", "zum", "bei den"], "ar": "هو عند الدكتور النهارده.", "why": "موجود عند حد = {{bei}}، و {{bei dem}} ← {{beim}}." },
+    { "id": "a1-08-d05", "type": "translate", "g": "a1-08-g01", "ar": "أنا بروح الشغل بالعجلة.", "answer": ["Ich fahre mit dem Fahrrad zur Arbeit.", "Mit dem Fahrrad fahre ich zur Arbeit.", "Ich fahre zur Arbeit mit dem Fahrrad."], "why": "«بالعجلة» = {{mit dem Fahrrad}}، و«الشغل» = {{zur Arbeit}}، والفعل {{fahren}} عشان راكب." },
+    { "id": "a1-08-d06", "type": "cloze", "g": "a1-08-g02", "de": "Morgen fahre ich ___ Hamburg.", "answer": ["nach"], "options": ["nach", "zu", "in"], "ar": "بكرة أنا مسافر هامبورج.", "why": "مدينة من غير أداة = {{nach}}." },
+    { "id": "a1-08-d07", "type": "cloze", "g": "a1-08-g02", "de": "Jetzt gehe ich ___ Hause.", "answer": ["nach"], "options": ["nach", "zu", "in"], "ar": "أنا مروّح دلوقتي.", "why": "رايح البيت = {{nach Hause}}." },
+    { "id": "a1-08-d08", "type": "cloze", "g": "a1-08-g02", "de": "Am Sonntag bin ich ___ Hause.", "answer": ["zu"], "options": ["zu", "nach", "in"], "ar": "يوم الحد أنا في البيت.", "why": "موجود في البيت = {{zu Hause}}." },
+    { "id": "a1-08-d09", "type": "choice", "g": "a1-08-g02", "q": { "ar": "إنت رايح البنك على رجلك. تقولها إزاي؟" }, "options": ["Ich gehe zur Bank.", "Ich fahre zur Bank.", "Ich gehe nach Bank."], "answer": 0, "why": "ماشي = {{gehen}}، ومكان في المدينة = {{zu}}: {{zur Bank}}." },
+    { "id": "a1-08-d10", "type": "translate", "g": "a1-08-g02", "ar": "حضرتك رايح فين؟", "answer": ["Wohin fahren Sie?", "Wohin gehen Sie?", "Wo fahren Sie hin?", "Wo gehen Sie hin?"], "why": "رايح فين = {{wohin}} مش {{wo}}." },
+    { "id": "a1-08-d11", "type": "order", "g": "a1-08-g03", "tokens": ["Gehen", "Sie", "geradeaus", "bis", "zur", "Ampel."], "ar": "امشي على طول لحد الإشارة.", "why": "الأمر: الفعل الأول وبعده {{Sie}}." },
+    { "id": "a1-08-d12", "type": "cloze", "g": "a1-08-g03", "de": "An der Kreuzung biegen Sie rechts ___.", "answer": ["ab"], "options": ["ab", "an", "um"], "ar": "عند التقاطع حوّد يمين.", "why": "{{abbiegen}} فعل منفصل، و {{ab}} بتروح الآخر." },
+    { "id": "a1-08-d13", "type": "choice", "g": "a1-08-g03", "q": { "ar": "عايز تقول: «وبعد كده حوّد شمال». أنهي جملة صح؟" }, "options": ["Dann biegen Sie links ab.", "Dann Sie biegen links ab.", "Dann biegen Sie ab links."], "answer": 0, "why": "بعد {{dann}} الفعل على طول، و {{ab}} في الآخر." },
+    { "id": "a1-08-d14", "type": "cloze", "g": "a1-08-g03", "de": "___ Sie bitte am Bahnhof um.", "answer": ["Steigen"], "options": ["Steigen", "Umsteigen", "Steigt"], "ar": "غيّر في المحطة لو سمحت.", "why": "في الأمر الفعل المنفصل بيتقسم: {{Steigen Sie … um}}." },
+    { "id": "a1-08-d15", "type": "order", "g": "a1-08-g03", "tokens": ["Zuerst", "gehen", "Sie", "geradeaus,", "dann", "biegen", "Sie", "rechts", "ab."], "ar": "الأول امشي على طول، وبعد كده حوّد يمين.", "why": "بعد {{zuerst}} و {{dann}} الفعل على طول." },
+    { "id": "a1-08-d16", "type": "cloze", "de": "Du ___ mit dem Zug nach Köln.", "answer": ["fährst"], "options": ["fährst", "fahrst", "fährt"], "ar": "إنت مسافر كولونيا بالقطر.", "why": "{{fahren}} مع {{du}}: الـ {{a}} بتبقى {{ä}} والنهاية {{-st}}." },
+    { "id": "a1-08-d17", "type": "choice", "q": { "ar": "إنت في محطة الأتوبيس وعايز تعرف الأتوبيس ده بيروح المستشفى ولا لأ. تسأل إزاي؟" }, "options": ["Fährt der Bus zum Krankenhaus?", "Fährt der Bus nach Krankenhaus?", "Fährt der Bus beim Krankenhaus?"], "answer": 0, "why": "مكان في المدينة = {{zu}}، و {{das Krankenhaus}} محايد: {{zum}}." },
+    { "id": "a1-08-d18", "type": "translate", "ar": "أنا بروح الشغل مشي.", "answer": ["Ich gehe zu Fuß zur Arbeit.", "Ich gehe zur Arbeit zu Fuß.", "Zu Fuß gehe ich zur Arbeit."], "why": "مشي = {{zu Fuß}} مع {{gehen}}." }
+  ],
+  "dialogue": {
+    "title": { "de": "Der Weg zum Krankenhaus", "ar": "الطريق للمستشفى" },
+    "voices": { "H": "m", "F": "f" },
+    "lines": [
+      { "s": "H", "de": "Entschuldigung! Ich bin neu hier. Wie komme ich zum Krankenhaus?", "ar": "لو سمحتي! أنا جديد هنا. أروح المستشفى إزاي؟" },
+      { "s": "F", "de": "Zum Krankenhaus? Fahren Sie mit dem Bus oder gehen Sie zu Fuß?", "ar": "المستشفى؟ حضرتك حتركب أتوبيس ولا حتروح مشي؟" },
+      { "s": "H", "de": "Zu Fuß. Ist das weit?", "ar": "مشي. هي بعيدة؟" },
+      { "s": "F", "de": "Nein, das ist nicht weit. Zehn Minuten zu Fuß.", "ar": "لأ، مش بعيدة. 10 دقايق مشي." },
+      { "s": "F", "de": "Gehen Sie hier geradeaus bis zur Ampel.", "ar": "امشي من هنا على طول لحد الإشارة." },
+      { "s": "H", "de": "Bis zur Ampel. Und dann?", "ar": "لحد الإشارة. وبعدين؟" },
+      { "s": "F", "de": "An der Ampel biegen Sie links ab. Dann kommt eine Brücke.", "ar": "عند الإشارة حوّد شمال. بعدين حيقابلك كوبري." },
+      { "s": "H", "de": "Gehe ich über die Brücke?", "ar": "أعدّي الكوبري؟" },
+      { "s": "F", "de": "Ja, genau. Das Krankenhaus ist dann rechts.", "ar": "أيوه بالظبط. وبعدها المستشفى حتبقى على إيدك اليمين." },
+      { "s": "H", "de": "Also: zuerst geradeaus, dann links, über die Brücke und rechts.", "ar": "يعني: الأول على طول، بعدين شمال، أعدّي الكوبري، وبعدين يمين." },
+      { "s": "F", "de": "Richtig! Arbeiten Sie im Krankenhaus?", "ar": "مظبوط! حضرتك بتشتغل في المستشفى؟" },
+      { "s": "H", "de": "Ja, ich bin Arzt. Ich fange heute an.", "ar": "أيوه، أنا دكتور. وببتدي شغل النهارده." },
+      { "s": "F", "de": "Viel Erfolg! Morgen nehmen Sie den Bus. Die Haltestelle ist dort an der Ecke.", "ar": "بالتوفيق! بكرة اركب الأتوبيس. المحطة هناك على الناصية." },
+      { "s": "H", "de": "Welcher Bus fährt zum Krankenhaus?", "ar": "أنهي أتوبيس بيروح المستشفى؟" },
+      { "s": "F", "de": "Die Nummer fünf. Steigen Sie an der Brücke aus.", "ar": "رقم 5. انزل عند الكوبري." },
+      { "s": "H", "de": "Vielen Dank! Auf Wiedersehen!", "ar": "شكراً جزيلاً! مع السلامة!" }
+    ]
+  },
+  "pron": [
+    {
+      "focus": "ng / nk",
+      "explain": [
+        "{{ng}} في الألماني صوت واحد بيطلع من الأنف، زي {{sing}} و {{long}} بالإنجليزي. الـ {{g}} مابتتنطقش لوحدها: ماتقولش «كرويتسونج» ولا «إنتشولديجونج»؛ الصوت بيقف في الأنف.",
+        "{{nk}} زي {{Bank}} و {{links}}: نفس صوت الأنف ده، وبعده {{k}} واضحة."
+      ],
+      "words": ["Kreuzung", "Entschuldigung", "Wohnung", "jung", "Hunger", "Bank", "links"]
+    },
+    {
+      "focus": "-chen / -schen",
+      "explain": [
+        "{{-chen}} في آخر الكلمة بتتنطق بصوت {{ich}} الناعم اللي أخدناه، مش «شن»: {{Mädchen}}، {{Hähnchen}}. أما {{sch}} فهي الشين العادية: {{Menschen}}، {{Tisch}}.",
+        "معلومة تريّحك: أي اسم بينتهي بـ {{-chen}} محايد دايماً: {{das Mädchen}}، {{das Hähnchen}}، {{das Brötchen}}."
+      ],
+      "pairs": [["Kirche", "Kirsche"], ["mich", "misch"]],
+      "words": ["Mädchen", "Hähnchen", "Brötchen", "Menschen", "Tisch", "Fisch"]
+    }
+  ],
+  "culture": [
+    "في أغلب المدن الألمانية مافيش حد على باب الأتوبيس أو المترو بيشوف تذكرتك. بتشتري الـ {{Fahrkarte}} من المكنة أو من الأبلكيشن قبل ما تركب، وساعات لازم تختمها في مكنة صغيرة جوه. لو الكمسري ({{Kontrolleur}}) لقاك من غير تذكرة حتدفع غرامة. فيه اشتراك شهري اسمه {{Deutschlandticket}} بينفع في المواصلات المحلية والقطورات الإقليمية في ألمانيا كلها، بس مش في القطر السريع {{ICE}}.",
+    "الألمان بيستنوا الإشارة الحمرا حتى لو الشارع فاضي، خصوصاً لو فيه أطفال. وخد بالك من حارة العجل ({{Radweg}}) على الرصيف، غالباً لونها أحمر أو عليها رسمة عجلة: ماتمشيش فيها، العجل بيبقى سريع ومش حيستناك.",
+    "في امتحان {{A1}} جزء السماع فيه إعلانات في المحطة ووصف طريق. ركّز على {{links}} و {{rechts}} و {{geradeaus}} وعلى الأرقام: رقم الأتوبيس ورقم الرصيف ({{Gleis}})."
+  ]
+}

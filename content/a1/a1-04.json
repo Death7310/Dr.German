@@ -1,0 +1,219 @@
+{
+  "id": "a1-04",
+  "track": "general",
+  "level": "A1",
+  "title": { "de": "Essen und Trinken", "ar": "الأكل والشرب", "en": "Food and drink" },
+  "goals": [
+    { "ar": "تطلب أكل وشرب بأدب في الكافيه أو المطعم بـ {{Ich möchte …}} و {{Ich nehme …}}." },
+    { "ar": "تقول بتحب إيه ومابتحبش إيه، وتقول إنك جعان أو عطشان." },
+    { "ar": "تقول إنك مابتاكلش لحم خنزير وتسأل الأكل فيه كحول ولا لأ." },
+    { "ar": "تطلب الحساب وتدفع، وتعرف إمتى تقول {{nicht}} وإمتى تقول {{kein}}." }
+  ],
+  "vocab": [
+    { "id": "a1-04-v01", "de": "das Brot", "pos": "n", "g": "n", "pl": "die Brote", "ar": "عيش", "en": "bread", "ex": { "de": "Das Brot ist sehr lecker.", "ar": "العيش ده طعمه حلو أوي.", "en": "The bread is very tasty." }, "note": "العيش الألماني أنواعه كتير، وأغلبه غامق وتقيل. العيش الصغير بتاع الفطار اسمه {{das Brötchen}}." },
+    { "id": "a1-04-v02", "de": "der Käse", "pos": "n", "g": "m", "pl": "-", "ar": "جبنة", "en": "cheese", "ex": { "de": "Ich esse Brot mit Käse.", "ar": "أنا باكل عيش بجبنة.", "en": "I eat bread with cheese." }, "note": "مذكر، يعني في المفعول: {{Ich nehme den Käse}}." },
+    { "id": "a1-04-v03", "de": "das Wasser", "pos": "n", "g": "n", "pl": "-", "ar": "مية", "en": "water", "ex": { "de": "Ein Wasser, bitte.", "ar": "مية، لو سمحت.", "en": "A water, please." }, "note": "في المطعم المية مش ببلاش. لو عايزها من غير غاز قول {{stilles Wasser}}." },
+    { "id": "a1-04-v04", "de": "der Kaffee", "pos": "n", "g": "m", "pl": "die Kaffees", "ar": "قهوة", "en": "coffee", "ex": { "de": "Ich trinke Kaffee ohne Zucker.", "ar": "أنا بشرب القهوة من غير سكر.", "en": "I drink coffee without sugar." }, "note": "«قهوة» عندنا مؤنثة، بس {{der Kaffee}} مذكر: {{einen Kaffee}}. والقهوة العادية هنا فلتر، مش تركي." },
+    { "id": "a1-04-v05", "de": "der Tee", "pos": "n", "g": "m", "pl": "die Tees", "ar": "شاي", "en": "tea", "ex": { "de": "Möchten Sie einen Tee?", "ar": "حضرتك تحب تشرب شاي؟", "en": "Would you like a tea?" }, "note": "الشاي الأحمر اللي بنشربه في مصر اسمه هنا {{Schwarztee}}. لو قلت {{Tee}} بس ممكن يسألوك أنهي نوع." },
+    { "id": "a1-04-v06", "de": "die Milch", "pos": "n", "g": "f", "pl": "-", "ar": "لبن", "en": "milk", "ex": { "de": "Tee mit Milch, bitte.", "ar": "شاي بلبن، لو سمحت.", "en": "Tea with milk, please." } },
+    { "id": "a1-04-v07", "de": "das Fleisch", "pos": "n", "g": "n", "pl": "-", "ar": "لحمة", "en": "meat", "ex": { "de": "Isst du Fleisch?", "ar": "إنت بتاكل لحمة؟", "en": "Do you eat meat?" }, "note": "{{Fleisch}} لوحدها ممكن تبقى أي لحمة. البقري {{Rindfleisch}}، والخنزير {{Schweinefleisch}}." },
+    { "id": "a1-04-v08", "de": "das Hähnchen", "pos": "n", "g": "n", "pl": "die Hähnchen", "ar": "فراخ (أكل)", "en": "chicken (food)", "ex": { "de": "Ich nehme Reis mit Hähnchen.", "ar": "أنا حاخد رز بالفراخ.", "en": "I'll have rice with chicken." }, "note": "أي اسم آخره {{-chen}} محايد، زي {{das Mädchen}}، والجمع زي المفرد." },
+    { "id": "a1-04-v09", "de": "der Fisch", "pos": "n", "g": "m", "pl": "die Fische", "ar": "سمك", "en": "fish", "ex": { "de": "Der Fisch schmeckt gut.", "ar": "السمك طعمه حلو.", "en": "The fish tastes good." } },
+    { "id": "a1-04-v10", "de": "der Reis", "pos": "n", "g": "m", "pl": "-", "ar": "رز", "en": "rice", "ex": { "de": "Möchtest du Reis oder Brot?", "ar": "تحب رز ولا عيش؟", "en": "Would you like rice or bread?" } },
+    { "id": "a1-04-v11", "de": "das Gemüse", "pos": "n", "g": "n", "pl": "-", "ar": "خضار", "en": "vegetables", "ex": { "de": "Ich möchte Reis mit Gemüse.", "ar": "أنا عايز رز بالخضار.", "en": "I would like rice with vegetables." }, "note": "كلمة مفرد بتعبّر عن الخضار كله: {{Das Gemüse ist frisch}}." },
+    { "id": "a1-04-v12", "de": "das Obst", "pos": "n", "g": "n", "pl": "-", "ar": "فاكهة", "en": "fruit", "ex": { "de": "Obst ist gesund.", "ar": "الفاكهة مفيدة للصحة.", "en": "Fruit is healthy." }, "note": "{{Obst}} مابتتجمعش؛ هي الفاكهة كلها مع بعض." },
+    { "id": "a1-04-v13", "de": "der Apfel", "pos": "n", "g": "m", "pl": "die Äpfel", "ar": "تفاحة", "en": "apple", "ex": { "de": "Ich esse einen Apfel.", "ar": "أنا باكل تفاحة.", "en": "I am eating an apple." }, "note": "مذكر: {{einen Apfel}}. وفي الجمع النقطتين على الـ {{a}}: {{die Äpfel}}." },
+    { "id": "a1-04-v14", "de": "das Ei", "pos": "n", "g": "n", "pl": "die Eier", "ar": "بيضة", "en": "egg", "ex": { "de": "Ich möchte zwei Eier.", "ar": "أنا عايز بيضتين.", "en": "I would like two eggs." } },
+    { "id": "a1-04-v15", "de": "der Zucker", "pos": "n", "g": "m", "pl": "-", "ar": "سكر", "en": "sugar", "ex": { "de": "Nehmen Sie Zucker?", "ar": "حضرتك بتاخد سكر؟", "en": "Do you take sugar?" } },
+    { "id": "a1-04-v16", "de": "das Salz", "pos": "n", "g": "n", "pl": "-", "ar": "ملح", "en": "salt", "ex": { "de": "Ich esse ohne Salz.", "ar": "أنا باكل من غير ملح.", "en": "I eat without salt." } },
+    { "id": "a1-04-v17", "de": "die Suppe", "pos": "n", "g": "f", "pl": "die Suppen", "ar": "شوربة", "en": "soup", "ex": { "de": "Die Suppe ist sehr gut.", "ar": "الشوربة حلوة أوي.", "en": "The soup is very good." } },
+    { "id": "a1-04-v18", "de": "das Frühstück", "pos": "n", "g": "n", "pl": "die Frühstücke", "ar": "فطار", "en": "breakfast", "ex": { "de": "Mein Frühstück: Brot, Käse und Tee.", "ar": "فطاري: عيش وجبنة وشاي.", "en": "My breakfast: bread, cheese and tea." }, "note": "الفطار الألماني غالباً عيش وزبدة وجبنة ومربى وبيضة." },
+    { "id": "a1-04-v19", "de": "das Mittagessen", "pos": "n", "g": "n", "pl": "die Mittagessen", "ar": "غدا", "en": "lunch", "ex": { "de": "Das Mittagessen in der Klinik ist gut.", "ar": "الغدا في المستشفى كويس.", "en": "Lunch at the hospital is good." }, "note": "الألمان بيتغدوا بدري، حوالي 12 الضهر. وأغلب المستشفيات فيها كانتين {{die Kantine}}." },
+    { "id": "a1-04-v20", "de": "das Abendessen", "pos": "n", "g": "n", "pl": "die Abendessen", "ar": "عشا", "en": "dinner / supper", "ex": { "de": "Zum Abendessen esse ich Brot und Käse.", "ar": "أنا باتعشى عيش وجبنة.", "en": "For dinner I eat bread and cheese." }, "note": "عند ناس كتير العشا أكل بارد: عيش وجبنة. وبيسموه كمان {{das Abendbrot}}." },
+    { "id": "a1-04-v21", "de": "essen", "pos": "v", "forms": "ich esse, du isst, er isst", "ar": "ياكل", "en": "to eat", "ex": { "de": "Was isst du?", "ar": "إنت بتاكل إيه؟", "en": "What are you eating?" }, "note": "مع {{du}} و {{er}} الـ {{e}} بتبقى {{i}}: {{du isst}}، {{er isst}}، الاتنين نفس الشكل." },
+    { "id": "a1-04-v22", "de": "trinken", "pos": "v", "forms": "ich trinke, du trinkst, er trinkt", "ar": "يشرب", "en": "to drink", "ex": { "de": "Ich trinke Wasser.", "ar": "أنا بشرب مية.", "en": "I drink water." } },
+    { "id": "a1-04-v23", "de": "nehmen", "pos": "v", "forms": "ich nehme, du nimmst, er nimmt", "ar": "ياخد", "en": "to take / to have (order)", "ex": { "de": "Ich nehme die Suppe.", "ar": "أنا حاخد الشوربة.", "en": "I'll have the soup." }, "note": "في المطعم {{Ich nehme …}} يعني «حاخد …»، وده طلب عادي ومؤدب. وخد بالك: {{du nimmst}}، {{er nimmt}} بـ {{mm}}." },
+    { "id": "a1-04-v24", "de": "mögen", "pos": "v", "forms": "ich mag, du magst, er mag", "ar": "يحب (حاجة بشكل عام)", "en": "to like", "ex": { "de": "Ich mag Fisch.", "ar": "أنا بحب السمك.", "en": "I like fish." }, "note": "{{ich mag}} و {{er mag}} من غير أي نهاية. للأكل والحاجات {{mögen}}؛ أما {{lieben}} فأقوى، للعيلة والناس القريبين." },
+    { "id": "a1-04-v25", "de": "möchten", "pos": "v", "forms": "ich möchte, du möchtest, er möchte", "ar": "عايز (بأدب)", "en": "would like", "ex": { "de": "Ich möchte einen Kaffee.", "ar": "أنا عايز قهوة.", "en": "I would like a coffee." }, "note": "دي الكلمة اللي حتستخدمها في كل طلب: في المطعم، في الصيدلية، عند الموظف." },
+    { "id": "a1-04-v26", "de": "bestellen", "pos": "v", "forms": "ich bestelle, du bestellst, er bestellt", "ar": "يطلب (أكل أو حاجة)", "en": "to order", "ex": { "de": "Wir möchten bestellen.", "ar": "إحنا عايزين نطلب.", "en": "We would like to order." } },
+    { "id": "a1-04-v27", "de": "bezahlen", "pos": "v", "forms": "ich bezahle, du bezahlst, er bezahlt", "ar": "يدفع", "en": "to pay", "ex": { "de": "Ich bezahle den Kaffee.", "ar": "أنا حدفع حق القهوة.", "en": "I'll pay for the coffee." }, "note": "بالألماني بتدفع الحاجة نفسها من غير «حق»: {{den Kaffee bezahlen}}." },
+    { "id": "a1-04-v28", "de": "schmecken", "pos": "v", "forms": "es schmeckt, sie schmecken", "ar": "طعمه حلو / يعجب (في الأكل)", "en": "to taste (good)", "ex": { "de": "Schmeckt es?", "ar": "الأكل عاجبك؟", "en": "Do you like the food?" }, "note": "الفاعل هو الأكل، مش إنت: {{Die Suppe schmeckt}}، {{Die Äpfel schmecken}}. والرد: {{Ja, es schmeckt sehr gut!}}" },
+    { "id": "a1-04-v29", "de": "der Hunger", "pos": "n", "g": "m", "pl": "-", "ar": "جوع", "en": "hunger", "ex": { "de": "Ich habe Hunger.", "ar": "أنا جعان.", "en": "I am hungry." }, "note": "بالحرف «عندي جوع»: {{Ich habe Hunger}}. ماتقولش {{Ich bin Hunger}} عشان {{I am hungry}}." },
+    { "id": "a1-04-v30", "de": "der Durst", "pos": "n", "g": "m", "pl": "-", "ar": "عطش", "en": "thirst", "ex": { "de": "Hast du Durst?", "ar": "إنت عطشان؟", "en": "Are you thirsty?" } },
+    { "id": "a1-04-v31", "de": "die Speisekarte", "pos": "n", "g": "f", "pl": "die Speisekarten", "ar": "المنيو", "en": "menu", "ex": { "de": "Die Speisekarte ist auf Deutsch.", "ar": "المنيو بالألماني.", "en": "The menu is in German." } },
+    { "id": "a1-04-v32", "de": "die Rechnung", "pos": "n", "g": "f", "pl": "die Rechnungen", "ar": "الحساب / الفاتورة", "en": "bill", "ex": { "de": "Die Rechnung, bitte!", "ar": "الحساب، لو سمحت!", "en": "The bill, please!" }, "note": "الجرسون مابيجيبش الحساب لوحده؛ لازم تطلبه إنت." },
+    { "id": "a1-04-v33", "de": "lecker", "pos": "adj", "ar": "طعمه حلو / لذيذ", "en": "tasty, delicious", "ex": { "de": "Das Hähnchen ist sehr lecker.", "ar": "الفراخ طعمها حلو أوي.", "en": "The chicken is very tasty." } },
+    { "id": "a1-04-v34", "de": "ohne", "pos": "prep", "ar": "من غير", "en": "without", "ex": { "de": "Einen Tee ohne Zucker, bitte.", "ar": "شاي من غير سكر، لو سمحت.", "en": "A tea without sugar, please." }, "note": "غالباً بعدها اسم من غير أداة: {{ohne Zucker}}، {{ohne Fleisch}}، {{ohne Alkohol}}." },
+    { "id": "a1-04-v35", "de": "mit", "pos": "prep", "ar": "بـ (مع)", "en": "with", "ex": { "de": "Ich esse Reis mit Fisch.", "ar": "أنا باكل رز بالسمك.", "en": "I eat rice with fish." }, "note": "«قهوة بلبن» و«رز بالسمك»: الـ «بـ» المصرية هنا {{mit}}." }
+  ],
+  "phrases": [
+    { "id": "a1-04-p01", "de": "Ich esse kein Schweinefleisch.", "ar": "أنا ماباكلش لحم خنزير.", "en": "I don't eat pork.", "note": "جملة مهمة جداً، قولها بثقة. ولو حبيت توضح: {{Ich bin Muslim}} أو للست {{Ich bin Muslimin}}." },
+    { "id": "a1-04-p02", "de": "Ist das ohne Alkohol?", "ar": "ده من غير كحول؟", "en": "Is this alcohol-free?", "alt": ["Ist das alkoholfrei?"], "note": "اسأل على الصوص والحلويات كمان؛ ساعات بيبقى فيهم نبيذ." },
+    { "id": "a1-04-p03", "de": "Ist da Schweinefleisch drin?", "ar": "فيه لحم خنزير؟", "en": "Is there pork in it?" },
+    { "id": "a1-04-p04", "de": "Die Speisekarte, bitte.", "ar": "المنيو، لو سمحت.", "en": "The menu, please." },
+    { "id": "a1-04-p05", "de": "Was möchten Sie trinken?", "ar": "حضرتك تحب تشرب إيه؟", "en": "What would you like to drink?" },
+    { "id": "a1-04-p06", "de": "Ich möchte ein Wasser, bitte.", "ar": "أنا عايز مية، لو سمحت.", "en": "I would like a water, please." },
+    { "id": "a1-04-p07", "de": "Ich hätte gern einen Kaffee.", "ar": "ممكن قهوة، لو سمحت؟", "en": "I'd like a coffee, please.", "note": "{{Ich hätte gern}} أدب شوية من {{Ich möchte}}. احفظها كتلة واحدة زي ما هي." },
+    { "id": "a1-04-p08", "de": "Was nehmen Sie?", "ar": "حضرتك حتاخد إيه؟", "en": "What will you have?" },
+    { "id": "a1-04-p09", "de": "Ich nehme das Hähnchen mit Reis.", "ar": "أنا حاخد الفراخ بالرز.", "en": "I'll have the chicken with rice." },
+    { "id": "a1-04-p10", "de": "Ohne Fleisch, bitte.", "ar": "من غير لحمة، لو سمحت.", "en": "Without meat, please." },
+    { "id": "a1-04-p11", "de": "Guten Appetit!", "ar": "بالهنا والشفا!", "en": "Enjoy your meal!", "note": "بتتقال قبل الأكل. والرد: {{Danke, gleichfalls!}} يعني «وإنت كمان»." },
+    { "id": "a1-04-p12", "de": "Schmeckt es Ihnen?", "ar": "الأكل عاجب حضرتك؟", "en": "Are you enjoying the food?" },
+    { "id": "a1-04-p13", "de": "Das schmeckt sehr gut!", "ar": "ده طعمه حلو أوي!", "en": "That tastes very good!" },
+    { "id": "a1-04-p14", "de": "Ich habe keinen Hunger.", "ar": "أنا مش جعان.", "en": "I'm not hungry." },
+    { "id": "a1-04-p15", "de": "Zahlen, bitte!", "ar": "الحساب، لو سمحت!", "en": "The bill, please!", "note": "نفس معنى {{Die Rechnung, bitte!}} بالظبط." },
+    { "id": "a1-04-p16", "de": "Zusammen oder getrennt?", "ar": "مع بعض ولا كل واحد لوحده؟", "en": "Together or separately?", "note": "الجرسون بيسأل كده لما تكونوا أكتر من واحد. في ألمانيا عادي جداً كل واحد يدفع بتاعه." },
+    { "id": "a1-04-p17", "de": "Stimmt so.", "ar": "خلّي الباقي.", "en": "Keep the change.", "note": "بتقولها وإنت بتدفع عشان تسيب بقشيش." }
+  ],
+  "grammar": [
+    {
+      "id": "a1-04-g01",
+      "title": { "de": "Akkusativ: den, einen, keinen", "ar": "المفعول به: المذكر بس اللي بيتغير" },
+      "explain": [
+        "في جملة {{Ich esse einen Apfel}} فيه اللي بيعمل الحاجة ({{ich}})، وفيه الحاجة اللي بتتعمل ({{einen Apfel}}). التانية دي اسمها المفعول به، وبالألماني {{Akkusativ}}.",
+        "الخبر الحلو: المذكر بس هو اللي بيتغير. {{der}} بتبقى {{den}}، و {{ein}} بتبقى {{einen}}، و {{kein}} بتبقى {{keinen}}. المؤنث والمحايد والجمع زي ما هما بالظبط.",
+        "يعني اسأل نفسك سؤال واحد: الاسم ده مذكر؟ لو أيوه زوّد {{-en}}: {{der Kaffee}} ← {{Ich trinke den Kaffee}}. لو لأ ماتغيرش حاجة: {{die Suppe}} ← {{Ich esse die Suppe}}.",
+        "أفعال الوحدة دي كلها بتاخد مفعول: {{essen}}، {{trinken}}، {{nehmen}}، {{möchten}}، {{mögen}}، {{bestellen}}، {{bezahlen}}. و {{haben}} كمان، عشان كده قلنا قبل كده {{Ich habe einen Bruder}}.",
+        "إلا {{sein}}! بعد {{sein}} مافيش مفعول، الاسم بيفضل زي ما هو: {{Das ist ein Apfel}}، مش {{Das ist einen Apfel}}."
+      ],
+      "table": {
+        "head": ["", "maskulin", "feminin", "neutral", "Plural"],
+        "rows": [
+          ["Nominativ", "der / ein / kein Apfel", "die / eine / keine Suppe", "das / ein / kein Ei", "die / – / keine Eier"],
+          ["Akkusativ", "den / einen / keinen Apfel", "die / eine / keine Suppe", "das / ein / kein Ei", "die / – / keine Eier"]
+        ]
+      },
+      "contrast": "في المصري مافيش أي علامة على المفعول: «باكل تفاحة» و«التفاحة حلوة» نفس الكلمة. والإنجليزي نفس الحكاية: {{an apple}} في الحالتين. عشان كده الغلطة المشهورة {{Ich möchte ein Kaffee}} أو {{Ich habe ein Bruder}}، والصح {{einen Kaffee}} و {{einen Bruder}}. والغلطة العكسية إنك تزوّد {{-en}} لكل حاجة، فتقول {{einen Suppe}} أو {{einen Ei}}. افتكر: المذكر بس.",
+      "examples": [
+        { "de": "Ich trinke einen Kaffee.", "ar": "أنا حشرب قهوة.", "en": "I'll drink a coffee." },
+        { "de": "Ich nehme den Fisch.", "ar": "أنا حاخد السمك.", "en": "I'll have the fish." },
+        { "de": "Er isst eine Suppe.", "ar": "هو بياكل شوربة.", "en": "He is eating a soup." },
+        { "de": "Wir bestellen ein Hähnchen.", "ar": "إحنا حنطلب فرخة.", "en": "We are ordering a chicken." }
+      ]
+    },
+    {
+      "id": "a1-04-g02",
+      "title": { "de": "möchten – höflich bestellen", "ar": "الطلب بأدب" },
+      "explain": [
+        "{{möchten}} هي «عايز» المؤدبة. دي اللي بتستخدمها في المطعم والكافيه وعند الموظف: {{Ich möchte einen Tee}}.",
+        "تصريفها: {{ich möchte}}، {{du möchtest}}، {{er/sie möchte}}، {{wir möchten}}، {{Sie möchten}}. خد بالك: {{ich}} و {{er}} نفس الشكل بالظبط، ومن غير {{t}} في الآخر.",
+        "بعدها الحاجة اللي عايزها بتبقى {{Akkusativ}}: {{Ich möchte einen Apfel}}. ولو عايز تعمل حاجة، الفعل التاني بيروح آخر الجملة زي ما هو: {{Ich möchte bestellen}}، {{Was möchten Sie trinken?}}",
+        "في المطعم فيه كمان {{Ich nehme …}} يعني «حاخد …»، و {{Ich hätte gern …}} وهي أدب أكتر. التلاتة صح وعادي.",
+        "{{mögen}} حاجة تانية: إنك بتحب الحاجة بشكل عام. {{Ich mag Fisch}} = بحب السمك. {{Ich möchte Fisch}} = عايز سمك دلوقتي."
+      ],
+      "table": {
+        "head": ["", "möchten", "mögen", "nehmen"],
+        "rows": [
+          ["ich", "möchte", "mag", "nehme"],
+          ["du", "möchtest", "magst", "nimmst"],
+          ["er / sie", "möchte", "mag", "nimmt"],
+          ["wir", "möchten", "mögen", "nehmen"],
+          ["Sie", "möchten", "mögen", "nehmen"]
+        ]
+      },
+      "contrast": "اللي بيفكر بالإنجليزي بيترجم {{I want}} فيقول للجرسون {{Ich will einen Kaffee}}. دي صح نحوياً، بس تقيلة في المطعم، كأنك بتقول «هات قهوة». و«عايز» عندنا مؤدبة عادي، فمقابلها {{Ich möchte}} مش {{Ich will}}. وغلطة تانية: {{er möchtet}}. الصح {{er möchte}}، زي {{ich}}.",
+      "examples": [
+        { "de": "Ich möchte einen Tee, bitte.", "ar": "أنا عايز شاي، لو سمحت.", "en": "I would like a tea, please." },
+        { "de": "Was möchten Sie?", "ar": "حضرتك عايز إيه؟", "en": "What would you like?" },
+        { "de": "Möchtest du ein Ei?", "ar": "تحب بيضة؟", "en": "Would you like an egg?" },
+        { "de": "Ich mag Käse.", "ar": "أنا بحب الجبنة.", "en": "I like cheese." }
+      ]
+    },
+    {
+      "id": "a1-04-g03",
+      "title": { "de": "nicht oder kein?", "ar": "النفي بطريقتين" },
+      "explain": [
+        "في المصري عندنا نفيين: «ما…ش» مع الفعل (ماباكلش) و«مش» مع الباقي (مش جعان). في الألماني برضه نفيين، بس التقسيمة مختلفة خالص.",
+        "{{kein}} بتنفي الاسم. استخدمها لما الاسم يكون من غير أداة أو مع {{ein}}: {{Ich esse Fleisch}} ← {{Ich esse kein Fleisch}}، و {{Ich habe einen Apfel}} ← {{Ich habe keinen Apfel}}.",
+        "و {{kein}} بتتصرّف زي {{ein}} بالظبط، يعني المذكر في المفعول بيبقى {{keinen}}: {{Ich habe keinen Hunger}}، {{Ich trinke keinen Kaffee}}.",
+        "{{nicht}} بتنفي أي حاجة تانية: الفعل ({{Die Suppe schmeckt nicht}})، الصفة ({{Der Kaffee ist nicht gut}})، والاسم اللي معاه {{der/die/das}} أو {{mein}} ({{Das ist nicht mein Kaffee}}).",
+        "مكان {{nicht}}: في آخر الجملة لما بتنفي الفعل، وقبل الصفة على طول. وماتحطهاش قبل الفعل زي {{don't}} في الإنجليزي."
+      ],
+      "table": {
+        "head": ["positiv", "negativ"],
+        "rows": [
+          ["Ich esse Fleisch.", "Ich esse kein Fleisch."],
+          ["Ich habe einen Apfel.", "Ich habe keinen Apfel."],
+          ["Ich habe Hunger.", "Ich habe keinen Hunger."],
+          ["Die Suppe schmeckt.", "Die Suppe schmeckt nicht."],
+          ["Der Kaffee ist gut.", "Der Kaffee ist nicht gut."],
+          ["Ich nehme den Fisch.", "Ich nehme den Fisch nicht."]
+        ]
+      },
+      "contrast": "عشان «ماباكلش» النفي فيها على الفعل، المصري بيقول {{Ich esse nicht Fleisch}}. غلط: الألماني بينفي اللحمة نفسها، كأنك بتقول «باكل ولا لحمة»: {{Ich esse kein Fleisch}}. ونفس الحكاية «مش جعان»: مش {{Ich habe nicht Hunger}}، الصح {{Ich habe keinen Hunger}}. واللي بيفكر بالإنجليزي بيحط النفي قبل الفعل زي {{I don't eat}}، فيقول {{Ich nicht esse}}. في الألماني الفعل في المكان التاني دايماً.",
+      "examples": [
+        { "de": "Ich esse kein Schweinefleisch.", "ar": "أنا ماباكلش لحم خنزير.", "en": "I don't eat pork." },
+        { "de": "Ich trinke keinen Alkohol.", "ar": "أنا مابشربش كحول.", "en": "I don't drink alcohol." },
+        { "de": "Die Suppe schmeckt nicht.", "ar": "الشوربة طعمها مش حلو.", "en": "The soup doesn't taste good." },
+        { "de": "Das ist nicht mein Kaffee.", "ar": "دي مش قهوتي.", "en": "That is not my coffee." }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "a1-04-d01", "type": "cloze", "g": "a1-04-g01", "de": "Ich trinke ___ Kaffee.", "answer": ["einen"], "options": ["einen", "ein", "eine"], "ar": "أنا حشرب قهوة.", "why": "{{der Kaffee}} مذكر، والمذكر في المفعول {{einen}}." },
+    { "id": "a1-04-d02", "type": "cloze", "g": "a1-04-g01", "de": "Er isst ___ Apfel.", "answer": ["einen"], "options": ["ein", "einen", "eine"], "ar": "هو بياكل تفاحة.", "why": "{{der Apfel}} مذكر ← {{einen Apfel}}." },
+    { "id": "a1-04-d03", "type": "cloze", "g": "a1-04-g01", "de": "Wir nehmen ___ Suppe.", "answer": ["eine"], "options": ["einen", "eine", "ein"], "ar": "إحنا حناخد شوربة.", "why": "{{die Suppe}} مؤنث، والمؤنث مابيتغيرش." },
+    { "id": "a1-04-d04", "type": "cloze", "g": "a1-04-g01", "de": "Ich nehme ___ Fisch.", "answer": ["den"], "options": ["der", "das", "den"], "ar": "أنا حاخد السمك.", "why": "{{der Fisch}} مذكر ← في المفعول {{den Fisch}}." },
+    { "id": "a1-04-d05", "type": "choice", "g": "a1-04-g01", "q": { "ar": "أنهي جملة صح؟" }, "options": ["Das ist ein Apfel.", "Das ist einen Apfel.", "Das sind einen Apfel."], "answer": 0, "why": "بعد {{sein}} مافيش مفعول، فالاسم بيفضل {{ein Apfel}}." },
+    { "id": "a1-04-d06", "type": "cloze", "g": "a1-04-g02", "de": "Ich ___ einen Tee, bitte.", "answer": ["möchte"], "options": ["möchte", "möchtest", "möchten"], "ar": "أنا عايز شاي، لو سمحت.", "why": "مع {{ich}}: {{möchte}} من غير نهاية زيادة." },
+    { "id": "a1-04-d07", "type": "order", "g": "a1-04-g02", "tokens": ["Möchten", "Sie", "einen", "Kaffee?"], "ar": "حضرتك تحب قهوة؟", "why": "سؤال آه/لأ: الفعل الأول، و {{einen Kaffee}} عشان مذكر ومفعول." },
+    { "id": "a1-04-d08", "type": "choice", "g": "a1-04-g02", "q": { "ar": "الجرسونة سألتك: {{Was möchten Sie?}} وإنت عايز مية. تقول إيه؟" }, "options": ["Ich möchte ein Wasser, bitte.", "Ich will Wasser!", "Ich bin Wasser."], "answer": 0, "why": "{{Ich möchte}} هي الطريقة المؤدبة. {{Ich will}} تقيلة في المطعم." },
+    { "id": "a1-04-d09", "type": "translate", "g": "a1-04-g02", "ar": "تحب بيضة؟ (لصاحبك)", "answer": ["Möchtest du ein Ei?"], "why": "مع {{du}}: {{möchtest}}. و {{das Ei}} محايد، فبيفضل {{ein}}." },
+    { "id": "a1-04-d10", "type": "cloze", "g": "a1-04-g02", "de": "Ich ___ Fisch.", "answer": ["mag"], "options": ["mag", "möchte", "mögen"], "ar": "أنا بحب السمك (على طول).", "why": "بتحب حاجة بشكل عام = {{mögen}}، ومع {{ich}}: {{mag}}." },
+    { "id": "a1-04-d11", "type": "cloze", "g": "a1-04-g03", "de": "Er trinkt ___ Milch.", "answer": ["keine"], "options": ["keine", "kein", "nicht"], "ar": "هو مابيشربش لبن.", "why": "اسم من غير أداة ← {{kein}}. و {{die Milch}} مؤنث ← {{keine}}." },
+    { "id": "a1-04-d12", "type": "cloze", "g": "a1-04-g03", "de": "Ich habe ___ Hunger.", "answer": ["keinen"], "options": ["nicht", "kein", "keinen"], "ar": "أنا مش جعان.", "why": "{{der Hunger}} مذكر ومفعول بعد {{haben}} ← {{keinen}}." },
+    { "id": "a1-04-d13", "type": "cloze", "g": "a1-04-g03", "de": "Die Suppe schmeckt ___.", "answer": ["nicht"], "options": ["kein", "nicht", "keine"], "ar": "الشوربة طعمها مش حلو.", "why": "هنا بتنفي الفعل، مش اسم ← {{nicht}} في الآخر." },
+    { "id": "a1-04-d14", "type": "order", "g": "a1-04-g03", "tokens": ["Ich", "trinke", "keinen", "Alkohol."], "ar": "أنا مابشربش كحول.", "why": "{{der Alkohol}} مذكر ومفعول ← {{keinen}}، والفعل في المكان التاني." },
+    { "id": "a1-04-d15", "type": "choice", "g": "a1-04-g03", "q": { "ar": "أنهي جملة معناها «أنا مابشربش قهوة»؟" }, "options": ["Ich trinke nicht Kaffee.", "Ich trinke keinen Kaffee.", "Ich nicht trinke Kaffee."], "answer": 1, "why": "الاسم من غير أداة بيتنفي بـ {{kein}}، والفعل مايتحركش من المكان التاني." },
+    { "id": "a1-04-d16", "type": "translate", "ar": "أنا ماباكلش لحم خنزير.", "answer": ["Ich esse kein Schweinefleisch."], "why": "{{das Schweinefleisch}} محايد ← {{kein}}، مش {{nicht}}." },
+    { "id": "a1-04-d17", "type": "translate", "ar": "ده من غير كحول؟", "answer": ["Ist das ohne Alkohol?", "Ist das alkoholfrei?"], "why": "سؤال آه/لأ: الفعل {{ist}} الأول." },
+    { "id": "a1-04-d18", "type": "order", "tokens": ["Wir", "möchten", "bitte", "bezahlen."], "ar": "إحنا عايزين ندفع، لو سمحت.", "why": "{{möchten}} في المكان التاني، والفعل التاني {{bezahlen}} في الآخر." }
+  ],
+  "dialogue": {
+    "title": { "de": "Mittagessen im Café", "ar": "غدا في الكافيه" },
+    "voices": { "B": "f", "A": "f", "K": "m" },
+    "lines": [
+      { "s": "B", "de": "Guten Tag! Was möchten Sie trinken?", "ar": "نهاركم سعيد! تحبوا تشربوا إيه؟" },
+      { "s": "A", "de": "Ich nehme einen Kaffee mit Milch.", "ar": "أنا حاخد قهوة بلبن." },
+      { "s": "K", "de": "Und ich möchte einen Tee ohne Zucker, bitte.", "ar": "وأنا عايز شاي من غير سكر، لو سمحتي." },
+      { "s": "B", "de": "Gerne. Und was möchten Sie essen?", "ar": "حاضر. وتحبوا تاكلوا إيه؟" },
+      { "s": "A", "de": "Die Gemüsesuppe, bitte.", "ar": "شوربة الخضار، لو سمحتي." },
+      { "s": "K", "de": "Was ist das hier?", "ar": "وده إيه؟" },
+      { "s": "B", "de": "Das ist Gulasch mit Reis.", "ar": "ده جولاش بالرز، يعني لحمة بالصلصة." },
+      { "s": "K", "de": "Ist da Schweinefleisch drin?", "ar": "فيه لحم خنزير؟" },
+      { "s": "B", "de": "Ja, das ist mit Schweinefleisch.", "ar": "أيوه، فيه لحم خنزير." },
+      { "s": "K", "de": "Ich esse kein Schweinefleisch. Ich nehme den Fisch.", "ar": "أنا ماباكلش لحم خنزير. حاخد السمك." },
+      { "s": "A", "de": "Der Fisch hier ist sehr gut.", "ar": "السمك هنا حلو أوي." },
+      { "s": "B", "de": "Schmeckt es Ihnen?", "ar": "الأكل عاجبكم؟" },
+      { "s": "A", "de": "Ja, die Suppe ist sehr lecker!", "ar": "أيوه، الشوربة طعمها حلو أوي!" },
+      { "s": "K", "de": "Der Fisch schmeckt auch gut. Zahlen, bitte!", "ar": "والسمك كمان طعمه حلو. الحساب، لو سمحتي!" },
+      { "s": "B", "de": "Zusammen oder getrennt?", "ar": "مع بعض ولا كل واحد لوحده؟" },
+      { "s": "K", "de": "Getrennt, bitte.", "ar": "كل واحد لوحده، لو سمحتي." }
+    ]
+  },
+  "pron": [
+    {
+      "focus": "ö",
+      "explain": [
+        "{{ö}} صوت مش موجود في العربي. قول {{e}} الطويلة اللي في {{Tee}}، ومن غير ما تحرك لسانك دوّر شفايفك لقدام كأنك حتقول «أو». الصوت اللي طلع هو {{ö}}.",
+        "ماتنطقهاش «أو» ولا «إي»، عشان المعنى بيتغير: {{schon}} يعني «خلاص / فعلاً»، و {{schön}} يعني «حلو»."
+      ],
+      "pairs": [["schon", "schön"], ["Sohn", "Söhne"], ["Tochter", "Töchter"]],
+      "words": ["möchten", "mögen", "schön", "Söhne", "Töchter"]
+    },
+    {
+      "focus": "ü",
+      "explain": [
+        "نفس الفكرة: قول «إي» الطويلة اللي في {{Sie}}، وثبّت لسانك، ودوّر شفايفك كأنك بتصفّر. ده {{ü}}.",
+        "المصريين ساعات بيقولوها «يو» أو «إي». الاتنين غلط وبيغيروا الكلمة: {{vier}} رقم 4، و {{für}} يعني «عشان»."
+      ],
+      "pairs": [["vier", "für"], ["Mutter", "Mütter"], ["Bruder", "Brüder"]],
+      "words": ["Frühstück", "Gemüse", "fünf", "Brüder", "für"]
+    }
+  ],
+  "culture": [
+    "في المطعم الألماني الجرسون مابيجيبش الحساب لوحده، ومش قلة ذوق إنك تنده: {{Zahlen, bitte!}}. والبقشيش حوالي 5 لـ 10%، وبتقوله وإنت بتدفع: لو الحساب 18 قول {{20, bitte}}، أو قول {{Stimmt so}}.",
+    "لحم الخنزير موجود في حاجات كتير: أغلب السجق {{Wurst}}، والجيلاتين في الحلويات، وساعات في الشوربة والصوص. اسأل على طول من غير كسوف: {{Ist da Schweinefleisch drin?}} وفي كانتين المستشفى غالباً فيه أكل نباتي {{vegetarisch}}، وده أسهل اختيار.",
+    "الغدا في الشغل بدري، حوالي 12 الضهر. وقبل الأكل بيقولوا {{Guten Appetit!}}، وفي المستشفى حتسمع الزملا يقولوا لبعض {{Mahlzeit!}} كتحية وقت الغدا."
+  ]
+}

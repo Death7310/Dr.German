@@ -1,0 +1,166 @@
+{
+  "id": "med-04",
+  "track": "medical",
+  "level": "MED",
+  "title": { "de": "Anamnese II: Vegetative Anamnese", "ar": "التاريخ المرضي ٢: الوظايف الحيوية", "en": "History taking II: vegetative history" },
+  "goals": [
+    { "ar": "تسأل المريض عن الشهية والوزن والعطش بأسئلة قصيرة وواضحة." },
+    { "ar": "تسأل عن النوم والعرق بالليل والإخراج والتبول من غير ما تحرج المريض." },
+    { "ar": "تحوّل كلام المريض زي {{Teerstuhl}} و {{Brennen beim Wasserlassen}} للمصطلح اللي بتكتبه في التقرير: {{Meläna}} و {{Dysurie}}." }
+  ],
+  "vocab": [
+    { "id": "med-04-v01", "de": "der Appetit", "pos": "n", "g": "m", "pl": "-", "ar": "النفس للأكل / الشهية", "en": "appetite", "ex": { "de": "Mein Appetit ist in letzter Zeit schlecht.", "ar": "نفسي مسدودة عن الأكل الفترة الأخيرة.", "en": "My appetite has been poor lately." } },
+    { "id": "med-04-v02", "de": "die Appetitlosigkeit", "fach": "die Inappetenz", "pos": "n", "g": "f", "pl": "-", "ar": "نفس مسدودة عن الأكل", "ar_tech": "فقدان الشهية", "en": "loss of appetite", "ex": { "de": "Seit wann haben Sie keinen Appetit mehr?", "ar": "من إمتى ونفسك مسدودة عن الأكل؟", "en": "Since when have you had no appetite?" }, "ex_fach": { "de": "Der Patient berichtet über Inappetenz seit drei Wochen.", "ar": "المريض بيقول إن عنده فقدان شهية من تلات أسابيع." } },
+    { "id": "med-04-v03", "de": "das Gewicht", "pos": "n", "g": "n", "pl": "die Gewichte", "ar": "الوزن", "en": "weight", "ex": { "de": "Ist Ihr Gewicht gleich geblieben?", "ar": "وزنك زي ما هو؟", "en": "Has your weight stayed the same?" } },
+    { "id": "med-04-v04", "de": "der Gewichtsverlust", "pos": "n", "g": "m", "pl": "-", "ar": "نزول في الوزن", "en": "weight loss", "ex": { "de": "Der Gewichtsverlust macht mir Sorgen.", "ar": "نزول الوزن ده قالقني.", "en": "The weight loss worries me." }, "note": "مافيش مصطلح لاتيني هنا: الدكاترة بيكتبوا {{Gewichtsverlust}} أو {{Gewichtsabnahme}}. المهم تكتب الكمية والمدة: {{Gewichtsverlust von 6 kg in 2 Monaten}}." },
+    { "id": "med-04-v05", "de": "die Blähungen", "fach": "der Meteorismus", "pos": "n", "g": "pl", "ar": "انتفاخ / غازات", "ar_tech": "انتفاخ البطن", "en": "bloating, wind", "ex": { "de": "Nach dem Essen habe ich oft Blähungen.", "ar": "بعد الأكل ببقى منفوخ كتير.", "en": "I often get bloated after eating." }, "ex_fach": { "de": "Die Patientin klagt über Meteorismus nach dem Essen.", "ar": "المريضة بتشتكي من انتفاخ في البطن بعد الأكل." } },
+    { "id": "med-04-v06", "de": "der Stuhlgang", "fach": "die Defäkation", "pos": "n", "g": "m", "pl": "-", "ar": "دخول الحمّام (للبراز)", "ar_tech": "التبرز", "en": "bowel movement", "ex": { "de": "Ist Ihr Stuhlgang regelmäßig?", "ar": "بتدخل الحمّام بانتظام؟", "en": "Are your bowel movements regular?" }, "ex_fach": { "de": "Der Patient gibt Schmerzen bei der Defäkation an.", "ar": "المريض بيقول إن عنده ألم وقت التبرز." }, "note": "في التقرير بيكتبوا {{Stuhlgang}} كتير برضه. مع المريض قول {{Stuhlgang}} أو {{auf die Toilette gehen}}، وماتستخدمش كلمات الشارع حتى لو المريض قالها." },
+    { "id": "med-04-v07", "de": "Blut im Stuhl", "fach": "die Hämatochezie", "pos": "phrase", "ar": "دم في البراز", "ar_tech": "تبرز دموي", "en": "blood in the stool", "ex": { "de": "Ich habe gestern Blut im Stuhl gesehen.", "ar": "شفت دم في البراز إمبارح.", "en": "I saw blood in my stool yesterday." }, "ex_fach": { "de": "Seit zwei Tagen besteht eine Hämatochezie.", "ar": "في تبرز دموي من يومين." }, "note": "{{Hämatochezie}} = دم أحمر فاتح مع البراز. لو البراز إسود يبقى {{Meläna}}." },
+    { "id": "med-04-v08", "de": "der Teerstuhl", "fach": "die Meläna", "pos": "n", "g": "m", "pl": "-", "ar": "براز إسود زي الزفت", "ar_tech": "براز أسود قطراني", "en": "tarry stool, melaena", "ex": { "de": "Ist der Stuhl schwarz wie Teer?", "ar": "البراز إسود زي الزفت؟", "en": "Is the stool black like tar?" } },
+    { "id": "med-04-v09", "de": "das Wasserlassen", "fach": "die Miktion", "pos": "n", "g": "n", "pl": "-", "ar": "التبول (دخول الحمّام)", "ar_tech": "التبول", "en": "urination", "ex": { "de": "Ist beim Wasserlassen alles normal?", "ar": "التبول عندك طبيعي؟", "en": "Is everything normal when you pass water?" } },
+    { "id": "med-04-v10", "de": "Brennen beim Wasserlassen", "fach": "die Dysurie", "pos": "phrase", "ar": "حرقان في البول", "ar_tech": "عسر التبول", "en": "burning on urination", "ex": { "de": "Ich habe seit gestern Brennen beim Wasserlassen.", "ar": "البول بيحرقني من إمبارح.", "en": "I have had burning on urination since yesterday." }, "ex_fach": { "de": "Die Patientin klagt über Dysurie und Pollakisurie.", "ar": "المريضة بتشتكي من حرقان وكثرة في التبول." } },
+    { "id": "med-04-v11", "de": "häufiges Wasserlassen", "fach": "die Pollakisurie", "pos": "phrase", "ar": "دخول الحمّام كتير (للبول)", "ar_tech": "كثرة التبول", "en": "frequent urination", "ex": { "de": "Ich muss sehr oft auf die Toilette, aber es kommt nur wenig.", "ar": "بدخل الحمّام كتير أوي، بس بينزل شوية صغيرين.", "en": "I have to go to the toilet very often, but only a little comes out." } },
+    { "id": "med-04-v12", "de": "nächtliches Wasserlassen", "fach": "die Nykturie", "pos": "phrase", "ar": "القومة بالليل للحمّام (للبول)", "ar_tech": "التبول الليلي", "en": "passing urine at night", "ex": { "de": "Ich muss nachts dreimal zur Toilette.", "ar": "بقوم بالليل تلات مرات أدخل الحمّام.", "en": "I have to go to the toilet three times a night." }, "ex_fach": { "de": "Es besteht eine Nykturie (dreimal pro Nacht).", "ar": "في تبول ليلي (تلات مرات في الليلة)." } },
+    { "id": "med-04-v13", "de": "Blut im Urin", "fach": "die Hämaturie", "pos": "phrase", "ar": "دم في البول", "ar_tech": "بيلة دموية", "en": "blood in the urine", "ex": { "de": "Mein Urin war heute Morgen rot.", "ar": "البول كان لونه أحمر النهارده الصبح.", "en": "My urine was red this morning." } },
+    { "id": "med-04-v14", "de": "vermehrter Durst", "fach": "die Polydipsie", "pos": "phrase", "ar": "عطش زيادة", "ar_tech": "عطاش", "en": "increased thirst", "ex": { "de": "Ich habe ständig Durst und trinke sehr viel.", "ar": "أنا عطشان على طول وبشرب كتير أوي.", "en": "I am always thirsty and drink a lot." } },
+    { "id": "med-04-v15", "de": "die Schlafstörungen", "fach": "die Insomnie", "pos": "n", "g": "pl", "ar": "مشاكل في النوم / أرق", "ar_tech": "أرق", "en": "sleep problems, insomnia", "ex": { "de": "Ich habe seit Monaten Schlafstörungen.", "ar": "نومي متلخبط من شهور.", "en": "I have had trouble sleeping for months." }, "ex_fach": { "de": "Er berichtet über Ein- und Durchschlafstörungen.", "ar": "بيقول إنه بياخد وقت على ما ينام وبيصحى بالليل." }, "note": "في التقرير كتير بيكتبوا {{Ein- und Durchschlafstörungen}} بدل {{Insomnie}}، والاتنين صح." },
+    { "id": "med-04-v16", "de": "der Nachtschweiß", "pos": "n", "g": "m", "pl": "-", "ar": "عرق بالليل", "ar_tech": "تعرق ليلي", "en": "night sweats", "ex": { "de": "Wachen Sie nachts nass geschwitzt auf?", "ar": "بتصحى بالليل غرقان عرق؟", "en": "Do you wake up at night drenched in sweat?" }, "note": "الدكاترة نفسهم بيقولوا ويكتبوا {{Nachtschweiß}}. اسأل: لازم تغيّر هدومك أو الملاية؟ ده اللي بيفرّق العرق العادي من العرق المهم." },
+    { "id": "med-04-v17", "de": "der Schüttelfrost", "pos": "n", "g": "m", "pl": "-", "ar": "رعشة برد", "ar_tech": "قشعريرة", "en": "chills, rigors", "ex": { "de": "Hatten Sie Fieber mit Schüttelfrost?", "ar": "جالك سخونية مع رعشة برد؟", "en": "Did you have a fever with chills?" } },
+    { "id": "med-04-v18", "de": "der Auswurf", "fach": "das Sputum", "pos": "n", "g": "m", "pl": "-", "ar": "بلغم", "ar_tech": "بلغم", "en": "sputum, phlegm", "ex": { "de": "Der Auswurf ist gelb.", "ar": "البلغم لونه أصفر.", "en": "The phlegm is yellow." } },
+    { "id": "med-04-v19", "de": "der Bluthusten", "fach": "die Hämoptyse", "pos": "n", "g": "m", "pl": "-", "ar": "كحة بدم", "ar_tech": "نفث الدم", "en": "coughing up blood", "ex": { "de": "Haben Sie Blut gehustet?", "ar": "كحيت دم؟", "en": "Have you coughed up blood?" }, "ex_fach": { "de": "Eine Hämoptyse wird verneint.", "ar": "المريض نافي إنه كح دم." } },
+    { "id": "med-04-v20", "de": "zunehmen", "pos": "v", "forms": "er nimmt zu · nahm zu · hat zugenommen", "ar": "يتخن / يزيد في الوزن", "en": "to gain weight", "ex": { "de": "Ich habe drei Kilo zugenommen.", "ar": "تخنت تلاتة كيلو.", "en": "I have put on three kilos." } },
+    { "id": "med-04-v21", "de": "abnehmen", "pos": "v", "forms": "er nimmt ab · nahm ab · hat abgenommen", "ar": "يخس", "en": "to lose weight", "ex": { "de": "Ich habe ohne Diät fünf Kilo abgenommen.", "ar": "خسيت خمسة كيلو من غير رجيم.", "en": "I have lost five kilos without dieting." }, "note": "{{abnehmen}} ليها معنى تاني في المستشفى: {{Blut abnehmen}} = ياخد عينة دم." },
+    { "id": "med-04-v22", "de": "schwitzen", "pos": "v", "forms": "er schwitzt · schwitzte · hat geschwitzt", "ar": "يعرق", "en": "to sweat", "ex": { "de": "Ich schwitze nachts sehr stark.", "ar": "بعرق جامد أوي بالليل.", "en": "I sweat heavily at night." } },
+    { "id": "med-04-v23", "de": "schlafen", "pos": "v", "forms": "er schläft · schlief · hat geschlafen", "ar": "ينام", "en": "to sleep", "ex": { "de": "Wie viele Stunden schlafen Sie pro Nacht?", "ar": "بتنام كام ساعة في الليلة؟", "en": "How many hours do you sleep per night?" } },
+    { "id": "med-04-v24", "de": "einschlafen", "pos": "v", "forms": "er schläft ein · schlief ein · ist eingeschlafen", "ar": "ينام (يروح في النوم)", "en": "to fall asleep", "ex": { "de": "Ich kann abends schlecht einschlafen.", "ar": "بالليل بلاقي صعوبة إني أنام.", "en": "I find it hard to fall asleep in the evening." } },
+    { "id": "med-04-v25", "de": "durchschlafen", "pos": "v", "forms": "er schläft durch · schlief durch · hat durchgeschlafen", "ar": "ينام للصبح من غير ما يصحى", "en": "to sleep through the night", "ex": { "de": "Ich schlafe nicht mehr durch.", "ar": "مابقتش بنام للصبح من غير ما أصحى.", "en": "I no longer sleep through the night." } },
+    { "id": "med-04-v26", "de": "aufwachen", "pos": "v", "forms": "er wacht auf · wachte auf · ist aufgewacht", "ar": "يصحى", "en": "to wake up", "ex": { "de": "Ich wache jede Nacht um drei Uhr auf.", "ar": "بصحى كل ليلة الساعة تلاتة.", "en": "I wake up every night at three o'clock." } },
+    { "id": "med-04-v27", "de": "sich verändern", "pos": "v", "forms": "er verändert sich · veränderte sich · hat sich verändert", "ar": "يتغيّر", "en": "to change", "ex": { "de": "Hat sich Ihr Gewicht verändert?", "ar": "وزنك اتغيّر؟", "en": "Has your weight changed?" } },
+    { "id": "med-04-v28", "de": "schlucken", "pos": "v", "forms": "er schluckt · schluckte · hat geschluckt", "ar": "يبلع", "en": "to swallow", "ex": { "de": "Tut es beim Schlucken weh?", "ar": "بيوجعك وإنت بتبلع؟", "en": "Does it hurt when you swallow?" } },
+    { "id": "med-04-v29", "de": "in letzter Zeit", "pos": "phrase", "ar": "الفترة الأخيرة", "en": "lately, recently", "ex": { "de": "Ich bin in letzter Zeit oft müde.", "ar": "الفترة الأخيرة ببقى تعبان كتير.", "en": "I have often been tired lately." } },
+    { "id": "med-04-v30", "de": "ungewollt", "pos": "adv", "ar": "من غير ما يقصد", "en": "unintentionally", "ex": { "de": "Der Patient hat ungewollt sechs Kilo abgenommen.", "ar": "المريض خس ستة كيلو من غير ما يقصد.", "en": "The patient has unintentionally lost six kilos." } },
+    { "id": "med-04-v31", "de": "die Verdauung", "pos": "n", "g": "f", "pl": "-", "ar": "الهضم", "en": "digestion", "ex": { "de": "Wie ist Ihre Verdauung?", "ar": "الهضم عندك عامل إيه؟", "en": "How is your digestion?" } },
+    { "id": "med-04-v32", "de": "der Urin", "pos": "n", "g": "m", "pl": "-", "ar": "البول", "en": "urine", "ex": { "de": "Ist Ihr Urin dunkler als sonst?", "ar": "البول لونه أغمق من العادي؟", "en": "Is your urine darker than usual?" } },
+    { "id": "med-04-v33", "de": "das Kilo", "pos": "n", "g": "n", "pl": "die Kilos", "ar": "كيلو", "en": "kilo", "ex": { "de": "Ich wiege jetzt achtzig Kilo.", "ar": "وزني دلوقتي تمانين كيلو.", "en": "I now weigh eighty kilos." }, "note": "بعد الرقم بنقول {{fünf Kilo}} من غير {{-s}}." }
+  ],
+  "phrases": [
+    { "id": "med-04-p01", "de": "Jetzt habe ich noch ein paar allgemeine Fragen.", "ar": "دلوقتي عندي كام سؤال عام كمان.", "en": "Now I have a few more general questions." },
+    { "id": "med-04-p02", "de": "Wie ist Ihr Appetit?", "ar": "نفسك للأكل عاملة إيه؟", "en": "How is your appetite?" },
+    { "id": "med-04-p03", "de": "Haben Sie in letzter Zeit ab- oder zugenommen?", "ar": "وزنك نقص ولا زاد الفترة الأخيرة؟", "en": "Have you lost or gained weight recently?" },
+    { "id": "med-04-p04", "de": "Wie viele Kilo haben Sie abgenommen, und in welcher Zeit?", "ar": "خسيت كام كيلو، وفي مدة أد إيه؟", "en": "How many kilos have you lost, and over what period?" },
+    { "id": "med-04-p05", "de": "Haben Sie ungewollt abgenommen?", "ar": "الوزن نزل لوحده من غير ما تقصد؟", "en": "Have you lost weight unintentionally?" },
+    { "id": "med-04-p06", "de": "Schwitzen Sie nachts stark?", "ar": "بتعرق جامد بالليل؟", "en": "Do you sweat a lot at night?" },
+    { "id": "med-04-p07", "de": "Können Sie gut ein- und durchschlafen?", "ar": "بتنام بسهولة وبتكمّل نومك للصبح؟", "en": "Can you fall asleep and stay asleep well?" },
+    { "id": "med-04-p08", "de": "Wie oft haben Sie Stuhlgang?", "ar": "بتدخل الحمّام كام مرة؟", "en": "How often do you have a bowel movement?" },
+    { "id": "med-04-p09", "de": "Hat sich Ihr Stuhlgang verändert?", "ar": "في حاجة اتغيّرت في دخولك الحمّام؟", "en": "Have your bowel habits changed?" },
+    { "id": "med-04-p10", "de": "Ist Ihnen Blut im Stuhl aufgefallen?", "ar": "لاحظت دم في البراز؟", "en": "Have you noticed blood in your stool?" },
+    { "id": "med-04-p11", "de": "Haben Sie schwarzen Stuhl bemerkt?", "ar": "لاحظت إن البراز لونه إسود؟", "en": "Have you noticed black stools?" },
+    { "id": "med-04-p12", "de": "Haben Sie Probleme beim Wasserlassen?", "ar": "عندك أي مشكلة في البول؟", "en": "Do you have any problems passing water?" },
+    { "id": "med-04-p13", "de": "Brennt es beim Wasserlassen?", "ar": "البول بيحرقك؟", "en": "Does it burn when you pass water?" },
+    { "id": "med-04-p14", "de": "Wie oft müssen Sie nachts zur Toilette?", "ar": "بتقوم بالليل تدخل الحمّام كام مرة؟", "en": "How often do you have to go to the toilet at night?" },
+    { "id": "med-04-p15", "de": "Haben Sie in letzter Zeit mehr Durst als sonst?", "ar": "الفترة الأخيرة بتعطش أكتر من العادي؟", "en": "Have you been more thirsty than usual lately?" },
+    { "id": "med-04-p16", "de": "Haben Sie beim Husten Auswurf?", "ar": "بتطلّع بلغم مع الكحة؟", "en": "Do you bring up phlegm when you cough?" },
+    { "id": "med-04-p17", "de": "Welche Farbe hat der Auswurf?", "ar": "البلغم لونه إيه؟", "en": "What colour is the phlegm?" },
+    { "id": "med-04-p18", "de": "Ist Ihnen sonst noch etwas aufgefallen?", "ar": "لاحظت أي حاجة تانية؟", "en": "Have you noticed anything else?" }
+  ],
+  "grammar": [
+    {
+      "id": "med-04-g01",
+      "title": { "de": "Trennbare Verben: zunehmen, abnehmen, einschlafen", "ar": "الأفعال اللي بتتفصل في أسئلة الوزن والنوم" },
+      "explain": [
+        "أفعال زي {{zunehmen}} و {{abnehmen}} و {{einschlafen}} و {{aufwachen}} ليها بادئة ({{zu-}}، {{ab-}}، {{ein-}}، {{auf-}}) بتتفصل في المضارع وتروح آخر الجملة: {{Ich wache nachts oft auf.}}",
+        "في Perfekt الـ {{ge-}} بتدخل في النص بين البادئة والفعل: {{zugenommen}}، {{abgenommen}}، {{eingeschlafen}}، {{aufgewacht}}.",
+        "مع فعل ناقص زي {{können}} الفعل بيرجع كامل في الآخر: {{Können Sie gut einschlafen?}}",
+        "{{einschlafen}} و {{aufwachen}} بياخدوا {{sein}} في Perfekt عشان فيهم تغيير حالة (من صاحي لنايم أو العكس): {{Ich bin um drei Uhr aufgewacht.}} أما {{zunehmen}} و {{abnehmen}} و {{durchschlafen}} فبياخدوا {{haben}}.",
+        "حيلة مفيدة: سؤال واحد يغطي الاتنين: {{Haben Sie ab- oder zugenommen?}} الشرطة بعد {{ab-}} معناها إن باقي الكلمة جاي بعدين."
+      ],
+      "table": { "head": ["Infinitiv", "Präsens", "Perfekt"], "rows": [["zunehmen", "er nimmt zu", "hat zugenommen"], ["abnehmen", "er nimmt ab", "hat abgenommen"], ["einschlafen", "er schläft ein", "ist eingeschlafen"], ["durchschlafen", "er schläft durch", "hat durchgeschlafen"], ["aufwachen", "er wacht auf", "ist aufgewacht"]] },
+      "contrast": "في المصري بنقول «تخنت» أو «خسيت» بكلمة واحدة، فالدارس العربي بينسى البادئة في آخر الجملة ويقول {{Ich nehme}} بس، ودي معناها «باخد». واللي بيفكر بالإنجليزي بيقول {{Ich habe Gewicht verloren}}: مفهومة بس أقل طبيعية، الألماني بيقول {{Ich habe abgenommen}}. وغلط مشهور كمان: {{geabnommen}}، والصح {{abgenommen}}.",
+      "examples": [
+        { "de": "Haben Sie in letzter Zeit ab- oder zugenommen?", "ar": "وزنك نقص ولا زاد الفترة الأخيرة؟", "en": "Have you lost or gained weight recently?" },
+        { "de": "Ich habe zwei Kilo abgenommen.", "ar": "خسيت اتنين كيلو.", "en": "I have lost two kilos." },
+        { "de": "Ich wache nachts oft auf.", "ar": "بصحى كتير بالليل.", "en": "I often wake up at night." },
+        { "de": "Sind Sie gestern gut eingeschlafen?", "ar": "عرفت تنام كويس إمبارح؟", "en": "Did you fall asleep easily yesterday?" }
+      ]
+    },
+    {
+      "id": "med-04-g02",
+      "title": { "de": "beim + Infinitiv: beim Wasserlassen", "ar": "«وإنت بتعمل كذا» بـ beim + فعل" },
+      "explain": [
+        "عشان تسأل العرض بيحصل إمتى، الألماني بياخد الفعل ويخليه اسم: {{schlucken}} تبقى {{das Schlucken}}. وبعدين يحط قبله {{beim}}: {{Schmerzen beim Schlucken}} = وجع وإنت بتبلع.",
+        "{{beim}} = {{bei dem}}. الاسم اللي جاي من فعل دايماً محايد ({{das}})، عشان كده دايماً {{beim}}، مش {{bei der}} ولا {{bei}} لوحدها.",
+        "الاسم ده بيتكتب بحرف كبير زي أي اسم: {{beim Atmen}}، {{beim Essen}}، {{beim Husten}}، {{beim Wasserlassen}}.",
+        "الجملة كده بتفضل قصيرة وواضحة للمريض: {{Brennt es beim Wasserlassen?}} أسهل من جملة طويلة بـ {{wenn}}."
+      ],
+      "table": { "head": ["Verb", "beim …"], "rows": [["atmen", "beim Atmen"], ["schlucken", "beim Schlucken"], ["husten", "beim Husten"], ["essen", "beim Essen"], ["Wasser lassen", "beim Wasserlassen"], ["Treppen steigen", "beim Treppensteigen"]] },
+      "contrast": "بالمصري بنقول «وإنت بتبلع» بجملة كاملة، وبالإنجليزي {{when swallowing}}. الدارس بيترجم حرف بحرف ويقول {{wenn Sie schlucken}}، ودي مش غلط بس طويلة، أو بيكتب {{bei schlucken}} بحرف صغير ومن غير {{-m}}، ودي غلط. افتكر القاعدة: {{beim}} + فعل بحرف كبير.",
+      "examples": [
+        { "de": "Haben Sie Schmerzen beim Schlucken?", "ar": "عندك وجع وإنت بتبلع؟", "en": "Do you have pain when swallowing?" },
+        { "de": "Brennt es beim Wasserlassen?", "ar": "البول بيحرقك؟", "en": "Does it burn when you pass water?" },
+        { "de": "Beim Husten habe ich Schmerzen in der Brust.", "ar": "لما بكح صدري بيوجعني.", "en": "When I cough I have chest pain." }
+      ]
+    },
+    {
+      "id": "med-04-g03",
+      "title": { "de": "Hat sich … verändert? – in letzter Zeit", "ar": "السؤال عن التغيير: Hat sich … verändert?" },
+      "explain": [
+        "أسهل قالب تسأل بيه عن أي وظيفة في الجسم: {{Hat sich Ihr … in letzter Zeit verändert?}} وتحط مكان النقط: {{Appetit}}، {{Gewicht}}، {{Schlaf}}، {{Stuhlgang}}.",
+        "الفعل {{sich verändern}} منعكس، يعني لازم {{sich}}. من غيرها الجملة غلط.",
+        "{{hat}} ولا {{haben}}؟ على حسب الفاعل: مفرد {{Hat sich Ihr Appetit verändert?}}، جمع {{Haben sich Ihre Beschwerden verändert?}} و {{verändert}} دايماً في الآخر.",
+        "{{in letzter Zeit}} = الفترة الأخيرة. حطها بعد الفاعل وقبل {{verändert}}."
+      ],
+      "contrast": "بالمصري «اتغيّر» كلمة واحدة من غير ضمير، وبالإنجليزي {{has changed}} برضه من غير ضمير. عشان كده العربي والإنجليزي بيقولوا {{Hat Ihr Appetit verändert?}} وده غلط، لازم {{sich}}. وخد بالك: ماتترجمش «الفترة الأخيرة» بـ {{die letzte Periode}}، لأن {{Periode}} مع المريضة معناها الدورة الشهرية.",
+      "examples": [
+        { "de": "Hat sich Ihr Appetit in letzter Zeit verändert?", "ar": "نفسك للأكل اتغيّرت الفترة الأخيرة؟", "en": "Has your appetite changed recently?" },
+        { "de": "Haben sich Ihre Beschwerden verändert?", "ar": "الأعراض اتغيّرت؟", "en": "Have your symptoms changed?" },
+        { "de": "Mein Schlaf hat sich in letzter Zeit verändert.", "ar": "نومي اتغيّر الفترة الأخيرة.", "en": "My sleep has changed recently." }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "med-04-d01", "type": "cloze", "g": "med-04-g01", "de": "Haben Sie in letzter Zeit ___?", "answer": ["abgenommen"], "options": ["abgenommen", "geabnommen", "abnehmen"], "ar": "خسيت الفترة الأخيرة؟", "why": "في Perfekt الـ {{ge-}} بتدخل بين {{ab}} و {{nommen}}." },
+    { "id": "med-04-d02", "type": "cloze", "g": "med-04-g01", "de": "Ich ___ jede Nacht um vier Uhr auf.", "answer": ["wache"], "options": ["wache", "aufwache", "wachen"], "ar": "بصحى كل ليلة الساعة أربعة.", "why": "في المضارع {{auf}} بتتفصل وتروح آخر الجملة." },
+    { "id": "med-04-d03", "type": "choice", "g": "med-04-g01", "q": { "ar": "عايز تقول «رحت في النوم على طول». أنهي جملة صح؟" }, "options": ["Ich bin sofort eingeschlafen.", "Ich habe sofort eingeschlafen.", "Ich bin sofort geeinschlafen."], "answer": 0, "why": "{{einschlafen}} فيه تغيير حالة فبياخد {{sein}}، والـ {{ge-}} في النص: {{eingeschlafen}}." },
+    { "id": "med-04-d04", "type": "order", "g": "med-04-g01", "tokens": ["Wann", "wachen", "Sie", "morgens", "auf?"], "ar": "بتصحى الصبح الساعة كام؟", "why": "{{wachen}} في المكان التاني و {{auf}} في الآخر." },
+    { "id": "med-04-d05", "type": "translate", "g": "med-04-g01", "ar": "تخنت أربعة كيلو.", "answer": ["Ich habe vier Kilo zugenommen.", "Ich habe 4 Kilo zugenommen."], "why": "{{zunehmen}} في Perfekt: {{hat zugenommen}}." },
+    { "id": "med-04-d06", "type": "cloze", "g": "med-04-g02", "de": "Haben Sie Schmerzen ___ Wasserlassen?", "answer": ["beim"], "options": ["beim", "bei", "bei der"], "ar": "عندك وجع وإنت بتعمل بول؟", "why": "{{das Wasserlassen}} محايد، فـ {{bei dem}} = {{beim}}." },
+    { "id": "med-04-d07", "type": "cloze", "g": "med-04-g02", "de": "Tut es beim ___ weh?", "answer": ["Schlucken"], "options": ["Schlucken", "schlucken", "geschluckt"], "ar": "بيوجعك وإنت بتبلع؟", "why": "بعد {{beim}} الفعل بيبقى اسم وبيتكتب بحرف كبير." },
+    { "id": "med-04-d08", "type": "choice", "g": "med-04-g02", "q": { "ar": "المريض بيقول «بنهج وأنا طالع السلم». أنهي جملة صح؟" }, "options": ["Ich habe Atemnot beim Treppensteigen.", "Ich habe Atemnot bei Treppensteigen.", "Ich habe Atemnot beim treppensteigen."], "answer": 0, "why": "{{beim}} بالـ {{-m}}، والاسم بحرف كبير." },
+    { "id": "med-04-d09", "type": "translate", "g": "med-04-g02", "ar": "البول بيحرقني.", "answer": ["Es brennt beim Wasserlassen.", "Beim Wasserlassen brennt es.", "Ich habe Brennen beim Wasserlassen."], "why": "{{beim Wasserlassen}} = وأنا بعمل بول." },
+    { "id": "med-04-d10", "type": "cloze", "g": "med-04-g03", "de": "Hat ___ Ihr Appetit verändert?", "answer": ["sich"], "options": ["sich", "Ihnen", "es"], "ar": "نفسك للأكل اتغيّرت؟", "why": "{{sich verändern}} منعكس، ماينفعش من غير {{sich}}." },
+    { "id": "med-04-d11", "type": "cloze", "g": "med-04-g03", "de": "___ sich Ihre Beschwerden in letzter Zeit verändert?", "answer": ["Haben"], "options": ["Haben", "Hat", "Sind"], "ar": "الأعراض اتغيّرت الفترة الأخيرة؟", "why": "{{Beschwerden}} جمع، فالفعل {{haben}}." },
+    { "id": "med-04-d12", "type": "order", "g": "med-04-g03", "tokens": ["Hat", "sich", "Ihr", "Stuhlgang", "verändert?"], "ar": "دخولك الحمّام اتغيّر؟", "why": "{{Hat}} في الأول، {{sich}} بعده، و {{verändert}} في الآخر." },
+    { "id": "med-04-d13", "type": "translate", "g": "med-04-g03", "ar": "وزنك اتغيّر الفترة الأخيرة؟", "answer": ["Hat sich Ihr Gewicht in letzter Zeit verändert?", "Hat sich in letzter Zeit Ihr Gewicht verändert?"], "why": "القالب: {{Hat sich … in letzter Zeit verändert?}}" },
+    { "id": "med-04-d14", "type": "choice", "q": { "ar": "المريض بيقوم بالليل تلات مرات يعمل بول. تكتب إيه في التقرير؟" }, "options": ["Nykturie", "Pollakisurie", "Dysurie"], "answer": 0, "why": "{{Nykturie}} = التبول بالليل، {{Pollakisurie}} = كتير طول اليوم، {{Dysurie}} = حرقان." },
+    { "id": "med-04-d15", "type": "choice", "q": { "ar": "المريض قال إن البراز إسود زي الزفت. المصطلح إيه؟" }, "options": ["Meläna", "Hämatochezie", "Hämaturie"], "answer": 0, "why": "{{Meläna}} = براز إسود، {{Hämatochezie}} = دم أحمر مع البراز، {{Hämaturie}} = دم في البول." },
+    { "id": "med-04-d16", "type": "translate", "ar": "بتعرق جامد بالليل؟ (للمريض)", "answer": ["Schwitzen Sie nachts stark?", "Schwitzen Sie nachts sehr stark?", "Schwitzen Sie nachts viel?"], "why": "{{schwitzen}} = يعرق، و {{nachts}} = بالليل." }
+  ],
+  "dialogue": {
+    "title": { "de": "Auf der Station: ungewollter Gewichtsverlust", "ar": "في القسم: نزول في الوزن من غير سبب" },
+    "voices": { "A": "f", "P": "m" },
+    "lines": [
+      { "s": "A", "de": "Herr Krüger, jetzt habe ich noch ein paar allgemeine Fragen. Wie ist Ihr Appetit?", "ar": "يا أستاذ كروجر، دلوقتي عندي كام سؤال عام كمان. نفسك للأكل عاملة إيه؟" },
+      { "s": "P", "de": "Nicht so gut. Seit etwa zwei Monaten habe ich kaum Hunger.", "ar": "مش أوي. بقالي حوالي شهرين نفسي مسدودة." },
+      { "s": "A", "de": "Haben Sie in letzter Zeit ab- oder zugenommen?", "ar": "وزنك نقص ولا زاد الفترة الأخيرة؟" },
+      { "s": "P", "de": "Abgenommen, ungefähr sechs Kilo in zwei Monaten. Und ich mache keine Diät.", "ar": "نقص، حوالي ستة كيلو في شهرين. ومش عامل رجيم." },
+      { "s": "A", "de": "Hatten Sie Fieber oder Schüttelfrost?", "ar": "جالك سخونية أو رعشة برد؟" },
+      { "s": "P", "de": "Fieber nicht. Aber ich schwitze nachts sehr stark.", "ar": "سخونية لأ. بس بعرق جامد أوي بالليل." },
+      { "s": "A", "de": "So stark, dass Sie den Schlafanzug wechseln müssen?", "ar": "لدرجة إنك لازم تغيّر البيجامة؟" },
+      { "s": "P", "de": "Ja, fast jede Nacht. Ich wache nass geschwitzt auf.", "ar": "أيوه، كل ليلة تقريباً. بصحى غرقان عرق." },
+      { "s": "A", "de": "Und sonst? Können Sie gut einschlafen?", "ar": "وغير كده؟ بتنام بسهولة؟" },
+      { "s": "P", "de": "Einschlafen geht. Aber durchschlafen kann ich nicht mehr.", "ar": "النوم نفسه ماشي. بس مابقتش بكمّل نومي للصبح." },
+      { "s": "A", "de": "Hat sich Ihr Stuhlgang verändert? Ist Ihnen Blut im Stuhl aufgefallen?", "ar": "في حاجة اتغيّرت في دخولك الحمّام؟ لاحظت دم في البراز؟" },
+      { "s": "P", "de": "Nein, alles wie immer. Kein Blut, und schwarz war er auch nicht.", "ar": "لأ، كله زي ما هو. مافيش دم، ولا كان إسود." },
+      { "s": "A", "de": "Und beim Wasserlassen? Brennt es, oder müssen Sie nachts oft zur Toilette?", "ar": "والبول؟ بيحرقك، ولا بتقوم بالليل كتير تدخل الحمّام؟" },
+      { "s": "P", "de": "Es brennt nicht. Nachts muss ich einmal raus, aber das ist schon lange so.", "ar": "مابيحرقنيش. بقوم بالليل مرة واحدة، بس ده من زمان." },
+      { "s": "A", "de": "Gut. Ich fasse kurz zusammen: Sie haben in zwei Monaten ungewollt sechs Kilo abgenommen und schwitzen nachts stark. Habe ich das richtig verstanden?", "ar": "تمام. ألخّص بسرعة: حضرتك خسيت ستة كيلو في شهرين من غير ما تقصد، وبتعرق جامد بالليل. فهمت صح؟" },
+      { "s": "P", "de": "Ja, genau.", "ar": "أيوه، بالظبط." },
+      { "s": "A", "de": "Vielen Dank. Das müssen wir genau abklären. Ich untersuche Sie jetzt, und danach nehmen wir Blut ab.", "ar": "شكراً جزيلاً. ده لازم نعرف سببه بالظبط. حكشف عليك دلوقتي، وبعد كده حناخد عينة دم." }
+    ]
+  },
+  "culture": [
+    "في امتحان {{FSP}} الممتحن مستني منك تسأل الوظايف الحيوية كلها بسرعة وبترتيب ثابت: الشهية، الوزن، العطش، النوم، العرق، الإخراج، التبول. ابدأ بجملة تمهيدية زي {{Jetzt habe ich noch ein paar allgemeine Fragen}} عشان المريض مايستغربش إنك بتسأله عن الحمّام وهو جاي بوجع في صدره.",
+    "{{B-Symptomatik}} = سخونية فوق 38، عرق بالليل لدرجة إن المريض يغيّر هدومه، ونزول في الوزن من غير قصد (أكتر من 10% في 6 شهور). لو لقيت أي واحد منهم، قوله صريح وإنت بتعرض الحالة على الأخصائي.",
+    "في التقرير لو كل حاجة طبيعية بيكتبوا جملة واحدة: {{Vegetative Anamnese: unauffällig}}. ولو في حاجة مش طبيعية، اكتبها هي واللي طبيعي: {{Appetit vermindert, Gewichtsverlust von 6 kg in 2 Monaten, Nachtschweiß. Miktion und Stuhlgang unauffällig.}}"
+  ]
+}

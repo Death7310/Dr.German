@@ -1,0 +1,190 @@
+{
+  "id": "a1-07",
+  "track": "general",
+  "level": "A1",
+  "title": { "de": "Einkaufen", "ar": "الشرا والأسعار", "en": "Shopping and prices" },
+  "goals": [
+    { "ar": "تشتري حاجتك من السوبر ماركت والفرن والصيدلية، وتسأل عن السعر والكمية." },
+    { "ar": "تقرا الأسعار وتقولها بصوت عالي صح، زي {{3,50 €}}." },
+    { "ar": "تطلب من حد حاجة بأدب بصيغة الأمر مع {{Sie}}." },
+    { "ar": "تختار حاجة في المحل: أنهي واحد، ده ولا ده، وتقول «حاخده» من غير ما تكرر الاسم." }
+  ],
+  "vocab": [
+    { "id": "a1-07-v01", "de": "der Supermarkt", "pos": "n", "g": "m", "pl": "die Supermärkte", "ar": "سوبر ماركت", "en": "supermarket", "ex": { "de": "Der Supermarkt ist heute geöffnet.", "ar": "السوبر ماركت فاتح النهارده.", "en": "The supermarket is open today." } },
+    { "id": "a1-07-v02", "de": "der Markt", "pos": "n", "g": "m", "pl": "die Märkte", "ar": "سوق", "en": "market", "ex": { "de": "Am Samstag gehe ich auf den Markt.", "ar": "يوم السبت بروح السوق.", "en": "On Saturday I go to the market." }, "note": "السوق اللي بيتعمل مرة أو مرتين في الأسبوع اسمه {{Wochenmarkt}}، والخضار والفاكهة فيه طازة. وبنقول {{auf den Markt}} مش {{in den Markt}}." },
+    { "id": "a1-07-v03", "de": "die Bäckerei", "pos": "n", "g": "f", "pl": "die Bäckereien", "ar": "فرن / مخبز", "en": "bakery", "ex": { "de": "Die Bäckerei ist am Sonntag geöffnet.", "ar": "الفرن فاتح يوم الحد.", "en": "The bakery is open on Sunday." } },
+    { "id": "a1-07-v04", "de": "die Apotheke", "pos": "n", "g": "f", "pl": "die Apotheken", "ar": "صيدلية", "en": "pharmacy", "ex": { "de": "Wo ist die Apotheke?", "ar": "الصيدلية فين؟", "en": "Where is the pharmacy?" }, "note": "{{Apotheke}} = صيدلية، مش «بوتيك». والصيدلي {{der Apotheker}} من درس الشغل." },
+    { "id": "a1-07-v05", "de": "das Geschäft", "pos": "n", "g": "n", "pl": "die Geschäfte", "ar": "محل", "en": "shop", "ex": { "de": "Das Geschäft ist klein, aber gut.", "ar": "المحل صغير بس كويس.", "en": "The shop is small but good." } },
+    { "id": "a1-07-v06", "de": "kaufen", "pos": "v", "forms": "ich kaufe, du kaufst, er kauft", "ar": "يشتري", "en": "to buy", "ex": { "de": "Ich kaufe Brot und Milch.", "ar": "أنا بشتري عيش ولبن.", "en": "I am buying bread and milk." }, "note": "{{kaufen}} = يشتري، و {{verkaufen}} = يبيع. ماتلخبطش بينهم." },
+    { "id": "a1-07-v07", "de": "brauchen", "pos": "v", "forms": "ich brauche, du brauchst, er braucht", "ar": "محتاج", "en": "to need", "ex": { "de": "Ich brauche eine Tüte.", "ar": "أنا محتاج كيس.", "en": "I need a bag." }, "note": "بعده مفعول (أكوزاتيف): {{Ich brauche einen Liter Milch}}." },
+    { "id": "a1-07-v08", "de": "der Preis", "pos": "n", "g": "m", "pl": "die Preise", "ar": "سعر / تمن", "en": "price", "ex": { "de": "Der Preis ist gut.", "ar": "السعر كويس.", "en": "The price is good." } },
+    { "id": "a1-07-v09", "de": "der Euro", "pos": "n", "g": "m", "pl": "die Euros", "ar": "يورو", "en": "euro", "ex": { "de": "Das kostet zehn Euro.", "ar": "ده بعشرة يورو.", "en": "That costs ten euros." }, "note": "بعد الرقم {{Euro}} مابتتجمعش: {{zehn Euro}}، مش {{zehn Euros}}." },
+    { "id": "a1-07-v10", "de": "der Cent", "pos": "n", "g": "m", "pl": "die Cents", "ar": "سنت", "en": "cent", "ex": { "de": "Die Tüte kostet 20 Cent.", "ar": "الكيس بـ 20 سنت.", "en": "The bag costs 20 cents." }, "note": "100 {{Cent}} = 1 {{Euro}}. وبعد الرقم برضه من غير جمع: {{50 Cent}}." },
+    { "id": "a1-07-v11", "de": "das Kilo", "pos": "n", "g": "n", "pl": "die Kilos", "ar": "كيلو", "en": "kilo", "ex": { "de": "Ein Kilo Äpfel, bitte.", "ar": "كيلو تفاح لو سمحت.", "en": "A kilo of apples, please." }, "note": "مافيش كلمة بين الكمية والحاجة، زي المصري بالظبط: {{ein Kilo Äpfel}} = كيلو تفاح. وبعد الرقم من غير جمع: {{zwei Kilo}}. والجرام {{Gramm}}: {{200 Gramm Käse}}." },
+    { "id": "a1-07-v12", "de": "der Liter", "pos": "n", "g": "m", "pl": "die Liter", "ar": "لتر", "en": "litre", "ex": { "de": "Ich brauche einen Liter Milch.", "ar": "أنا محتاج لتر لبن.", "en": "I need a litre of milk." } },
+    { "id": "a1-07-v13", "de": "die Flasche", "pos": "n", "g": "f", "pl": "die Flaschen", "ar": "إزازة", "en": "bottle", "ex": { "de": "Eine Flasche Wasser, bitte.", "ar": "إزازة مية لو سمحت.", "en": "A bottle of water, please." } },
+    { "id": "a1-07-v14", "de": "die Packung", "pos": "n", "g": "f", "pl": "die Packungen", "ar": "علبة / باكو", "en": "pack / packet", "ex": { "de": "Ich brauche eine Packung Paracetamol.", "ar": "أنا محتاج علبة باراسيتامول.", "en": "I need a pack of paracetamol." } },
+    { "id": "a1-07-v15", "de": "das Stück", "pos": "n", "g": "n", "pl": "die Stücke", "ar": "حتة", "en": "piece", "ex": { "de": "Ein Stück Käse, bitte.", "ar": "حتة جبنة لو سمحت.", "en": "A piece of cheese, please." }, "note": "بعد الرقم مابتتجمعش: {{drei Stück}} = تلات حتت." },
+    { "id": "a1-07-v16", "de": "die Dose", "pos": "n", "g": "f", "pl": "die Dosen", "ar": "علبة صفيح / كانز", "en": "can / tin", "ex": { "de": "Eine Dose Cola kostet einen Euro.", "ar": "علبة الكولا بيورو.", "en": "A can of cola costs one euro." } },
+    { "id": "a1-07-v17", "de": "die Tüte", "pos": "n", "g": "f", "pl": "die Tüten", "ar": "كيس", "en": "bag", "ex": { "de": "Brauchen Sie eine Tüte?", "ar": "حضرتك عايز كيس؟", "en": "Do you need a bag?" } },
+    { "id": "a1-07-v18", "de": "die Kasse", "pos": "n", "g": "f", "pl": "die Kassen", "ar": "الكاشير (مكان الدفع)", "en": "checkout / till", "ex": { "de": "Wo ist die Kasse?", "ar": "الكاشير فين؟", "en": "Where is the checkout?" } },
+    { "id": "a1-07-v19", "de": "das Angebot", "pos": "n", "g": "n", "pl": "die Angebote", "ar": "عرض (تخفيض)", "en": "special offer", "ex": { "de": "Der Kaffee ist im Angebot.", "ar": "القهوة عليها عرض.", "en": "The coffee is on special offer." } },
+    { "id": "a1-07-v20", "de": "geöffnet", "pos": "adj", "ar": "فاتح", "en": "open", "ex": { "de": "Ist die Apotheke geöffnet?", "ar": "الصيدلية فاتحة؟", "en": "Is the pharmacy open?" }, "note": "في الكلام العادي حتسمع كمان {{offen}} بنفس المعنى." },
+    { "id": "a1-07-v21", "de": "geschlossen", "pos": "adj", "ar": "مقفول", "en": "closed", "ex": { "de": "Am Sonntag ist das Geschäft geschlossen.", "ar": "يوم الحد المحل مقفول.", "en": "On Sunday the shop is closed." } },
+    { "id": "a1-07-v22", "de": "bar", "pos": "adv", "ar": "كاش", "en": "in cash", "ex": { "de": "Ich bezahle bar.", "ar": "أنا حدفع كاش.", "en": "I'll pay in cash." } },
+    { "id": "a1-07-v23", "de": "die Karte", "pos": "n", "g": "f", "pl": "die Karten", "ar": "كارت (فيزا)", "en": "card", "ex": { "de": "Ich bezahle mit Karte.", "ar": "أنا حدفع بالكارت.", "en": "I'll pay by card." }, "note": "{{mit Karte}} من غير أداة. و {{die Karte}} معناها كمان تذكرة، وفي المطعم {{die Speisekarte}}." },
+    { "id": "a1-07-v24", "de": "rot", "pos": "adj", "ar": "أحمر", "en": "red", "ex": { "de": "Die Äpfel sind rot.", "ar": "التفاح أحمر.", "en": "The apples are red." } },
+    { "id": "a1-07-v25", "de": "blau", "pos": "adj", "ar": "أزرق", "en": "blue", "ex": { "de": "Der Pullover ist blau.", "ar": "البلوفر أزرق.", "en": "The sweater is blue." } },
+    { "id": "a1-07-v26", "de": "grün", "pos": "adj", "ar": "أخضر", "en": "green", "ex": { "de": "Die Flasche ist grün.", "ar": "الإزازة خضرا.", "en": "The bottle is green." } },
+    { "id": "a1-07-v27", "de": "schwarz", "pos": "adj", "ar": "أسود", "en": "black", "ex": { "de": "Ich trinke den Kaffee schwarz.", "ar": "أنا بشرب القهوة من غير لبن.", "en": "I drink my coffee black." }, "note": "{{schwarz}} مع القهوة يعني من غير لبن." },
+    { "id": "a1-07-v28", "de": "weiß", "pos": "adj", "ar": "أبيض", "en": "white", "ex": { "de": "Die Packung ist weiß und rot.", "ar": "العلبة بيضا وحمرا.", "en": "The packet is white and red." } },
+    { "id": "a1-07-v29", "de": "viel", "pos": "adj", "ar": "كتير", "en": "much / a lot of", "ex": { "de": "Ich kaufe viel Obst.", "ar": "أنا بشتري فاكهة كتير.", "en": "I buy a lot of fruit." } },
+    { "id": "a1-07-v30", "de": "wenig", "pos": "adj", "ar": "قليل / شوية", "en": "little / not much", "ex": { "de": "Ich esse wenig Fleisch.", "ar": "أنا باكل لحمة قليل.", "en": "I eat little meat." } },
+    { "id": "a1-07-v31", "de": "alles", "pos": "pron", "ar": "كل حاجة", "en": "everything", "ex": { "de": "Hier ist alles teuer.", "ar": "هنا كل حاجة غالية.", "en": "Everything is expensive here." } },
+    { "id": "a1-07-v32", "de": "welcher", "pos": "det", "ar": "أنهي", "en": "which", "ex": { "de": "Welcher Supermarkt ist gut?", "ar": "أنهي سوبر ماركت كويس؟", "en": "Which supermarket is good?" }, "note": "بيتغير زي {{der/die/das}}: {{welcher}}، {{welche}}، {{welches}}." },
+    { "id": "a1-07-v33", "de": "dieser", "pos": "det", "ar": "ده / دي (قبل الاسم)", "en": "this", "ex": { "de": "Dieser Käse ist sehr gut.", "ar": "الجبنة دي حلوة أوي.", "en": "This cheese is very good." }, "note": "بييجي قبل الاسم مش بعده: {{dieser Käse}} = الجبنة دي. وبيتغير زي {{welcher}}." },
+    { "id": "a1-07-v34", "de": "der Pullover", "pos": "n", "g": "m", "pl": "die Pullover", "ar": "بلوفر", "en": "sweater / jumper", "ex": { "de": "Der Pullover ist warm.", "ar": "البلوفر دافي.", "en": "The sweater is warm." } },
+    { "id": "a1-07-v35", "de": "die Farbe", "pos": "n", "g": "f", "pl": "die Farben", "ar": "لون", "en": "colour", "ex": { "de": "Welche Farbe hat der Pullover?", "ar": "البلوفر لونه إيه؟", "en": "What colour is the sweater?" } }
+  ],
+  "phrases": [
+    { "id": "a1-07-p01", "de": "Was kostet das?", "ar": "ده بكام؟", "en": "How much is this?" },
+    { "id": "a1-07-p02", "de": "Was kosten die Äpfel?", "ar": "التفاح بكام؟", "en": "How much are the apples?", "note": "مع الجمع {{kosten}} مش {{kostet}}." },
+    { "id": "a1-07-p03", "de": "Ich hätte gern ein Kilo Äpfel.", "ar": "عايز كيلو تفاح لو سمحت.", "en": "I'd like a kilo of apples.", "note": "{{Ich hätte gern}} مؤدبة زي {{Ich möchte}}، ودي اللي حتسمعها كتير في المحلات.", "alt": ["Ich hätte gerne ein Kilo Äpfel."] },
+    { "id": "a1-07-p04", "de": "Ich schaue nur, danke.", "ar": "بتفرج بس، شكراً.", "en": "I'm just looking, thanks." },
+    { "id": "a1-07-p05", "de": "Haben Sie das auch in Schwarz?", "ar": "عندكم ده بالأسود؟", "en": "Do you also have this in black?", "note": "بعد {{in}} اللون بحرف كبير: {{in Blau}}، {{in Rot}}." },
+    { "id": "a1-07-p06", "de": "Wo finde ich die Milch?", "ar": "ألاقي اللبن فين؟", "en": "Where can I find the milk?" },
+    { "id": "a1-07-p07", "de": "Sonst noch etwas?", "ar": "حاجة تانية؟", "en": "Anything else?" },
+    { "id": "a1-07-p08", "de": "Nein, danke. Das ist alles.", "ar": "لأ شكراً، بس كده.", "en": "No, thanks. That's all." },
+    { "id": "a1-07-p09", "de": "Das macht 12,50 Euro.", "ar": "الحساب 12,50 يورو.", "en": "That comes to 12.50 euros.", "note": "بتتقرا {{zwölf Euro fünfzig}}." },
+    { "id": "a1-07-p10", "de": "Was macht das zusammen?", "ar": "الحساب كام كله؟", "en": "How much is that altogether?" },
+    { "id": "a1-07-p11", "de": "Bar oder mit Karte?", "ar": "كاش ولا بالكارت؟", "en": "Cash or card?", "note": "فيه مخابز ومحلات صغيرة كتير لسه بتاخد كاش بس، فخلّي معاك فلوس." },
+    { "id": "a1-07-p12", "de": "Kann ich mit Karte zahlen?", "ar": "ينفع أدفع بالكارت؟", "en": "Can I pay by card?", "alt": ["Kann ich mit Karte bezahlen?"] },
+    { "id": "a1-07-p13", "de": "Brauchen Sie eine Tüte?", "ar": "حضرتك محتاج كيس؟", "en": "Do you need a bag?" },
+    { "id": "a1-07-p14", "de": "Das ist im Angebot.", "ar": "ده عليه عرض.", "en": "That's on special offer." },
+    { "id": "a1-07-p15", "de": "Wann haben Sie geöffnet?", "ar": "مواعيدكم إيه؟ (بتفتحوا إمتى؟)", "en": "When are you open?" },
+    { "id": "a1-07-p16", "de": "Am Sonntag sind die Geschäfte geschlossen.", "ar": "يوم الحد المحلات بتبقى مقفولة.", "en": "On Sundays the shops are closed.", "alt": ["Die Geschäfte sind am Sonntag geschlossen."] },
+    { "id": "a1-07-p17", "de": "Schönen Tag noch!", "ar": "يومك سعيد!", "en": "Have a nice day!" }
+  ],
+  "grammar": [
+    {
+      "id": "a1-07-g01",
+      "title": { "de": "Imperativ mit Sie", "ar": "الأمر المؤدب مع «حضرتك»" },
+      "explain": [
+        "عشان تطلب من حد حاجة بأدب، الفعل بييجي الأول وبعده {{Sie}} على طول: {{Nehmen Sie die Tüte!}} = اتفضل خد الكيس. {{Kommen Sie bitte!}} = تعالى لو سمحت.",
+        "شكل الفعل هو نفس المصدر، زي الجملة العادية مع {{Sie}}، بس الترتيب بيتقلب: {{Sie kommen}} = حضرتك جاي، و {{Kommen Sie!}} = تعالى. والفرق بينها وبين السؤال {{Kommen Sie?}} في نغمة الصوت: في الأمر الصوت بينزل في الآخر، وفي السؤال بيطلع.",
+        "{{bitte}} بتخلي الطلب ألطف، ومكانها بعد {{Sie}} أو في أول الجملة: {{Kommen Sie bitte!}} أو {{Bitte kommen Sie!}}. مع الناس الكبار والمرضى ماتنساهاش.",
+        "الأفعال المنفصلة من درس الساعة: الجزء الصغير بيروح آخر الجملة: {{Rufen Sie morgen an!}}، {{Fangen Sie bitte an!}}"
+      ],
+      "table": { "head": ["Infinitiv", "Imperativ (Sie)"], "rows": [["nehmen", "Nehmen Sie …!"], ["kommen", "Kommen Sie …!"], ["bezahlen", "Bezahlen Sie …!"], ["anrufen", "Rufen Sie … an!"], ["anfangen", "Fangen Sie … an!"]] },
+      "contrast": "في المصري الأمر كلمة واحدة: «خد»، «تعالى». عشان كده المصري بيقول {{Nehmen!}} أو {{Kommen!}} من غير {{Sie}}، ودي بتطلع ناشفة زي اليافطة أو التعليمات. واللي بيفكر بالإنجليزي بيترجم {{Take the bag}} لـ {{Nehmen die Tüte}}، برضه من غير {{Sie}}. وفيه اللي بيقول {{Sie nehmen die Tüte!}}؛ دي جملة خبر مش طلب. القاعدة: الفعل الأول، وبعده {{Sie}} على طول، كل مرة.",
+      "examples": [
+        { "de": "Nehmen Sie die Tüte!", "ar": "اتفضل خد الكيس!", "en": "Take the bag!" },
+        { "de": "Kommen Sie bitte!", "ar": "تعالى لو سمحت!", "en": "Come, please!" },
+        { "de": "Bezahlen Sie bitte an der Kasse!", "ar": "ادفع عند الكاشير لو سمحت!", "en": "Please pay at the checkout!" },
+        { "de": "Rufen Sie morgen an!", "ar": "اتصل بكرة!", "en": "Call tomorrow!" }
+      ]
+    },
+    {
+      "id": "a1-07-g02",
+      "title": { "de": "ihn, sie, es", "ar": "«حاخده» و«حاخدها»: الضمير بدل الاسم" },
+      "explain": [
+        "عشان ماتكررش الاسم بتحط مكانه ضمير. في المصري بنلزقه في الفعل: «حاخده»، «حاخدها». في الألماني الضمير كلمة لوحدها بعد الفعل: {{Ich nehme ihn}}.",
+        "الضمير بيمشي على أداة الكلمة الألمانية، مش على معناها ولا على العربي: {{der Pullover}} ← {{ihn}}، {{die Milch}} ← {{sie}}، {{das Brot}} ← {{es}}، والجمع {{die Äpfel}} ← {{sie}}.",
+        "لو الحاجة فاعل في أول الجملة بتقول {{er/sie/es}}: {{Der Pullover ist schön. Er kostet 30 Euro.}} ولو مفعول بعد {{nehmen}} أو {{kaufen}} أو {{brauchen}}، المذكر بس بيتغير: {{er}} ← {{ihn}}.",
+        "سهلة تفتكرها: {{den}} ← {{ihn}}، الاتنين آخرهم {{n}}. والمؤنث والمحايد والجمع زي ما هم."
+      ],
+      "table": { "head": ["", "Nominativ", "Akkusativ"], "rows": [["der Pullover", "er", "ihn"], ["die Milch", "sie", "sie"], ["das Brot", "es", "es"], ["die Äpfel", "sie", "sie"]] },
+      "contrast": "اللي بيفكر بالإنجليزي بيقول {{es}} لأي حاجة لأن {{it}} واحدة للكل: {{Der Pullover? Ich nehme es}}. غلط، البلوفر مذكر ← {{ihn}}. والمصري بيمشي على جنس الكلمة في العربي: «العيش» مذكر، فيقول {{Das Brot? Ich nehme ihn}}، والصح {{es}} لأن {{das Brot}} محايد. وغلطة تالتة: {{Ich nehme er}}؛ بعد الفعل المذكر دايماً {{ihn}}. وخد بالك من «التفاح»: في العربي بنقوله مفرد، بس {{die Äpfel}} جمع ← {{sie}}.",
+      "examples": [
+        { "de": "Der Pullover ist schön. Ich nehme ihn.", "ar": "البلوفر حلو. حاخده.", "en": "The sweater is nice. I'll take it." },
+        { "de": "Die Milch? Ich brauche sie.", "ar": "اللبن؟ أنا محتاجه.", "en": "The milk? I need it." },
+        { "de": "Das Brot ist warm. Ich kaufe es.", "ar": "العيش سخن. حشتريه.", "en": "The bread is warm. I'll buy it." },
+        { "de": "Die Äpfel sind im Angebot. Ich nehme sie.", "ar": "التفاح عليه عرض. حاخده.", "en": "The apples are on offer. I'll take them." }
+      ]
+    },
+    {
+      "id": "a1-07-g03",
+      "title": { "de": "welcher? – dieser", "ar": "أنهي؟ – ده / دي" },
+      "explain": [
+        "{{welcher}} = أنهي، و {{dieser}} = ده/دي. الاتنين بييجوا قبل الاسم مكان {{der/die/das}}، وآخرهم بيتغير زي آخر الأداة.",
+        "بص على آخر حرف: {{der}} و {{dieser}} آخرهم {{r}}، {{die}} و {{diese}} آخرهم {{e}}، {{das}} و {{dieses}} آخرهم {{s}}. والجمع زي المؤنث: {{diese Äpfel}}، {{welche Äpfel}}.",
+        "ولما المذكر يبقى مفعول، بيتغير زي {{den}}: {{Welchen Pullover nehmen Sie?}} – {{Ich nehme diesen Pullover.}}",
+        "في المحل ممكن تشاور وتقول الكلمة من غير الاسم: {{Welchen?}} – {{Diesen hier.}}"
+      ],
+      "table": { "head": ["", "der", "die", "das", "die (Plural)"], "rows": [["Nominativ", "welcher / dieser", "welche / diese", "welches / dieses", "welche / diese"], ["Akkusativ", "welchen / diesen", "welche / diese", "welches / dieses", "welche / diese"]] },
+      "contrast": "في المصري «ده» بييجي بعد الاسم: «البلوفر ده». في الألماني قبله ومن غير أداة: {{dieser Pullover}}، مش {{der Pullover dieser}} ولا {{dieser der Pullover}}. واللي بيفكر بالإنجليزي متعود إن {{which}} و {{this}} ثابتين، فيقول {{dieser Flasche}} أو {{welche Brot}}. «أنهي» في المصري واحدة للكل، لكن في الألماني لازم تعرف أداة الكلمة الأول.",
+      "examples": [
+        { "de": "Welcher Pullover ist warm?", "ar": "أنهي بلوفر دافي؟", "en": "Which sweater is warm?" },
+        { "de": "Diese Flasche kostet einen Euro.", "ar": "الإزازة دي بيورو.", "en": "This bottle costs one euro." },
+        { "de": "Welches Brot möchten Sie?", "ar": "حضرتك عايز أنهي عيش؟", "en": "Which bread would you like?" },
+        { "de": "Ich nehme diesen Käse.", "ar": "حاخد الجبنة دي.", "en": "I'll take this cheese." }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "a1-07-d01", "type": "cloze", "g": "a1-07-g01", "de": "___ Sie bitte die Tüte!", "answer": ["Nehmen"], "options": ["Nehmen", "Nimmst", "Nimmt"], "ar": "اتفضل خد الكيس!", "why": "الأمر مع {{Sie}}: نفس شكل المصدر، والفعل الأول." },
+    { "id": "a1-07-d02", "type": "order", "g": "a1-07-g01", "tokens": ["Rufen", "Sie", "morgen", "an!"], "ar": "اتصل بكرة!", "why": "فعل منفصل: {{Rufen}} الأول، و {{an}} آخر الجملة." },
+    { "id": "a1-07-d03", "type": "choice", "g": "a1-07-g01", "q": { "ar": "مريضة قاعدة في أوضة الانتظار ودورها جه. تقول لها إيه؟" }, "options": ["Kommen Sie bitte!", "Sie kommen bitte!", "Kommen bitte!"], "answer": 0, "why": "الفعل الأول وبعده {{Sie}} على طول. من غير {{Sie}} تبقى ناشفة." },
+    { "id": "a1-07-d04", "type": "translate", "g": "a1-07-g01", "ar": "ادفع حضرتك كاش لو سمحت!", "answer": ["Bezahlen Sie bitte bar!", "Zahlen Sie bitte bar!", "Bitte bezahlen Sie bar!", "Bitte zahlen Sie bar!", "Bezahlen Sie bar, bitte!", "Zahlen Sie bar, bitte!"], "why": "{{Bezahlen Sie}} الأول، و {{bitte}} بعد {{Sie}} أو في الأول." },
+    { "id": "a1-07-d05", "type": "cloze", "g": "a1-07-g01", "de": "Fangen Sie bitte ___!", "answer": ["an"], "options": ["an", "auf", "ein"], "ar": "ابدأ حضرتك لو سمحت!", "why": "{{anfangen}} فعل منفصل، و {{an}} بتروح آخر الجملة." },
+    { "id": "a1-07-d06", "type": "cloze", "g": "a1-07-g02", "de": "Der Pullover ist schön. Ich nehme ___.", "answer": ["ihn"], "options": ["ihn", "er", "es"], "ar": "البلوفر حلو. حاخده.", "why": "{{der Pullover}} مذكر ومفعول بعد {{nehmen}} ← {{ihn}}." },
+    { "id": "a1-07-d07", "type": "cloze", "g": "a1-07-g02", "de": "Die Milch ist im Angebot. Ich kaufe ___.", "answer": ["sie"], "options": ["sie", "ihn", "es"], "ar": "اللبن عليه عرض. حشتريه.", "why": "{{die Milch}} مؤنث ← {{sie}}، حتى لو «اللبن» في العربي مذكر." },
+    { "id": "a1-07-d08", "type": "cloze", "g": "a1-07-g02", "de": "Das Brot kostet 2 Euro. Ich nehme ___.", "answer": ["es"], "options": ["es", "ihn", "sie"], "ar": "العيش بـ 2 يورو. حاخده.", "why": "{{das Brot}} محايد ← {{es}}. امشي على الأداة الألمانية مش على العربي." },
+    { "id": "a1-07-d09", "type": "choice", "g": "a1-07-g02", "q": { "ar": "الكاشيرة بتسألك {{Brauchen Sie die Tüte?}} وإنت مش محتاجه. ترد بإيه؟" }, "options": ["Nein, danke. Ich brauche sie nicht.", "Nein, danke. Ich brauche ihn nicht.", "Nein, danke. Ich brauche es nicht."], "answer": 0, "why": "{{die Tüte}} مؤنث ← {{sie}}، مع إن «الكيس» في العربي مذكر." },
+    { "id": "a1-07-d10", "type": "translate", "g": "a1-07-g02", "ar": "التفاح؟ حاخده.", "answer": ["Die Äpfel? Ich nehme sie.", "Die Äpfel? Die nehme ich."], "why": "«التفاح» في الألماني جمع {{die Äpfel}} ← {{sie}}." },
+    { "id": "a1-07-d11", "type": "cloze", "g": "a1-07-g03", "de": "___ Pullover möchten Sie?", "answer": ["Welchen"], "options": ["Welchen", "Welcher", "Welches"], "ar": "حضرتك عايز أنهي بلوفر؟", "why": "{{der Pullover}} مذكر ومفعول بعد {{möchten}} ← {{welchen}}، زي {{den}}." },
+    { "id": "a1-07-d12", "type": "cloze", "g": "a1-07-g03", "de": "___ Flasche kostet einen Euro.", "answer": ["Diese"], "options": ["Diese", "Dieser", "Dieses"], "ar": "الإزازة دي بيورو.", "why": "{{die Flasche}} مؤنث ← {{diese}}، آخرها {{e}} زي {{die}}." },
+    { "id": "a1-07-d13", "type": "cloze", "g": "a1-07-g03", "de": "Ich nehme ___ Käse.", "answer": ["diesen"], "options": ["diesen", "dieser", "dieses"], "ar": "حاخد الجبنة دي.", "why": "{{der Käse}} مذكر ومفعول ← {{diesen}}، زي {{den}}." },
+    { "id": "a1-07-d14", "type": "choice", "g": "a1-07-g03", "q": { "ar": "عايز تسأل في الفرن: «أنهي عيش عليه عرض؟»" }, "options": ["Welches Brot ist im Angebot?", "Welcher Brot ist im Angebot?", "Welche Brot ist im Angebot?"], "answer": 0, "why": "{{das Brot}} محايد ← {{welches}}، آخرها {{s}} زي {{das}}." },
+    { "id": "a1-07-d15", "type": "order", "g": "a1-07-g03", "tokens": ["Welche", "Farbe", "möchten", "Sie?"], "ar": "حضرتك عايز لون إيه؟", "why": "{{die Farbe}} مؤنث ← {{welche}}، وبعدها الفعل في المكان التاني." },
+    { "id": "a1-07-d16", "type": "translate", "ar": "الصيدلية مقفولة النهارده.", "answer": ["Die Apotheke ist heute geschlossen.", "Heute ist die Apotheke geschlossen.", "Die Apotheke hat heute geschlossen.", "Heute hat die Apotheke geschlossen."], "why": "لو بدأت بـ {{heute}} الفعل {{ist}} يفضل في المكان التاني." },
+    { "id": "a1-07-d17", "type": "choice", "q": { "ar": "الكاشير بيسألك {{Bar oder mit Karte?}} وإنت عايز تدفع بالكارت. تقول إيه؟" }, "options": ["Mit Karte, bitte.", "Bar, bitte.", "Mit Kasse, bitte."], "answer": 0, "why": "{{bar}} = كاش، و {{die Kasse}} = الكاشير نفسه مش الكارت." },
+    { "id": "a1-07-d18", "type": "order", "tokens": ["Was", "kostet", "ein", "Kilo", "Äpfel?"], "ar": "كيلو التفاح بكام؟", "why": "الفاعل {{ein Kilo}} مفرد ← {{kostet}}، ومافيش كلمة بين {{Kilo}} و {{Äpfel}}." }
+  ],
+  "dialogue": {
+    "title": { "de": "Im Geschäft: ein Pullover", "ar": "في المحل: بلوفر للشتا" },
+    "voices": { "V": "f", "K": "m" },
+    "lines": [
+      { "s": "V", "de": "Guten Tag! Was suchen Sie?", "ar": "نهارك سعيد! حضرتك بتدوّر على إيه؟" },
+      { "s": "K", "de": "Guten Tag! Ich brauche einen Pullover. Hier ist es sehr kalt!", "ar": "نهارك سعيد! أنا محتاج بلوفر. الدنيا هنا برد أوي!" },
+      { "s": "V", "de": "Ja, das stimmt. Welche Farbe möchten Sie?", "ar": "أيوه، عندك حق. حضرتك عايز لون إيه؟" },
+      { "s": "K", "de": "Blau oder schwarz, bitte.", "ar": "أزرق أو أسود لو سمحتي." },
+      { "s": "V", "de": "Kommen Sie bitte! Hier sind die Pullover in Blau und in Schwarz.", "ar": "تعالى لو سمحت! البلوفرات الزرقا والسودا أهي." },
+      { "s": "K", "de": "Was kosten sie?", "ar": "دول بكام؟" },
+      { "s": "V", "de": "Der Pullover in Schwarz kostet 79 Euro. Der Pullover in Blau ist im Angebot: 49,90 Euro.", "ar": "الأسود بـ 79 يورو. والأزرق عليه عرض: بـ 49,90 يورو." },
+      { "s": "K", "de": "Oh, der Pullover in Schwarz ist zu teuer. Ich möchte den Pullover in Blau.", "ar": "أوه، الأسود غالي زيادة. أنا عايز الأزرق." },
+      { "s": "V", "de": "Gut. Probieren Sie ihn bitte an!", "ar": "تمام. اتفضل قيسه!" },
+      { "s": "K", "de": "Er passt sehr gut. Ich nehme ihn.", "ar": "مقاسه مظبوط. حاخده." },
+      { "s": "V", "de": "Sehr schön! Brauchen Sie eine Tüte?", "ar": "حلو أوي! حضرتك محتاج كيس؟" },
+      { "s": "K", "de": "Nein, danke. Ich habe eine Tasche.", "ar": "لأ، شكراً. معايا شنطة." },
+      { "s": "V", "de": "Das macht 49,90 Euro. Bar oder mit Karte?", "ar": "الحساب 49,90 يورو. كاش ولا بالكارت؟" },
+      { "s": "K", "de": "Mit Karte, bitte.", "ar": "بالكارت لو سمحتي." },
+      { "s": "V", "de": "Danke schön! Schönen Tag noch!", "ar": "شكراً جزيلاً! يومك سعيد!" },
+      { "s": "K", "de": "Danke, Ihnen auch! Auf Wiedersehen!", "ar": "شكراً، وحضرتك كمان! مع السلامة!" }
+    ]
+  },
+  "pron": [
+    {
+      "focus": "Zahlen und Preise",
+      "explain": [
+        "السعر بيتكتب بفاصلة مش بنقطة: {{3,50 €}}. وبيتقرا: الرقم، بعده {{Euro}}، بعده السنتات من غير كلمة {{Cent}}: {{drei Euro fünfzig}}. ولو أقل من يورو بتقول السنتات بس: {{0,99 €}} = {{neunundneunzig Cent}}.",
+        "من 21 لـ 99 الآحاد قبل العشرات، زي العربي بالظبط: {{einundzwanzig}} = واحد وعشرين. ده سهل علينا وصعب على اللي بيفكر بالإنجليزي. وخد بالك: {{ein Euro}} من غير {{s}}؛ {{eins}} بس لما الرقم لوحده."
+      ],
+      "words": ["drei Euro fünfzig", "neunundneunzig Cent", "zwölf Euro achtzig", "einundzwanzig", "fünfundvierzig Euro", "ein Euro"]
+    },
+    {
+      "focus": "r nach Vokal",
+      "explain": [
+        "الـ {{r}} في أول الكلمة أو قبل حرف متحرك بتتنطق من الزور، قريبة من «غ» خفيفة: {{rot}}، {{Preis}}، {{grün}}، {{Brot}}. الـ «ر» العربي المرعوش مفهوم، بس بيبان أجنبي.",
+        "بعد الحرف المتحرك في آخر المقطع، الـ {{r}} تقريباً بتختفي وتبقى زي «ا» قصيرة: {{vier}} قريبة من «فيا»، {{teuer}} قريبة من «تويا». و {{-er}} في آخر الكلمة بتبقى «ـا»: {{Liter}}، {{Pullover}}. ماتنطقش «ر» واضحة زي الإنجليزي الأمريكاني."
+      ],
+      "pairs": [["Tür", "Türen"], ["Uhr", "Uhren"]],
+      "words": ["rot", "Preis", "grün", "vier", "teuer", "Liter", "Pullover", "Supermarkt"]
+    }
+  ],
+  "culture": [
+    "يوم الحد ({{Sonntag}}) تقريباً كل المحلات والسوبر ماركت مقفولة بالقانون، فاشتري حاجتك يوم السبت. اللي بيفتح يوم الحد: محطات البنزين، ومخابز كتير كام ساعة الصبح، ومحلات محطات القطر الكبيرة. وفي باقي الأيام السوبر ماركت غالباً فاتح لحد 8 أو 10 بالليل.",
+    "الإزاز البلاستيك والكانز عليهم {{Pfand}}: مبلغ صغير بتدفعه مع التمن، مثلاً 25 سنت على الإزازة. رجّعها في المكنة اللي في السوبر ماركت ({{Pfandautomat}})، تاخد ورقة، وتخصمها عند الكاشير. ماترميهاش في الزبالة؛ ده فلوسك.",
+    "الأدوية في ألمانيا بتتباع في الصيدلية بس، وأغلبها محتاج روشتة ({{Rezept}}). المضاد الحيوي مستحيل تاخده من غير روشتة، عكس اللي متعودين عليه في مصر. ولو الصيدلية مقفولة بالليل أو في الإجازة، فيه دايماً صيدلية نبطشية ({{Notdienst}})، واسمها وعنوانها متعلقين على باب أي صيدلية."
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "id": "a1-05",
+  "track": "general",
+  "level": "A1",
+  "title": { "de": "Uhrzeit und Tagesablauf", "ar": "الساعة واليوم العادي", "en": "Clock time and daily routine" },
+  "goals": [
+    { "ar": "تسأل الساعة كام وتقولها بالطريقتين: الرسمية وبتاعة الكلام العادي." },
+    { "ar": "توصف يومك العادي: بتصحى إمتى، بتبدأ شغل إمتى، وبتعمل إيه بالليل." },
+    { "ar": "تستخدم الأفعال اللي بتتقسم زي {{aufstehen}} و {{anfangen}} صح." },
+    { "ar": "تتكلم عن مواعيد شغلك ونبطشياتك بـ {{um}} و {{am}} و {{von … bis}}." }
+  ],
+  "vocab": [
+    { "id": "a1-05-v01", "de": "die Uhr", "pos": "n", "g": "f", "pl": "die Uhren", "ar": "ساعة (الساعة كام / ساعة الإيد)", "en": "o'clock; clock, watch", "ex": { "de": "Es ist acht Uhr.", "ar": "الساعة تمانية.", "en": "It is eight o'clock." }, "note": "{{Uhr}} للوقت: {{acht Uhr}}. ومع الوقت مابتتجمعش: مش {{acht Uhren}}." },
+    { "id": "a1-05-v02", "de": "die Stunde", "pos": "n", "g": "f", "pl": "die Stunden", "ar": "ساعة (مدة)", "en": "hour", "ex": { "de": "Ich schlafe sieben Stunden.", "ar": "أنا بنام سبع ساعات.", "en": "I sleep seven hours." }, "note": "«ساعة» بالعربي ليها معنيين، بالألماني كلمتين: {{Uhr}} = الساعة كام، {{Stunde}} = قد إيه." },
+    { "id": "a1-05-v03", "de": "halb", "pos": "adj", "ar": "نص (قبل الساعة الجاية)", "en": "half (to the next hour)", "ex": { "de": "Es ist halb drei.", "ar": "الساعة اتنين ونص.", "en": "It is half past two." }, "note": "{{halb drei}} = 2:30، مش 3:30! فكّر في الساعة الجاية." },
+    { "id": "a1-05-v04", "de": "das Viertel", "pos": "n", "g": "n", "pl": "die Viertel", "ar": "ربع", "en": "quarter", "ex": { "de": "Es ist Viertel nach sechs.", "ar": "الساعة ستة وربع.", "en": "It is a quarter past six." }, "note": "في الساعة من غير {{ein}}: {{Viertel nach sechs}}." },
+    { "id": "a1-05-v05", "de": "vor", "pos": "prep", "ar": "إلا (في الساعة)", "en": "to (before the hour)", "ex": { "de": "Es ist zehn vor acht.", "ar": "الساعة تمانية إلا عشرة.", "en": "It is ten to eight." } },
+    { "id": "a1-05-v06", "de": "nach", "pos": "prep", "ar": "و (بعد الساعة)", "en": "past (after the hour)", "ex": { "de": "Es ist fünf nach neun.", "ar": "الساعة تسعة وخمسة.", "en": "It is five past nine." } },
+    { "id": "a1-05-v07", "de": "der Morgen", "pos": "n", "g": "m", "pl": "die Morgen", "ar": "الصبح", "en": "morning", "ex": { "de": "Am Morgen trinke ich Kaffee.", "ar": "الصبح بشرب قهوة.", "en": "In the morning I drink coffee." }, "note": "{{der Morgen}} بحرف كبير = الصبح. {{morgen}} بحرف صغير = بكرة." },
+    { "id": "a1-05-v08", "de": "der Abend", "pos": "n", "g": "m", "pl": "die Abende", "ar": "المسا / بالليل", "en": "evening", "ex": { "de": "Am Abend habe ich Zeit.", "ar": "بالليل بكون فاضي.", "en": "In the evening I have time." } },
+    { "id": "a1-05-v09", "de": "die Nacht", "pos": "n", "g": "f", "pl": "die Nächte", "ar": "الليل / ليلة", "en": "night", "ex": { "de": "Er arbeitet in der Nacht.", "ar": "هو بيشتغل بالليل.", "en": "He works at night." }, "note": "مع الليل بنقول {{in der Nacht}}، مش {{am Nacht}}." },
+    { "id": "a1-05-v10", "de": "der Montag", "pos": "n", "g": "m", "pl": "die Montage", "ar": "الاتنين", "en": "Monday", "ex": { "de": "Am Montag fängt die Arbeit an.", "ar": "الشغل بيبدأ يوم الاتنين.", "en": "Work starts on Monday." }, "note": "كل أيام الأسبوع مذكر: {{der Montag}}، {{der Sonntag}}…" },
+    { "id": "a1-05-v11", "de": "der Dienstag", "pos": "n", "g": "m", "pl": "die Dienstage", "ar": "التلات", "en": "Tuesday", "ex": { "de": "Am Dienstag habe ich Nachtdienst.", "ar": "يوم التلات عندي نبطشية بالليل.", "en": "On Tuesday I have night duty." } },
+    { "id": "a1-05-v12", "de": "der Mittwoch", "pos": "n", "g": "m", "pl": "die Mittwoche", "ar": "الأربع", "en": "Wednesday", "ex": { "de": "Heute ist Mittwoch.", "ar": "النهارده الأربع.", "en": "Today is Wednesday." }, "note": "اليوم الوحيد اللي مش بينتهي بـ {{-tag}}، ومعناه «نص الأسبوع». بس برضه مذكر." },
+    { "id": "a1-05-v13", "de": "der Donnerstag", "pos": "n", "g": "m", "pl": "die Donnerstage", "ar": "الخميس", "en": "Thursday", "ex": { "de": "Am Donnerstag rufe ich meine Mutter an.", "ar": "يوم الخميس بكلم أمي في التليفون.", "en": "On Thursday I call my mother." } },
+    { "id": "a1-05-v14", "de": "der Freitag", "pos": "n", "g": "m", "pl": "die Freitage", "ar": "الجمعة", "en": "Friday", "ex": { "de": "Am Freitag arbeite ich bis drei.", "ar": "يوم الجمعة بشتغل لحد تلاتة.", "en": "On Friday I work until three." }, "note": "في ألمانيا الجمعة يوم شغل عادي، والأجازة السبت والحد." },
+    { "id": "a1-05-v15", "de": "der Samstag", "pos": "n", "g": "m", "pl": "die Samstage", "ar": "السبت", "en": "Saturday", "ex": { "de": "Am Samstag kaufe ich ein.", "ar": "يوم السبت بشتري طلبات البيت.", "en": "On Saturday I do the shopping." }, "note": "في شمال ألمانيا ساعات بيقولوا {{Sonnabend}}، ونفس المعنى." },
+    { "id": "a1-05-v16", "de": "der Sonntag", "pos": "n", "g": "m", "pl": "die Sonntage", "ar": "الحد", "en": "Sunday", "ex": { "de": "Am Sonntag schlafe ich lange.", "ar": "يوم الحد بنام كتير.", "en": "On Sunday I sleep in." } },
+    { "id": "a1-05-v17", "de": "heute", "pos": "adv", "ar": "النهارده", "en": "today", "ex": { "de": "Heute habe ich frei.", "ar": "النهارده أنا أجازة.", "en": "Today I have the day off." } },
+    { "id": "a1-05-v18", "de": "morgen", "pos": "adv", "ar": "بكرة", "en": "tomorrow", "ex": { "de": "Morgen rufe ich Sie an.", "ar": "حكلم حضرتك بكرة.", "en": "I'll call you tomorrow." }, "note": "الألماني بيستخدم المضارع للمستقبل لما يكون فيه كلمة وقت زي {{morgen}}." },
+    { "id": "a1-05-v19", "de": "immer", "pos": "adv", "ar": "دايماً", "en": "always", "ex": { "de": "Ich stehe immer früh auf.", "ar": "أنا دايماً بصحى بدري.", "en": "I always get up early." } },
+    { "id": "a1-05-v20", "de": "oft", "pos": "adv", "ar": "كتير / غالباً", "en": "often", "ex": { "de": "Er sieht oft fern.", "ar": "هو بيتفرج على التلفزيون كتير.", "en": "He often watches TV." } },
+    { "id": "a1-05-v21", "de": "manchmal", "pos": "adv", "ar": "ساعات / أحياناً", "en": "sometimes", "ex": { "de": "Manchmal frühstücke ich nicht.", "ar": "ساعات مابفطرش.", "en": "Sometimes I don't have breakfast." }, "note": "«ساعات» في المصري يعني أحياناً، وده {{manchmal}}، مش {{Stunden}}!" },
+    { "id": "a1-05-v22", "de": "nie", "pos": "adv", "ar": "أبداً / خالص", "en": "never", "ex": { "de": "Ich sehe nie fern.", "ar": "أنا مابتفرجش على التلفزيون خالص.", "en": "I never watch TV." }, "note": "{{nie}} بتاخد مكان {{nicht}}؛ ماتقولش الاتنين مع بعض." },
+    { "id": "a1-05-v23", "de": "früh", "pos": "adj", "ar": "بدري", "en": "early", "ex": { "de": "Es ist noch früh.", "ar": "لسه بدري.", "en": "It's still early." } },
+    { "id": "a1-05-v24", "de": "spät", "pos": "adj", "ar": "متأخر", "en": "late", "ex": { "de": "Es ist schon spät.", "ar": "الوقت اتأخر.", "en": "It's already late." }, "note": "{{Wie spät ist es?}} حرفياً «متأخر قد إيه؟» ومعناها: الساعة كام؟" },
+    { "id": "a1-05-v25", "de": "aufstehen", "pos": "v", "forms": "ich stehe auf, du stehst auf, er steht auf", "ar": "يصحى ويقوم من السرير", "en": "to get up", "ex": { "de": "Ich stehe um sechs Uhr auf.", "ar": "أنا بصحى الساعة ستة.", "en": "I get up at six o'clock." }, "note": "فعل بيتقسم: {{auf}} بتروح آخر الجملة." },
+    { "id": "a1-05-v26", "de": "anfangen", "pos": "v", "forms": "ich fange an, du fängst an, er fängt an", "ar": "يبدأ", "en": "to start, to begin", "ex": { "de": "Die Arbeit fängt früh an.", "ar": "الشغل بيبدأ بدري.", "en": "Work starts early." }, "note": "مع {{du}} و {{er}} الـ {{a}} بتبقى {{ä}}: {{du fängst an}}." },
+    { "id": "a1-05-v27", "de": "einkaufen", "pos": "v", "forms": "ich kaufe ein, du kaufst ein, er kauft ein", "ar": "يشتري طلبات البيت", "en": "to do the shopping", "ex": { "de": "Wo kaufst du ein?", "ar": "إنت بتشتري طلباتك منين؟", "en": "Where do you do your shopping?" } },
+    { "id": "a1-05-v28", "de": "fernsehen", "pos": "v", "forms": "ich sehe fern, du siehst fern, er sieht fern", "ar": "يتفرج على التلفزيون", "en": "to watch TV", "ex": { "de": "Am Abend sehe ich fern.", "ar": "بالليل بتفرج على التلفزيون.", "en": "In the evening I watch TV." }, "note": "مع {{du}} و {{er}} الـ {{e}} بتبقى {{ie}}: {{er sieht fern}}." },
+    { "id": "a1-05-v29", "de": "anrufen", "pos": "v", "forms": "ich rufe an, du rufst an, er ruft an", "ar": "يتصل بـ / يكلم في التليفون", "en": "to call, to phone", "ex": { "de": "Ich rufe Frau Weber an.", "ar": "حتصل بمدام فيبر.", "en": "I'll call Mrs Weber." }, "note": "من غير «بـ» ومن غير {{mit}}: {{Ich rufe Frau Weber an}}. الشخص مفعول به على طول." },
+    { "id": "a1-05-v30", "de": "schlafen", "pos": "v", "forms": "ich schlafe, du schläfst, er schläft", "ar": "ينام", "en": "to sleep", "ex": { "de": "Das Baby schläft.", "ar": "البيبي نايم.", "en": "The baby is sleeping." }, "note": "مع {{du}} و {{er}} الـ {{a}} بتبقى {{ä}}." },
+    { "id": "a1-05-v31", "de": "frühstücken", "pos": "v", "forms": "ich frühstücke, du frühstückst, er frühstückt", "ar": "يفطر (الصبح)", "en": "to have breakfast", "ex": { "de": "Wir frühstücken um sieben.", "ar": "إحنا بنفطر الساعة سبعة.", "en": "We have breakfast at seven." }, "note": "شكله زي الأفعال اللي بتتقسم بس مابيتقسمش. ومعناه فطار الصبح بس، مش فطار رمضان." },
+    { "id": "a1-05-v32", "de": "die Arbeit", "pos": "n", "g": "f", "pl": "die Arbeiten", "ar": "الشغل", "en": "work", "ex": { "de": "Die Arbeit fängt um acht an.", "ar": "الشغل بيبدأ الساعة تمانية.", "en": "Work starts at eight." } },
+    { "id": "a1-05-v33", "de": "wann", "pos": "adv", "ar": "إمتى", "en": "when", "ex": { "de": "Wann stehst du auf?", "ar": "إنت بتصحى إمتى؟", "en": "When do you get up?" }, "note": "عايز الساعة بالظبط؟ اسأل {{Um wie viel Uhr?}}" },
+    { "id": "a1-05-v34", "de": "um", "pos": "prep", "ar": "الساعة (قبل الوقت)", "en": "at (clock time)", "ex": { "de": "Ich komme um neun Uhr.", "ar": "أنا جاي الساعة تسعة.", "en": "I'm coming at nine o'clock." }, "note": "{{um}} مع الساعة بس: {{um neun Uhr}}، {{um halb acht}}." },
+    { "id": "a1-05-v35", "de": "am", "pos": "prep", "ar": "يوم / في (مع الأيام وأجزاء اليوم)", "en": "on / in (days, parts of the day)", "ex": { "de": "Ich arbeite am Montag.", "ar": "أنا شغال يوم الاتنين.", "en": "I'm working on Monday." }, "note": "{{am}} مع الأيام: {{am Montag}}، ومع أجزاء اليوم: {{am Morgen}}، {{am Abend}}. مع الساعة {{um}}." }
+  ],
+  "phrases": [
+    { "id": "a1-05-p01", "de": "Wie spät ist es?", "ar": "الساعة كام؟", "en": "What time is it?" },
+    { "id": "a1-05-p02", "de": "Wie viel Uhr ist es?", "ar": "الساعة كام؟", "en": "What time is it?", "note": "نفس المعنى. {{Wie spät ist es?}} أشهر في الكلام." },
+    { "id": "a1-05-p03", "de": "Es ist halb acht.", "ar": "الساعة سبعة ونص.", "en": "It is half past seven.", "note": "{{halb acht}} = 7:30." },
+    { "id": "a1-05-p04", "de": "Um wie viel Uhr?", "ar": "الساعة كام بالظبط؟", "en": "At what time?" },
+    { "id": "a1-05-p05", "de": "Wann fängt die Arbeit an?", "ar": "الشغل بيبدأ إمتى؟", "en": "When does work start?" },
+    { "id": "a1-05-p06", "de": "Von wann bis wann?", "ar": "من إمتى لإمتى؟", "en": "From when until when?" },
+    { "id": "a1-05-p07", "de": "Von acht bis vier.", "ar": "من تمانية لأربعة.", "en": "From eight to four." },
+    { "id": "a1-05-p08", "de": "Ich habe heute Dienst.", "ar": "أنا عندي نبطشية النهارده.", "en": "I'm on duty today." },
+    { "id": "a1-05-p09", "de": "Ich habe Nachtdienst.", "ar": "أنا عندي نبطشية بالليل.", "en": "I'm on night duty." },
+    { "id": "a1-05-p10", "de": "Am Wochenende habe ich frei.", "ar": "في الويك إند أنا أجازة.", "en": "I'm off at the weekend." },
+    { "id": "a1-05-p11", "de": "Ich komme in fünf Minuten.", "ar": "أنا جاي كمان خمس دقايق.", "en": "I'll be there in five minutes." },
+    { "id": "a1-05-p12", "de": "Entschuldigung, ich komme zu spät.", "ar": "آسف، أنا حتأخر شوية.", "en": "Sorry, I'm going to be late." },
+    { "id": "a1-05-p13", "de": "Bis morgen!", "ar": "أشوفك بكرة!", "en": "See you tomorrow!" },
+    { "id": "a1-05-p14", "de": "Bis Montag!", "ar": "أشوفك يوم الاتنين!", "en": "See you on Monday!" },
+    { "id": "a1-05-p15", "de": "Gute Nacht!", "ar": "تصبح على خير!", "en": "Good night!" },
+    { "id": "a1-05-p16", "de": "Schönes Wochenende!", "ar": "أجازة سعيدة!", "en": "Have a nice weekend!", "note": "الألمان بيقولوها لبعض يوم الجمعة بعد الشغل." },
+    { "id": "a1-05-p17", "de": "Jetzt habe ich Feierabend.", "ar": "خلاص، كده خلّصت شغلي النهارده.", "en": "Now I'm done with work for the day.", "note": "{{Feierabend}} = الوقت بعد ما الشغل يخلص. {{jetzt}} = دلوقتي." }
+  ],
+  "grammar": [
+    {
+      "id": "a1-05-g01",
+      "title": { "de": "Trennbare Verben", "ar": "الأفعال اللي بتتقسم" },
+      "explain": [
+        "فيه أفعال ألماني أولها حتة صغيرة زي {{auf}} و {{an}} و {{ein}} و {{fern}}. في القاموس الفعل مكتوب كلمة واحدة: {{aufstehen}}. لكن في الجملة بيتقسم نصين.",
+        "الجزء اللي بيتصرّف ({{stehe}}، {{fängt}}) بيفضل في المكان التاني زي ما اتعلمنا، والحتة الصغيرة ({{auf}}، {{an}}) بتروح لآخر الجملة خالص: {{Ich stehe um sechs Uhr auf}}.",
+        "تخيلهم قوس: الفعل بيفتح القوس، والحتة الصغيرة بتقفله، وكل الكلام التاني جوه: {{Die Arbeit fängt um acht Uhr an}}.",
+        "في السؤال نفس الحكاية: {{Wann stehst du auf?}} و {{Stehst du früh auf?}}. بس مع {{möchten}} الفعل التاني بيفضل كلمة واحدة في الآخر: {{Ich möchte heute fernsehen}}.",
+        "خد بالك: {{frühstücken}} شكله زيهم بس مابيتقسمش: {{Ich frühstücke um sieben}}."
+      ],
+      "table": {
+        "head": ["Infinitiv", "ich", "er / sie", "Satz"],
+        "rows": [
+          ["aufstehen", "stehe … auf", "steht … auf", "Ich stehe um sechs Uhr auf."],
+          ["anfangen", "fange … an", "fängt … an", "Die Arbeit fängt um acht an."],
+          ["einkaufen", "kaufe … ein", "kauft … ein", "Er kauft am Samstag ein."],
+          ["fernsehen", "sehe … fern", "sieht … fern", "Sie sieht am Abend fern."],
+          ["anrufen", "rufe … an", "ruft … an", "Ich rufe meine Mutter an."]
+        ]
+      },
+      "contrast": "اللي بيفكر بالإنجليزي بيقول {{Ich stehe auf um sechs}} زي {{I get up at six}}، يعني الحتة الصغيرة لازقة في الفعل. لأ، في الألماني بتروح لآخر الجملة. واللي بيفكر بالعربي بيحس إن الفعل كلمة واحدة فيقول {{Ich aufstehe}}، وده غلط: الفعل لازم يتقسم. وكمان المعنى مش دايماً واضح من الحتتين: {{fangen}} يعني «يمسك»، لكن {{anfangen}} يعني «يبدأ». احفظ الفعل كله مرة واحدة.",
+      "examples": [
+        { "de": "Ich stehe um sechs Uhr auf.", "ar": "أنا بصحى الساعة ستة.", "en": "I get up at six o'clock." },
+        { "de": "Wann fängst du an?", "ar": "إنت بتبدأ إمتى؟", "en": "When do you start?" },
+        { "de": "Er ruft seine Frau an.", "ar": "هو بيكلم مراته في التليفون.", "en": "He is calling his wife." },
+        { "de": "Ich möchte heute fernsehen.", "ar": "أنا عايز أتفرج على التلفزيون النهارده.", "en": "I'd like to watch TV today." }
+      ]
+    },
+    {
+      "id": "a1-05-g02",
+      "title": { "de": "Wie spät ist es?", "ar": "الساعة كام؟" },
+      "explain": [
+        "فيه طريقتين تقول بيهم الساعة. الرسمية (في القطر والمستشفى والراديو) سهلة: الساعة الأول وبعدين الدقايق، وبنظام 24 ساعة: {{14:30}} = {{vierzehn Uhr dreißig}}.",
+        "في الكلام العادي بنستخدم 12 ساعة: {{fünf nach acht}} = تمانية وخمسة، {{Viertel nach acht}} = تمانية وربع، {{Viertel vor neun}} = تسعة إلا ربع، {{zehn vor neun}} = تسعة إلا عشرة.",
+        "أهم فخ: {{halb}}. الألماني بيقول «نص الطريق للساعة الجاية». يعني {{halb neun}} = تمانية ونص، مش تسعة ونص. أول ما تسمع {{halb}} شيل واحد من الرقم وزوّد نص: {{halb neun}} ← تمانية ونص.",
+        "عشان تسأل: {{Wie spät ist es?}} أو {{Wie viel Uhr ist es?}} والرد دايماً {{Es ist …}}. وعشان تقول ميعاد حاجة: {{um}} + الساعة: {{um halb acht}}.",
+        "و {{Uhr}} غير {{Stunde}}: {{Uhr}} = الساعة كام، و {{Stunde}} = مدة ساعة. {{Es ist acht Uhr}} لكن {{Ich arbeite acht Stunden}}."
+      ],
+      "table": {
+        "head": ["", "offiziell", "im Alltag"],
+        "rows": [
+          ["8:00", "acht Uhr", "acht (Uhr)"],
+          ["8:05", "acht Uhr fünf", "fünf nach acht"],
+          ["8:15", "acht Uhr fünfzehn", "Viertel nach acht"],
+          ["8:30", "acht Uhr dreißig", "halb neun"],
+          ["8:45", "acht Uhr fünfundvierzig", "Viertel vor neun"],
+          ["8:50", "acht Uhr fünfzig", "zehn vor neun"],
+          ["20:30", "zwanzig Uhr dreißig", "halb neun"]
+        ]
+      },
+      "contrast": "في المصري بنقول «تمانية ونص»، يعني بنبص للساعة اللي فاتت. الألماني بيبص للساعة اللي جاية: {{halb neun}}. والأخطر لو بتفكر بالإنجليزي البريطاني: {{half eight}} هناك يعني 8:30، لكن {{halb acht}} بالألماني يعني 7:30! ساعة كاملة فرق، يعني ممكن توصل النبطشية متأخر ساعة. لو مش متأكد، اسأل بالطريقة الرسمية: {{Sieben Uhr dreißig?}}",
+      "examples": [
+        { "de": "Es ist halb acht.", "ar": "الساعة سبعة ونص.", "en": "It is half past seven." },
+        { "de": "Es ist Viertel vor zehn.", "ar": "الساعة عشرة إلا ربع.", "en": "It is a quarter to ten." },
+        { "de": "Es ist zwanzig Uhr fünfzehn.", "ar": "الساعة تمانية وربع بالليل.", "en": "It is 8:15 pm." },
+        { "de": "Ich arbeite acht Stunden.", "ar": "أنا بشتغل تمن ساعات.", "en": "I work eight hours." }
+      ]
+    },
+    {
+      "id": "a1-05-g03",
+      "title": { "de": "Zeit zuerst: um, am – Verb auf Position 2", "ar": "الوقت في الأول، والفعل برضه في المكان التاني" },
+      "explain": [
+        "في الألماني ممكن تبدأ الجملة بالوقت: {{Um sieben Uhr …}}، {{Am Montag …}}، {{Heute …}}. وده طبيعي جداً، والألمان بيعملوه طول الوقت.",
+        "بس القاعدة ماتتغيرش: الفعل في المكان التاني. يعني لما الوقت ياخد المكان الأول، الفاعل بيتنقل بعد الفعل: {{Ich stehe um sieben Uhr auf}} ← {{Um sieben Uhr stehe ich auf}}.",
+        "{{um}} مع الساعة: {{um acht Uhr}}، {{um halb neun}}. و {{am}} مع الأيام وأجزاء اليوم: {{am Montag}}، {{am Morgen}}، {{am Abend}}. إلا الليل: {{in der Nacht}}، احفظها كده.",
+        "من لحد = {{von … bis …}}: {{Ich arbeite von acht bis vier}}. والألماني بيستخدم المضارع كمان للمستقبل لما يكون فيه كلمة وقت: {{Morgen rufe ich an}} = حتصل بكرة."
+      ],
+      "contrast": "في العربي والإنجليزي الفاعل بييجي قبل الفعل حتى لو الوقت في الأول: «الساعة سبعة أنا بصحى» و {{At seven I get up}}. عشان كده الغلطة المشهورة {{Um sieben Uhr ich stehe auf}}. الصح {{Um sieben Uhr stehe ich auf}}: الوقت كله مكان واحد، والفعل على طول بعده. وماتخلطش بين {{um}} و {{am}}: مش {{am acht Uhr}} ولا {{um Montag}}.",
+      "examples": [
+        { "de": "Um sieben Uhr stehe ich auf.", "ar": "الساعة سبعة بصحى.", "en": "At seven o'clock I get up." },
+        { "de": "Am Montag fange ich an.", "ar": "حبتدي يوم الاتنين.", "en": "I start on Monday." },
+        { "de": "Heute habe ich Nachtdienst.", "ar": "النهارده عندي نبطشية بالليل.", "en": "Today I'm on night duty." },
+        { "de": "Ich arbeite von acht bis vier.", "ar": "أنا بشتغل من تمانية لأربعة.", "en": "I work from eight to four." }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "a1-05-d01", "type": "cloze", "g": "a1-05-g01", "de": "Ich stehe um sechs Uhr ___.", "answer": ["auf"], "options": ["auf", "an", "ein"], "ar": "أنا بصحى الساعة ستة.", "why": "{{aufstehen}}: الحتة {{auf}} بتروح آخر الجملة." },
+    { "id": "a1-05-d02", "type": "cloze", "g": "a1-05-g01", "de": "Wann ___ die Arbeit an?", "answer": ["fängt"], "options": ["fängt", "fange", "anfängt"], "ar": "الشغل بيبدأ إمتى؟", "why": "{{die Arbeit}} = هي ← {{fängt}}، و {{an}} مستنية في الآخر." },
+    { "id": "a1-05-d03", "type": "order", "g": "a1-05-g01", "tokens": ["Er", "ruft", "Frau", "Weber", "an."], "ar": "هو بيتصل بمدام فيبر.", "why": "{{ruft}} في المكان التاني و {{an}} في الآخر." },
+    { "id": "a1-05-d04", "type": "choice", "g": "a1-05-g01", "q": { "ar": "أنهي جملة صح؟ (يوم السبت بشتري طلبات البيت)" }, "options": ["Ich kaufe am Samstag ein.", "Ich einkaufe am Samstag.", "Ich kaufe ein am Samstag."], "answer": 0, "why": "الفعل بيتقسم، والحتة {{ein}} في آخر الجملة خالص." },
+    { "id": "a1-05-d05", "type": "cloze", "g": "a1-05-g01", "de": "Ich möchte heute ___.", "answer": ["fernsehen"], "options": ["fernsehen", "sehe fern", "fern"], "ar": "أنا عايز أتفرج على التلفزيون النهارده.", "why": "مع {{möchten}} الفعل التاني بيفضل كلمة واحدة في الآخر." },
+    { "id": "a1-05-d06", "type": "choice", "g": "a1-05-g02", "q": { "ar": "الساعة 7:30. تقولها إزاي في الكلام العادي؟" }, "options": ["Es ist halb acht.", "Es ist halb sieben.", "Es ist sieben halb."], "answer": 0, "why": "{{halb}} بتبص للساعة الجاية: 7:30 = {{halb acht}}." },
+    { "id": "a1-05-d07", "type": "cloze", "g": "a1-05-g02", "de": "8:15 – Es ist Viertel ___ acht.", "answer": ["nach"], "options": ["nach", "vor", "halb"], "ar": "الساعة تمانية وربع.", "why": "بعد الساعة = {{nach}}." },
+    { "id": "a1-05-d08", "type": "cloze", "g": "a1-05-g02", "de": "8:45 – Es ist Viertel ___ neun.", "answer": ["vor"], "options": ["vor", "nach", "um"], "ar": "الساعة تسعة إلا ربع.", "why": "قبل الساعة = {{vor}}." },
+    { "id": "a1-05-d09", "type": "translate", "g": "a1-05-g02", "ar": "الساعة اتنين ونص.", "answer": ["Es ist halb drei.", "Es ist zwei Uhr dreißig.", "Es ist vierzehn Uhr dreißig."], "why": "اتنين ونص = {{halb drei}}، مش {{halb zwei}}." },
+    { "id": "a1-05-d10", "type": "choice", "g": "a1-05-g02", "q": { "ar": "عايز تقول: «أنا بشتغل تمن ساعات». أنهي صح؟" }, "options": ["Ich arbeite acht Stunden.", "Ich arbeite acht Uhr.", "Ich arbeite acht Uhren."], "answer": 0, "why": "المدة = {{Stunden}}. {{Uhr}} للساعة كام بس." },
+    { "id": "a1-05-d11", "type": "order", "g": "a1-05-g03", "tokens": ["Um", "sieben", "Uhr", "stehe", "ich", "auf."], "ar": "الساعة سبعة بصحى.", "why": "الوقت في الأول، وبعده الفعل على طول، وبعدين {{ich}}." },
+    { "id": "a1-05-d12", "type": "cloze", "g": "a1-05-g03", "de": "Am Montag ___ ich um acht Uhr an.", "answer": ["fange"], "options": ["fange", "fängt", "anfange"], "ar": "يوم الاتنين ببدأ الساعة تمانية.", "why": "الوقت في الأول، الفعل {{fange}} تاني، و {{ich}} بعده." },
+    { "id": "a1-05-d13", "type": "cloze", "g": "a1-05-g03", "de": "Wir frühstücken ___ sieben Uhr.", "answer": ["um"], "options": ["um", "am", "in"], "ar": "إحنا بنفطر الساعة سبعة.", "why": "مع الساعة {{um}}." },
+    { "id": "a1-05-d14", "type": "cloze", "g": "a1-05-g03", "de": "___ Sonntag schlafe ich lange.", "answer": ["Am"], "options": ["Am", "Um", "In"], "ar": "يوم الحد بنام كتير.", "why": "مع الأيام {{am}}." },
+    { "id": "a1-05-d15", "type": "choice", "g": "a1-05-g03", "q": { "ar": "أنهي جملة صح؟ (النهارده عندي نبطشية بالليل)" }, "options": ["Heute habe ich Nachtdienst.", "Heute ich habe Nachtdienst.", "Heute Nachtdienst habe ich."], "answer": 0, "why": "{{heute}} في المكان الأول، فالفعل {{habe}} تاني و {{ich}} بعده." },
+    { "id": "a1-05-d16", "type": "translate", "ar": "يوم الاتنين بصحى بدري.", "answer": ["Am Montag stehe ich früh auf.", "Ich stehe am Montag früh auf."], "why": "{{stehe}} في المكان التاني و {{auf}} في الآخر، ومع اليوم {{am}}." },
+    { "id": "a1-05-d17", "type": "cloze", "de": "Ich arbeite ___ acht bis vier.", "answer": ["von"], "options": ["von", "um", "am"], "ar": "أنا بشتغل من تمانية لأربعة.", "why": "من … لحد = {{von … bis}}." },
+    { "id": "a1-05-d18", "type": "translate", "ar": "هو بيتفرج على التلفزيون بالليل.", "answer": ["Er sieht am Abend fern.", "Am Abend sieht er fern.", "Er sieht in der Nacht fern.", "In der Nacht sieht er fern.", "Er sieht abends fern.", "Abends sieht er fern."], "why": "{{er sieht … fern}}: الـ {{e}} بتبقى {{ie}}، و {{fern}} في الآخر." }
+  ],
+  "dialogue": {
+    "title": { "de": "Der Dienstplan", "ar": "جدول النبطشيات" },
+    "voices": { "S": "f", "K": "m" },
+    "lines": [
+      { "s": "S", "de": "Guten Morgen! Sind Sie Herr Mansour? Ich bin Anna Schulz.", "ar": "صباح الخير! حضرتك أستاذ منصور؟ أنا آنا شولتس." },
+      { "s": "K", "de": "Ja, guten Morgen, Frau Schulz! Freut mich. Wann fängt die Arbeit an?", "ar": "أيوه، صباح النور يا مدام شولتس! تشرفنا. الشغل بيبدأ إمتى؟" },
+      { "s": "S", "de": "Wir fangen um halb acht an.", "ar": "إحنا بنبدأ الساعة سبعة ونص." },
+      { "s": "K", "de": "Halb acht? Das ist sieben Uhr dreißig, richtig?", "ar": "سبعة ونص؟ يعني الساعة 7:30، صح؟" },
+      { "s": "S", "de": "Ja, richtig. Um acht Uhr ist die Visite.", "ar": "أيوه، صح. والمرور الساعة تمانية." },
+      { "s": "K", "de": "Und bis wann arbeiten wir?", "ar": "وبنشتغل لحد إمتى؟" },
+      { "s": "S", "de": "Bis vier Uhr. Und am Freitag haben Sie Nachtdienst.", "ar": "لحد الساعة أربعة. ويوم الجمعة عند حضرتك نبطشية بالليل." },
+      { "s": "K", "de": "Nachtdienst? Von wann bis wann?", "ar": "نبطشية بالليل؟ من إمتى لإمتى؟" },
+      { "s": "S", "de": "Von zwanzig Uhr bis acht Uhr.", "ar": "من تمانية بالليل لتمانية الصبح." },
+      { "s": "K", "de": "Zwölf Stunden! Und am Samstag?", "ar": "اتناشر ساعة! ويوم السبت؟" },
+      { "s": "S", "de": "Am Samstag haben Sie frei.", "ar": "يوم السبت حضرتك أجازة." },
+      { "s": "K", "de": "Super! Am Samstag schlafe ich lange und am Sonntag kaufe ich ein.", "ar": "حلو! يوم السبت حنام كتير، ويوم الحد حشتري طلبات البيت." },
+      { "s": "S", "de": "Am Sonntag? Am Sonntag sind die Supermärkte zu!", "ar": "يوم الحد؟ يوم الحد السوبرماركتات قافلة!" },
+      { "s": "K", "de": "Ach so. Dann kaufe ich am Samstag ein. Bis morgen!", "ar": "آه، فهمت. يبقى حشتري الطلبات يوم السبت. أشوفك بكرة!" },
+      { "s": "S", "de": "Bis morgen, Herr Mansour. Um halb acht!", "ar": "أشوفك بكرة يا أستاذ منصور. الساعة سبعة ونص!" }
+    ]
+  },
+  "pron": [
+    {
+      "focus": "AUFstehen – Betonung",
+      "explain": [
+        "في الأفعال اللي بتتقسم الضغط دايماً على الحتة الأولى: {{AUFstehen}}، {{ANfangen}}، {{EINkaufen}}، {{FERNsehen}}، {{ANrufen}}.",
+        "ولما الفعل يتقسم، الحتة دي في آخر الجملة بتتقال واضحة وبقوة: {{Ich stehe um sieben AUF}}. لو بلعتها، اللي قدامك مش حيعرف الفعل إيه."
+      ],
+      "words": ["aufstehen", "anfangen", "einkaufen", "fernsehen", "anrufen"]
+    },
+    {
+      "focus": "st- / sp-",
+      "explain": [
+        "في أول الكلمة {{st}} بتتنطق «شت» و {{sp}} بتتنطق «شب»: {{Stunde}}، {{spät}}، {{sprechen}}.",
+        "وده كمان في أول الجزء التاني من الكلمة: {{aufstehen}} = {{auf}} + «شتيهن». لكن في نص الكلمة أو آخرها بتتنطق «ست» عادي: {{ist}}، {{Dienstag}}."
+      ],
+      "words": ["Stunde", "spät", "sprechen", "Stadt", "aufstehen", "Dienstag"]
+    },
+    {
+      "focus": "-g / -d am Wortende",
+      "explain": [
+        "في آخر الكلمة {{g}} بتتنطق «ك» و {{d}} بتتنطق «ت»: {{Tag}} = «تاك»، {{Abend}} = «آبنت».",
+        "وده في كل أيام الأسبوع: {{Montag}}، {{Freitag}}، {{Sonntag}}. لكن لما ييجي بعدها حرف متحرك في الجمع الصوت بيرجع: {{Tage}}، {{Abende}}."
+      ],
+      "pairs": [["Tag", "Tage"], ["Abend", "Abende"]],
+      "words": ["Tag", "Montag", "Freitag", "Abend", "und"]
+    }
+  ],
+  "culture": [
+    "المواعيد في ألمانيا بالدقيقة. {{um halb acht}} يعني تكون موجود 7:25، مش 7:40. لو حتتأخر ولو خمس دقايق، اتصل قبلها وقول {{Entschuldigung, ich komme zu spät}}.",
+    "يوم الحد أغلب المحلات والسوبرماركتات قافلة طول اليوم، فالناس بتشتري طلبات البيت يوم السبت. ولو احتجت دوا يوم الحد أو بالليل، فيه دايماً صيدلية سهرانة ({{Notdienstapotheke}}) في المنطقة.",
+    "في المستشفى الشغل بيبدأ بدري، غالباً 7 أو 7:30، وجدول النبطشيات ({{Dienstplan}}) مكتوب دايماً بنظام 24 ساعة: {{20:00}} = تمانية بالليل. وفي امتحان {{A1}} في جزء السماع حتسمع {{halb}} كتير: اكتب الساعة اللي قبلها ونص."
+  ]
+}

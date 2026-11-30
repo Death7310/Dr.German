@@ -1,0 +1,166 @@
+{
+  "id": "med-05",
+  "track": "medical",
+  "level": "MED",
+  "title": { "de": "Anamnese III: Vorgeschichte, Medikamente, Allergien", "ar": "التاريخ المرضي ٣: السوابق والأدوية والحساسية", "en": "History taking III: past history, medication, allergies" },
+  "goals": [
+    { "ar": "تسأل المريض عن الأمراض المزمنة والعمليات القديمة والأدوية والحساسية بالترتيب اللي الممتحن مستنيه." },
+    { "ar": "تستخدم {{Perfekt}} و {{schon einmal}} و {{operiert worden}} صح في أسئلة السوابق." },
+    { "ar": "تحدد الحدث حصل إمتى بـ {{vor fünf Jahren}} و {{als Kind}} و {{seitdem}}." },
+    { "ar": "تحوّل كلام المريض زي {{Zucker}} و {{Wassertabletten}} للمصطلح اللي بتكتبه في التقرير: {{Diabetes mellitus}} و {{Diuretika}}." }
+  ],
+  "vocab": [
+    { "id": "med-05-v01", "de": "der Bluthochdruck", "fach": "die arterielle Hypertonie", "pos": "n", "g": "m", "pl": "-", "ar": "ضغط عالي", "ar_tech": "ارتفاع ضغط الدم", "en": "high blood pressure, hypertension", "ex": { "de": "Haben Sie Bluthochdruck?", "ar": "عندك ضغط؟", "en": "Do you have high blood pressure?" }, "ex_fach": { "de": "Es besteht eine bekannte arterielle Hypertonie.", "ar": "عنده ارتفاع ضغط معروف من قبل كده." }, "note": "مع المريض تقدر تقول كمان {{hoher Blutdruck}}. وفي التقرير ماتكتبش {{Hypertension}} زي الإنجليزي: الألماني {{Hypertonie}}." },
+    { "id": "med-05-v02", "de": "die Zuckerkrankheit", "fach": "der Diabetes mellitus", "pos": "n", "g": "f", "pl": "-", "ar": "السكر", "ar_tech": "داء السكري", "en": "diabetes", "ex": { "de": "Sind Sie zuckerkrank?", "ar": "عندك سكر؟", "en": "Are you diabetic?" }, "ex_fach": { "de": "Seit 2015 ist ein Diabetes mellitus Typ 2 bekannt.", "ar": "عنده سكر نوع تاني معروف من 2015." }, "note": "زي المصري بالظبط، المريض الألماني بيقول {{Ich habe Zucker}}. وبين الدكاترة غالباً {{Diabetes}} بس." },
+    { "id": "med-05-v03", "de": "der Herzinfarkt", "fach": "der Myokardinfarkt", "pos": "n", "g": "m", "pl": "die Herzinfarkte", "ar": "جلطة في القلب / أزمة قلبية", "ar_tech": "احتشاء عضلة القلب", "en": "heart attack, myocardial infarction", "ex": { "de": "Hatten Sie schon einmal einen Herzinfarkt?", "ar": "جالك جلطة في القلب قبل كده؟", "en": "Have you ever had a heart attack?" }, "ex_fach": { "de": "Der Patient hatte 2020 einen Myokardinfarkt.", "ar": "المريض جاله احتشاء في عضلة القلب سنة 2020." } },
+    { "id": "med-05-v04", "de": "der Schlaganfall", "fach": "der Apoplex", "pos": "n", "g": "m", "pl": "die Schlaganfälle", "ar": "جلطة في المخ", "ar_tech": "سكتة دماغية", "en": "stroke", "ex": { "de": "Ich hatte vor drei Jahren einen leichten Schlaganfall.", "ar": "جالي جلطة خفيفة في المخ من تلات سنين.", "en": "I had a mild stroke three years ago." }, "note": "في المستشفى حتسمع كمان {{der Hirninfarkt}} و {{der Insult}}، وكلهم بيقولوا {{Schlaganfall}} برضه." },
+    { "id": "med-05-v05", "de": "der Krebs", "fach": "das Malignom", "pos": "n", "g": "m", "pl": "-", "ar": "سرطان / المرض الوحش", "ar_tech": "ورم خبيث", "en": "cancer, malignancy", "ex": { "de": "Hatten Sie schon einmal Krebs?", "ar": "جالك أي ورم خبيث قبل كده؟", "en": "Have you ever had cancer?" }, "ex_fach": { "de": "Ein Malignom ist nicht bekannt.", "ar": "مافيش ورم خبيث معروف." }, "note": "في ألمانيا الدكتور والمريض بيقولوا الكلمة صريحة {{Krebs}}، من غير «المرض الوحش» ولا لف ودوران." },
+    { "id": "med-05-v06", "de": "die Lungenentzündung", "fach": "die Pneumonie", "pos": "n", "g": "f", "pl": "die Lungenentzündungen", "ar": "التهاب في الرئة", "ar_tech": "التهاب رئوي", "en": "pneumonia", "ex": { "de": "Ich hatte im Winter eine Lungenentzündung.", "ar": "جالي التهاب في الرئة في الشتا.", "en": "I had pneumonia in the winter." }, "ex_fach": { "de": "Im Jahr 2022 wurde die Patientin wegen einer Pneumonie stationär behandelt.", "ar": "المريضة اتحجزت في المستشفى سنة 2022 بسبب التهاب رئوي." } },
+    { "id": "med-05-v07", "de": "die Schilddrüsenüberfunktion", "fach": "die Hyperthyreose", "pos": "n", "g": "f", "pl": "-", "ar": "الغدة الدرقية نشيطة زيادة", "ar_tech": "فرط نشاط الغدة الدرقية", "en": "overactive thyroid, hyperthyroidism", "ex": { "de": "Ich habe eine Schilddrüsenüberfunktion und nehme Tabletten.", "ar": "عندي نشاط زيادة في الغدة وباخد أقراص.", "en": "I have an overactive thyroid and take tablets." }, "note": "{{über}} = زيادة، {{unter}} = ناقص. نفس منطق {{hyper}} و {{hypo}}." },
+    { "id": "med-05-v08", "de": "die Schilddrüsenunterfunktion", "fach": "die Hypothyreose", "pos": "n", "g": "f", "pl": "-", "ar": "خمول في الغدة الدرقية", "ar_tech": "قصور الغدة الدرقية", "en": "underactive thyroid, hypothyroidism", "ex": { "de": "Seit der Schwangerschaft habe ich eine Schilddrüsenunterfunktion.", "ar": "من ساعة الحمل وعندي خمول في الغدة.", "en": "I have had an underactive thyroid since my pregnancy." }, "ex_fach": { "de": "Die Hypothyreose ist medikamentös gut eingestellt.", "ar": "قصور الغدة متظبط كويس بالأدوية." } },
+    { "id": "med-05-v09", "de": "das Magengeschwür", "fach": "das Ulcus ventriculi", "pos": "n", "g": "n", "pl": "die Magengeschwüre", "ar": "قرحة في المعدة", "ar_tech": "قرحة المعدة", "en": "stomach ulcer, gastric ulcer", "ex": { "de": "Ich hatte vor vielen Jahren ein Magengeschwür.", "ar": "كان عندي قرحة في المعدة من سنين كتير.", "en": "I had a stomach ulcer many years ago." }, "note": "في التقارير حتلاقيها بالشكل اللاتيني {{Ulcus}} أو بالشكل الألماني {{Ulkus}}، الاتنين صح." },
+    { "id": "med-05-v10", "de": "der Nierenstein", "fach": "die Nephrolithiasis", "pos": "n", "g": "m", "pl": "die Nierensteine", "ar": "حصوة في الكلى", "ar_tech": "حصوات الكلى", "en": "kidney stone", "ex": { "de": "Ich hatte schon zweimal Nierensteine.", "ar": "جالي حصوة في الكلى مرتين قبل كده.", "en": "I have had kidney stones twice already." }, "ex_fach": { "de": "Anamnestisch besteht eine rezidivierende Nephrolithiasis.", "ar": "حسب كلام المريض عنده حصوات كلى بتتكرر." }, "note": "{{Nephrolithiasis}} هي المرض نفسه، مش الحصوة الواحدة." },
+    { "id": "med-05-v11", "de": "der Gallenstein", "fach": "die Cholelithiasis", "pos": "n", "g": "m", "pl": "die Gallensteine", "ar": "حصوة في المرارة", "ar_tech": "حصوات المرارة", "en": "gallstone", "ex": { "de": "Beim Ultraschall hat man Gallensteine gefunden.", "ar": "لقوا عندي حصوة في المرارة في السونار.", "en": "Gallstones were found on the ultrasound." } },
+    { "id": "med-05-v12", "de": "die Blinddarmentzündung", "fach": "die Appendizitis", "pos": "n", "g": "f", "pl": "die Blinddarmentzündungen", "ar": "الزايدة", "ar_tech": "التهاب الزائدة الدودية", "en": "appendicitis", "ex": { "de": "Als Kind hatte ich eine Blinddarmentzündung.", "ar": "وأنا صغير جالي الزايدة.", "en": "As a child I had appendicitis." }, "note": "المريض بيقول {{Blinddarm}} وهو قصده الزايدة. تشريحياً {{Blinddarm}} هو الأعور، والزايدة اسمها {{Wurmfortsatz}}." },
+    { "id": "med-05-v13", "de": "die Herzschwäche", "fach": "die Herzinsuffizienz", "pos": "n", "g": "f", "pl": "-", "ar": "ضعف في عضلة القلب", "ar_tech": "قصور القلب", "en": "heart failure", "ex": { "de": "Mein Hausarzt sagt, ich habe eine Herzschwäche.", "ar": "دكتوري بيقول إن عندي ضعف في القلب.", "en": "My GP says I have heart failure." } },
+    { "id": "med-05-v14", "de": "die Blutarmut", "fach": "die Anämie", "pos": "n", "g": "f", "pl": "-", "ar": "أنيميا", "ar_tech": "فقر الدم", "en": "anaemia", "ex": { "de": "Ich leide seit Jahren an Blutarmut.", "ar": "عندي أنيميا من سنين.", "en": "I have suffered from anaemia for years." }, "note": "المريض كتير بيقول {{Eisenmangel}} يعني نقص حديد، حتى لو السبب حاجة تانية." },
+    { "id": "med-05-v15", "de": "der Krampfanfall", "fach": "der epileptische Anfall", "pos": "n", "g": "m", "pl": "die Krampfanfälle", "ar": "تشنجات / نوبة صرع", "ar_tech": "نوبة صرعية", "en": "seizure", "ex": { "de": "Hatten Sie schon einmal einen Krampfanfall?", "ar": "جالك تشنجات قبل كده؟", "en": "Have you ever had a seizure?" }, "ex_fach": { "de": "Die Patientin hatte 2021 einen ersten epileptischen Anfall.", "ar": "المريضة جالها أول نوبة صرع سنة 2021." }, "note": "{{Krampf}} لوحدها ممكن تبقى شد عضلي بس: {{Wadenkrampf}} = شد في السمانة. ماتخلطش بينهم." },
+    { "id": "med-05-v16", "de": "die Blinddarmentfernung", "fach": "die Appendektomie", "pos": "n", "g": "f", "pl": "die Blinddarmentfernungen", "ar": "عملية الزايدة", "ar_tech": "استئصال الزائدة الدودية", "en": "removal of the appendix, appendectomy", "ex": { "de": "Die Blinddarmentfernung war vor zwanzig Jahren.", "ar": "عملية الزايدة كانت من عشرين سنة.", "en": "The appendectomy was twenty years ago." }, "ex_fach": { "de": "Zustand nach Appendektomie im Kindesalter.", "ar": "عامل عملية زايدة وهو صغير." }, "note": "المريض أغلب الوقت مش بيقول الاسم ده، بيقول {{Ich bin am Blinddarm operiert worden}}." },
+    { "id": "med-05-v17", "de": "die Gallenblasenentfernung", "fach": "die Cholezystektomie", "pos": "n", "g": "f", "pl": "die Gallenblasenentfernungen", "ar": "عملية شيل المرارة", "ar_tech": "استئصال المرارة", "en": "removal of the gallbladder, cholecystectomy", "ex": { "de": "Nach der Gallenblasenentfernung hatte ich keine Beschwerden mehr.", "ar": "بعد ما شالوا المرارة ماعادش عندي أي شكوى.", "en": "After the gallbladder removal I had no more symptoms." }, "ex_fach": { "de": "Vor fünf Jahren erfolgte eine laparoskopische Cholezystektomie.", "ar": "اتعمله استئصال مرارة بالمنظار من خمس سنين." } },
+    { "id": "med-05-v18", "de": "der Kaiserschnitt", "fach": "die Sectio caesarea", "pos": "n", "g": "m", "pl": "die Kaiserschnitte", "ar": "قيصري", "ar_tech": "ولادة قيصرية", "en": "caesarean section", "ex": { "de": "Meine beiden Kinder kamen per Kaiserschnitt.", "ar": "ولدت العيلين الاتنين قيصري.", "en": "Both my children were born by caesarean section." }, "note": "بين الدكاترة بيقولوا {{Sectio}} بس، وفي التقرير {{Z. n. Sectio}}." },
+    { "id": "med-05-v19", "de": "der Leistenbruch", "fach": "die Leistenhernie", "pos": "n", "g": "m", "pl": "die Leistenbrüche", "ar": "فتق", "ar_tech": "فتق إربي", "en": "inguinal hernia", "ex": { "de": "Ich bin vor zwei Jahren am Leistenbruch operiert worden.", "ar": "اتعملي عملية فتق من سنتين.", "en": "I had an operation for an inguinal hernia two years ago." }, "note": "{{Bruch}} لوحدها معناها كسر ({{Knochenbruch}})، بس {{Leistenbruch}} فتق مش كسر." },
+    { "id": "med-05-v20", "de": "der Blutverdünner", "fach": "das Antikoagulans", "pos": "n", "g": "m", "pl": "die Blutverdünner", "ar": "دوا سيولة", "ar_tech": "مضاد للتجلط", "en": "blood thinner, anticoagulant", "ex": { "de": "Nehmen Sie Blutverdünner?", "ar": "بتاخد أدوية سيولة؟", "en": "Do you take blood thinners?" }, "ex_fach": { "de": "Die Patientin nimmt ein orales Antikoagulans ein.", "ar": "المريضة بتاخد مضاد تجلط بالفم." }, "note": "زي المريض المصري بالظبط، الألماني بيسمّي أي دوا بيمنع الجلطات {{Blutverdünner}}، حتى الأسبرين. اسأله دايماً على اسم الدوا." },
+    { "id": "med-05-v21", "de": "das Schmerzmittel", "fach": "das Analgetikum", "pos": "n", "g": "n", "pl": "die Schmerzmittel", "ar": "مسكّن", "ar_tech": "مسكّن للألم", "en": "painkiller, analgesic", "ex": { "de": "Ich nehme manchmal ein Schmerzmittel gegen Kopfschmerzen.", "ar": "ساعات باخد مسكّن للصداع.", "en": "I sometimes take a painkiller for headaches." }, "ex_fach": { "de": "Bei Bedarf nimmt die Patientin Analgetika ein.", "ar": "المريضة بتاخد مسكنات عند اللزوم." }, "note": "جمع المصطلح {{Analgetika}}، مش {{Analgetikums}}." },
+    { "id": "med-05-v22", "de": "die Wassertablette", "fach": "das Diuretikum", "pos": "n", "g": "f", "pl": "die Wassertabletten", "ar": "حباية مية", "ar_tech": "مدر للبول", "en": "water tablet, diuretic", "ex": { "de": "Wegen der Wassertabletten muss ich oft auf die Toilette.", "ar": "بسبب حباية المية بادخل الحمام كتير.", "en": "Because of the water tablets I often have to go to the toilet." }, "note": "جمع المصطلح {{Diuretika}}." },
+    { "id": "med-05-v23", "de": "der Blutdrucksenker", "fach": "das Antihypertensivum", "pos": "n", "g": "m", "pl": "die Blutdrucksenker", "ar": "دوا الضغط", "ar_tech": "خافض للضغط", "en": "blood pressure tablet, antihypertensive", "ex": { "de": "Ich nehme jeden Morgen einen Blutdrucksenker.", "ar": "باخد دوا الضغط كل يوم الصبح.", "en": "I take a blood pressure tablet every morning." }, "ex_fach": { "de": "Der Blutdruck ist unter zwei Antihypertensiva gut eingestellt.", "ar": "الضغط متظبط كويس على نوعين أدوية ضغط." } },
+    { "id": "med-05-v24", "de": "die Allergie", "pos": "n", "g": "f", "pl": "die Allergien", "ar": "حساسية", "en": "allergy", "ex": { "de": "Haben Sie eine Allergie gegen Medikamente?", "ar": "عندك حساسية من أي دوا؟", "en": "Are you allergic to any medication?" }, "note": "حساسية من حاجة = {{eine Allergie gegen}}، وبالصفة {{allergisch gegen}}: {{Ich bin allergisch gegen Penicillin}}. ماتقولش {{von}} زي «من» في العربي." },
+    { "id": "med-05-v25", "de": "die Unverträglichkeit", "pos": "n", "g": "f", "pl": "die Unverträglichkeiten", "ar": "الجسم مش بيستحمل (حاجة)", "ar_tech": "عدم تحمّل", "en": "intolerance", "ex": { "de": "Ist das eine Allergie oder eine Unverträglichkeit?", "ar": "دي حساسية ولا جسمك بس مش بيستحمله؟", "en": "Is that an allergy or an intolerance?" }, "note": "مش كل مريض بيقول {{Allergie}} عنده حساسية بجد. لو الدوا عمل له لخبطة في المعدة بس، دي {{Unverträglichkeit}}." },
+    { "id": "med-05-v26", "de": "einnehmen", "pos": "v", "forms": "er nimmt ein · nahm ein · hat eingenommen", "ar": "ياخد (دوا)", "en": "to take (medication)", "ex": { "de": "Wie oft nehmen Sie die Tabletten ein?", "ar": "بتاخد الأقراص كام مرة؟", "en": "How often do you take the tablets?" }, "note": "فعل منفصل: {{ein}} بتروح آخر الجملة. في الكلام العادي بيقولوا كمان {{nehmen}} من غير {{ein}}." },
+    { "id": "med-05-v27", "de": "vertragen", "pos": "v", "forms": "er verträgt · vertrug · hat vertragen", "ar": "يستحمل (دوا أو أكل)", "en": "to tolerate", "ex": { "de": "Ich vertrage keine Milch.", "ar": "اللبن بيتعبني.", "en": "Milk doesn't agree with me." } },
+    { "id": "med-05-v28", "de": "operieren", "pos": "v", "forms": "er operiert · operierte · hat operiert", "ar": "يعمل عملية (لحد)", "en": "to operate (on someone)", "ex": { "de": "Dr. Weber operiert heute zwei Patienten.", "ar": "دكتور فيبر حيعمل عمليتين النهارده.", "en": "Dr Weber is operating on two patients today." }, "note": "الجراح {{operiert}}، والمريض {{ist operiert worden}}. ومن غير {{ge-}}: {{hat operiert}}." },
+    { "id": "med-05-v29", "de": "sich äußern", "pos": "v", "forms": "er äußert sich · äußerte sich · hat sich geäußert", "ar": "يبان / يظهر (العرض)", "en": "to manifest itself", "ex": { "de": "Die Allergie äußert sich durch starken Juckreiz.", "ar": "الحساسية بتبان في شكل هرش جامد.", "en": "The allergy shows itself as severe itching." } },
+    { "id": "med-05-v30", "de": "die Vorerkrankung", "pos": "n", "g": "f", "pl": "die Vorerkrankungen", "ar": "أمراض من قبل كده", "ar_tech": "أمراض سابقة", "en": "pre-existing condition", "ex": { "de": "Haben Sie Vorerkrankungen?", "ar": "عندك أي أمراض من قبل كده؟", "en": "Do you have any pre-existing conditions?" }, "note": "المريض والدكتور الاتنين بيقولوا الكلمة دي. في التقرير العنوان بيبقى {{Vorerkrankungen}} أو {{Vorgeschichte}}." },
+    { "id": "med-05-v31", "de": "chronisch", "pos": "adj", "ar": "مزمن", "en": "chronic", "ex": { "de": "Meine Rückenschmerzen sind chronisch.", "ar": "وجع ضهري مزمن.", "en": "My back pain is chronic." } },
+    { "id": "med-05-v32", "de": "regelmäßig", "pos": "adv", "ar": "بانتظام", "en": "regularly", "ex": { "de": "Ich messe regelmäßig meinen Blutdruck.", "ar": "بقيس ضغطي بانتظام.", "en": "I measure my blood pressure regularly." } },
+    { "id": "med-05-v33", "de": "der Medikationsplan", "pos": "n", "g": "m", "pl": "die Medikationspläne", "ar": "ورقة الأدوية", "en": "medication plan, medication list", "ex": { "de": "Bitte bringen Sie Ihren Medikationsplan mit.", "ar": "لو سمحت هات معاك ورقة الأدوية بتاعتك.", "en": "Please bring your medication plan with you." }, "note": "دي الورقة الرسمية اللي فيها كل أدوية المريض. شوف الملاحظة الثقافية تحت." }
+  ],
+  "phrases": [
+    { "id": "med-05-p01", "de": "Ich habe noch ein paar Fragen zu Ihrer Vorgeschichte.", "ar": "عندي كام سؤال كمان عن تاريخك المرضي.", "en": "I have a few more questions about your medical history." },
+    { "id": "med-05-p02", "de": "Leiden Sie an chronischen Erkrankungen?", "ar": "عندك أي أمراض مزمنة؟", "en": "Do you suffer from any chronic illnesses?", "note": "{{leiden an}} + Dativ للأمراض، و {{leiden unter}} للأعراض والحالة: {{unter Verstopfung}}." },
+    { "id": "med-05-p03", "de": "Sind Sie schon einmal operiert worden?", "ar": "عملت أي عمليات قبل كده؟", "en": "Have you ever had an operation?", "alt": ["Sind Sie schon mal operiert worden?", "Wurden Sie schon einmal operiert?"] },
+    { "id": "med-05-p04", "de": "Wann und warum sind Sie operiert worden?", "ar": "العملية كانت إمتى وليه؟", "en": "When and why were you operated on?" },
+    { "id": "med-05-p05", "de": "Gab es dabei Komplikationen?", "ar": "حصلت أي مضاعفات ساعتها؟", "en": "Were there any complications?" },
+    { "id": "med-05-p06", "de": "Waren Sie schon einmal im Krankenhaus?", "ar": "اتحجزت في مستشفى قبل كده؟", "en": "Have you ever been in hospital?", "alt": ["Waren Sie schon mal im Krankenhaus?"] },
+    { "id": "med-05-p07", "de": "Nehmen Sie regelmäßig Medikamente ein?", "ar": "بتاخد أدوية بانتظام؟", "en": "Do you take any medication regularly?" },
+    { "id": "med-05-p08", "de": "Wie heißt das Medikament, und wie oft nehmen Sie es?", "ar": "الدوا اسمه إيه، وبتاخده كام مرة؟", "en": "What is the medication called, and how often do you take it?" },
+    { "id": "med-05-p09", "de": "Haben Sie Ihren Medikationsplan dabei?", "ar": "معاك ورقة الأدوية بتاعتك؟", "en": "Do you have your medication plan with you?" },
+    { "id": "med-05-p10", "de": "Nehmen Sie auch Medikamente ohne Rezept?", "ar": "بتاخد كمان أدوية من غير روشتة؟", "en": "Do you also take any over-the-counter medication?" },
+    { "id": "med-05-p11", "de": "Sind Allergien bekannt?", "ar": "عندك حساسية من أي حاجة؟", "en": "Do you have any known allergies?" },
+    { "id": "med-05-p12", "de": "Wie äußert sich die Allergie?", "ar": "الحساسية بتعمل معاك إيه؟", "en": "How does the allergy show itself?" },
+    { "id": "med-05-p13", "de": "Vertragen Sie alle Medikamente?", "ar": "بتستحمل كل الأدوية عادي؟", "en": "Do you tolerate all medications?" },
+    { "id": "med-05-p14", "de": "Haben Sie einen Allergiepass?", "ar": "معاك كارت الحساسية؟", "en": "Do you have an allergy card?" },
+    { "id": "med-05-p15", "de": "Hatten Sie schon einmal Probleme mit einer Narkose?", "ar": "حصلك أي مشكلة مع البنج قبل كده؟", "en": "Have you ever had problems with an anaesthetic?" },
+    { "id": "med-05-p16", "de": "Seitdem habe ich keine Beschwerden mehr.", "ar": "من ساعتها ماعنديش أي شكوى.", "en": "Since then I have had no more symptoms." },
+    { "id": "med-05-p17", "de": "Das schreibe ich mir kurz auf.", "ar": "حكتب ده عندي بسرعة.", "en": "Let me just write that down." }
+  ],
+  "grammar": [
+    {
+      "id": "med-05-g01",
+      "title": { "de": "Perfekt und „schon einmal“", "ar": "الماضي في أسئلة السوابق: «قبل كده؟»" },
+      "explain": [
+        "لما تسأل عن حاجة حصلت وخلصت (مرض قديم، دخول مستشفى، دوا خده)، الألماني في الكلام بيستخدم Perfekt: {{haben}} أو {{sein}} في المكان التاني، و Partizip في آخر الجملة: {{Haben Sie das Medikament gut vertragen?}}",
+        "استثناء مهم: مع {{haben}} و {{sein}} نفسهم الألمان بيقولوا Präteritum لأنه أقصر: {{Hatten Sie schon einmal einen Herzinfarkt?}} و {{Waren Sie schon einmal im Krankenhaus?}}. دول أكتر سؤالين حتقولهم في السوابق.",
+        "{{schon einmal}} (وفي الكلام {{schon mal}}) = «قبل كده». والإجابة بالنفي {{noch nie}} = «عمري ما…»: {{Nein, ich hatte noch nie einen Schlaganfall.}}",
+        "الأفعال اللي بتخلص بـ {{-ieren}} مابتاخدش {{ge-}}: {{operiert}} مش {{geoperiert}}. والأفعال المنفصلة الـ {{ge}} بتدخل في النص: {{eingenommen}}."
+      ],
+      "table": { "head": ["Infinitiv", "Frage an den Patienten"], "rows": [["haben", "Hatten Sie schon einmal eine Lungenentzündung?"], ["sein", "Waren Sie schon einmal im Krankenhaus?"], ["einnehmen", "Haben Sie die Tabletten heute eingenommen?"], ["vertragen", "Haben Sie das Medikament gut vertragen?"], ["bekommen", "Haben Sie schon einmal eine Narkose bekommen?"]] },
+      "contrast": "الغلط المشهور عند العرب: يحطوا Partizip جنب الفعل المساعد زي العربي: {{Haben Sie genommen das Medikament?}} غلط. Partizip دايماً في الآخر. واللي بيفكر بالإنجليزي بيترجم {{ever}} بـ {{jemals}}؛ صح بس تقيلة ورسمية، في المستشفى قول {{schon einmal}}. وماتسألش بالنفي {{Hatten Sie nie …?}}، اسأل عادي وسيب المريض يرد {{noch nie}}.",
+      "examples": [
+        { "de": "Hatten Sie schon einmal eine Lungenentzündung?", "ar": "جالك التهاب في الرئة قبل كده؟", "en": "Have you ever had pneumonia?" },
+        { "de": "Nein, ich war noch nie im Krankenhaus.", "ar": "لأ، عمري ما اتحجزت في مستشفى.", "en": "No, I have never been in hospital." },
+        { "de": "Haben Sie das Antibiotikum gut vertragen?", "ar": "المضاد الحيوي ماعملكش مشاكل؟", "en": "Did you tolerate the antibiotic well?" }
+      ]
+    },
+    {
+      "id": "med-05-g02",
+      "title": { "de": "operiert worden", "ar": "«اتعملك عملية؟» بـ operiert worden" },
+      "explain": [
+        "{{Sind Sie schon einmal operiert worden?}} معناها «اتعملك عملية قبل كده؟». المريض ماعملش العملية، العملية اتعملت له. عشان كده الألماني بيستخدم Passiv.",
+        "دلوقتي احفظها قطعة واحدة: {{sein}} في المكان التاني و {{operiert worden}} في آخر الجملة: {{Ich bin 2018 am Knie operiert worden.}} الـ Passiv كامل حييجي في وحدة بعدين.",
+        "خد بالك: {{worden}} مش {{geworden}}. {{geworden}} معناها «بقى»: {{Er ist Arzt geworden.}}",
+        "مكان العملية بـ {{an}} + Dativ: {{am Knie}}، {{am Herzen}}، {{am Blinddarm}}، {{an der Galle}}. ولو عايز طريقة أسهل للمريض: {{Man hat mir die Gallenblase entfernt.}}"
+      ],
+      "table": { "head": ["Chirurg (aktiv)", "Patient (passiv)"], "rows": [["Ich habe den Patienten operiert.", "Ich bin operiert worden."], ["Dr. Weber hat sie am Knie operiert.", "Sie ist am Knie operiert worden."], ["Man hat ihm die Gallenblase entfernt.", "Seine Gallenblase ist entfernt worden."]] },
+      "contrast": "المصري بيقول «عملت عملية» كأنه هو اللي عملها. لو ترجمتها حرفياً {{Ich habe eine Operation gemacht}} الجملة حتبان غريبة وممكن تتفهم إنك الجراح. واللي بيفكر بالإنجليزي بيسأل {{Haben Sie operiert?}} وده معناه «إنت عملت عملية لحد؟». المريض {{ist operiert worden}}، والجراح {{hat operiert}}.",
+      "examples": [
+        { "de": "Sind Sie schon einmal operiert worden?", "ar": "عملت أي عمليات قبل كده؟", "en": "Have you ever had an operation?" },
+        { "de": "Ich bin als Kind am Blinddarm operiert worden.", "ar": "اتعملي عملية الزايدة وأنا صغير.", "en": "I had my appendix out as a child." },
+        { "de": "Meine Frau ist vor drei Jahren am Herzen operiert worden.", "ar": "مراتي عملت عملية في القلب من تلات سنين.", "en": "My wife had heart surgery three years ago." }
+      ]
+    },
+    {
+      "id": "med-05-g03",
+      "title": { "de": "Zeitangaben: vor, im Jahr, als Kind, seitdem", "ar": "إمتى حصل؟ vor و als Kind و seitdem" },
+      "explain": [
+        "{{vor}} + Dativ = «من … فاتوا» لحاجة حصلت وخلصت: {{vor fünf Jahren}}، {{vor einem Monat}}. قارنها بـ {{seit}} من وحدة الألم: {{seit}} لحاجة لسه مستمرة لحد دلوقتي.",
+        "السنة: قول الرقم لوحده {{2019}} أو {{im Jahr 2019}}. والسن: {{als Kind}} (وأنا صغير)، {{mit 30 Jahren}} (وأنا عندي 30 سنة).",
+        "{{seitdem}} = «من ساعتها»، بتربط حدث قديم بحاجة لسه مستمرة: {{Vor zwei Jahren hatte ich einen Schlaganfall. Seitdem nehme ich Blutverdünner.}}",
+        "لو بدأت الجملة بتعبير الوقت، الفعل ييجي على طول بعده (المكان التاني) وبعدين الفاعل: {{Vor fünf Jahren hatte ich …}}، مش {{Vor fünf Jahren ich hatte …}}."
+      ],
+      "table": { "head": ["Ausdruck", "Beispiel"], "rows": [["vor + Dativ", "vor fünf Jahren, vor einem Monat"], ["Jahreszahl", "2019 / im Jahr 2019"], ["als + Nomen", "als Kind, als Jugendlicher"], ["mit + Alter", "mit 30 Jahren"], ["seitdem", "Seitdem nehme ich Tabletten."]] },
+      "contrast": "المصري بيقول «من خمس سنين» للاتنين: «جالي من خمس سنين» و«عندي ضغط من خمس سنين». الألماني بيفرّق: حصل وخلص = {{vor fünf Jahren}}، لسه مستمر = {{seit fünf Jahren}}. واللي بيفكر بالإنجليزي بيقول {{in 2019}}، ودي غلطة مشهورة جداً في الألماني؛ قول {{2019}} أو {{im Jahr 2019}}.",
+      "examples": [
+        { "de": "Ich hatte vor fünf Jahren eine Lungenentzündung.", "ar": "جالي التهاب في الرئة من خمس سنين.", "en": "I had pneumonia five years ago." },
+        { "de": "Im Jahr 2019 hatte ich einen Herzinfarkt. Seitdem nehme ich Blutverdünner.", "ar": "سنة 2019 جالي جلطة في القلب. ومن ساعتها باخد دوا سيولة.", "en": "In 2019 I had a heart attack. Since then I have been taking blood thinners." },
+        { "de": "Als Kind hatte ich oft Krampfanfälle.", "ar": "وأنا صغير كان بيجيلي تشنجات كتير.", "en": "As a child I often had seizures." }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "med-05-d01", "type": "cloze", "g": "med-05-g01", "de": "Hatten Sie schon ___ einen Herzinfarkt?", "answer": ["einmal", "mal"], "options": ["einmal", "noch", "seit"], "ar": "جالك جلطة في القلب قبل كده؟", "why": "{{schon einmal}} = «قبل كده»." },
+    { "id": "med-05-d02", "type": "cloze", "g": "med-05-g01", "de": "Haben Sie das Medikament gut ___?", "answer": ["vertragen"], "options": ["vertragen", "verträgt", "vertrugen"], "ar": "استحملت الدوا كويس؟", "why": "Partizip بتاع {{vertragen}} زي المصدر بالظبط، من غير {{ge-}}: {{hat vertragen}}." },
+    { "id": "med-05-d03", "type": "order", "g": "med-05-g01", "tokens": ["Waren", "Sie", "schon", "einmal", "im", "Krankenhaus?"], "ar": "اتحجزت في مستشفى قبل كده؟", "why": "مع {{sein}} بنستخدم Präteritum: {{Waren Sie …?}}" },
+    { "id": "med-05-d04", "type": "translate", "g": "med-05-g01", "ar": "جالك صفرا قبل كده؟ (للمريض)", "answer": ["Hatten Sie schon einmal Gelbsucht?", "Hatten Sie schon mal Gelbsucht?", "Haben Sie schon einmal Gelbsucht gehabt?", "Haben Sie schon mal Gelbsucht gehabt?"], "why": "{{Hatten Sie schon einmal …?}} ومع المريض {{Gelbsucht}} مش {{Ikterus}}." },
+    { "id": "med-05-d05", "type": "choice", "g": "med-05-g01", "q": { "ar": "المريض عايز يقول «لأ، عمري ما حصلي كده». يقول إيه؟" }, "options": ["Nein, noch nie.", "Nein, nicht einmal.", "Nein, schon nie."], "answer": 0, "why": "{{noch nie}} = عمري ما. {{nicht einmal}} معناها «ولا حتى»." },
+    { "id": "med-05-d06", "type": "choice", "g": "med-05-g02", "q": { "ar": "عايز تسأل المريض لو اتعملّه عمليات قبل كده. تقول إيه؟" }, "options": ["Sind Sie schon einmal operiert worden?", "Haben Sie schon einmal operiert?", "Haben Sie schon einmal eine Operation gemacht?"], "answer": 0, "why": "المريض {{ist operiert worden}}. {{Haben Sie operiert?}} سؤال للجراح." },
+    { "id": "med-05-d07", "type": "cloze", "g": "med-05-g02", "de": "Ich bin 2018 am Knie operiert ___.", "answer": ["worden"], "options": ["worden", "geworden", "gewesen"], "ar": "اتعملي عملية في الركبة سنة 2018.", "why": "في الـ Passiv {{worden}} من غير {{ge-}}." },
+    { "id": "med-05-d08", "type": "cloze", "g": "med-05-g02", "de": "Meine Mutter ___ vor zwei Jahren an der Galle operiert worden.", "answer": ["ist"], "options": ["ist", "hat", "wird"], "ar": "أمي عملت عملية مرارة من سنتين.", "why": "{{operiert worden}} دايماً مع {{sein}}: {{ist … operiert worden}}." },
+    { "id": "med-05-d09", "type": "order", "g": "med-05-g02", "tokens": ["Ich", "bin", "noch", "nie", "operiert", "worden."], "ar": "عمري ما عملت عملية.", "why": "{{bin}} في المكان التاني و {{operiert worden}} في الآخر." },
+    { "id": "med-05-d10", "type": "cloze", "g": "med-05-g03", "de": "Ich hatte ___ fünf Jahren einen Herzinfarkt.", "answer": ["vor"], "options": ["vor", "seit", "in"], "ar": "جالي جلطة في القلب من خمس سنين.", "why": "الجلطة حصلت وخلصت، يبقى {{vor}} مش {{seit}}." },
+    { "id": "med-05-d11", "type": "choice", "g": "med-05-g03", "q": { "ar": "أنهي جملة صح؟" }, "options": ["Ich hatte im Jahr 2019 eine Lungenentzündung.", "Ich hatte in 2019 eine Lungenentzündung.", "Ich hatte seit 2019 eine Lungenentzündung."], "answer": 0, "why": "{{in 2019}} إنجليزي. في الألماني {{2019}} أو {{im Jahr 2019}}." },
+    { "id": "med-05-d12", "type": "order", "g": "med-05-g03", "tokens": ["Vor", "drei", "Jahren", "hatte", "ich", "einen", "Schlaganfall."], "ar": "من تلات سنين جالي جلطة في المخ.", "why": "بعد تعبير الوقت الفعل على طول: {{Vor drei Jahren hatte ich}}." },
+    { "id": "med-05-d13", "type": "translate", "g": "med-05-g03", "ar": "من ساعتها باخد دوا للضغط.", "answer": ["Seitdem nehme ich einen Blutdrucksenker.", "Seitdem nehme ich einen Blutdrucksenker ein.", "Seitdem nehme ich Blutdrucksenker.", "Seitdem nehme ich Blutdrucksenker ein.", "Seitdem nehme ich ein Medikament gegen Bluthochdruck.", "Seitdem nehme ich Tabletten gegen Bluthochdruck.", "Seitdem nehme ich Medikamente gegen Bluthochdruck."], "why": "{{Seitdem}} في الأول وبعده الفعل على طول: {{Seitdem nehme ich …}}." },
+    { "id": "med-05-d14", "type": "choice", "q": { "ar": "المريض قال إن عنده {{Zucker}}. تكتب إيه في التقرير؟" }, "options": ["Diabetes mellitus", "arterielle Hypertonie", "Hyperthyreose"], "answer": 0, "why": "{{Zucker}} أو {{Zuckerkrankheit}} عند المريض = {{Diabetes mellitus}} في التقرير." },
+    { "id": "med-05-d15", "type": "cloze", "de": "Im Arztbrief heißen Wassertabletten ___.", "answer": ["Diuretika"], "options": ["Diuretika", "Analgetika", "Antihypertensiva"], "ar": "في التقرير حباية المية اسمها مدرات البول.", "why": "{{Wassertablette}} = {{Diuretikum}}، والجمع {{Diuretika}}." },
+    { "id": "med-05-d16", "type": "order", "tokens": ["Nehmen", "Sie", "regelmäßig", "Medikamente", "ein?"], "alt": [["Nehmen", "Sie", "Medikamente", "regelmäßig", "ein?"]], "ar": "بتاخد أدوية بانتظام؟", "why": "{{einnehmen}} فعل منفصل: {{ein}} بتروح آخر الجملة." }
+  ],
+  "dialogue": {
+    "title": { "de": "Auf Station: Vorerkrankungen, Medikamente, Allergien", "ar": "على القسم: الأمراض القديمة والأدوية والحساسية" },
+    "voices": { "A": "f", "P": "m" },
+    "lines": [
+      { "s": "A", "de": "Herr Becker, ich habe noch ein paar Fragen zu Ihrer Vorgeschichte. Leiden Sie an chronischen Erkrankungen?", "ar": "يا أستاذ بيكر، عندي كام سؤال كمان عن تاريخك المرضي. عندك أي أمراض مزمنة؟" },
+      { "s": "P", "de": "Ja, ich habe Bluthochdruck und Zucker.", "ar": "أيوه، عندي ضغط وسكر." },
+      { "s": "A", "de": "Hatten Sie schon einmal einen Herzinfarkt oder einen Schlaganfall?", "ar": "جالك جلطة في القلب أو في المخ قبل كده؟" },
+      { "s": "P", "de": "Nein, zum Glück noch nie.", "ar": "لأ، الحمد لله عمري ما جالي." },
+      { "s": "A", "de": "Sind Sie schon einmal operiert worden?", "ar": "عملت أي عمليات قبل كده؟" },
+      { "s": "P", "de": "Ja, als Kind am Blinddarm. Und vor fünf Jahren hat man mir die Gallenblase entfernt.", "ar": "أيوه، الزايدة وأنا صغير. ومن خمس سنين شالولي المرارة." },
+      { "s": "A", "de": "Gab es dabei Komplikationen?", "ar": "حصلت أي مضاعفات ساعتها؟" },
+      { "s": "P", "de": "Nein, es ist alles gut verlaufen.", "ar": "لأ، كله عدّى على خير." },
+      { "s": "A", "de": "Nehmen Sie regelmäßig Medikamente ein?", "ar": "بتاخد أدوية بانتظام؟" },
+      { "s": "P", "de": "Ja, einen Blutdrucksenker und Tabletten gegen den Zucker.", "ar": "أيوه، دوا للضغط وأقراص للسكر." },
+      { "s": "A", "de": "Wissen Sie, wie die Medikamente heißen? Haben Sie vielleicht Ihren Medikationsplan dabei?", "ar": "فاكر الأدوية اسمها إيه؟ يمكن معاك ورقة الأدوية بتاعتك؟" },
+      { "s": "P", "de": "Ja, hier ist er. Manchmal nehme ich auch Schmerzmittel ohne Rezept.", "ar": "أيوه، اتفضلي. وساعات باخد مسكنات من غير روشتة." },
+      { "s": "A", "de": "Danke, das ist wichtig. Sind Allergien bekannt?", "ar": "شكراً، دي حاجة مهمة. عندك حساسية من أي حاجة؟" },
+      { "s": "P", "de": "Ja, gegen Penicillin.", "ar": "أيوه، من البنسلين." },
+      { "s": "A", "de": "Wie äußert sich die Allergie?", "ar": "الحساسية بتعمل معاك إيه؟" },
+      { "s": "P", "de": "Ich bekomme einen Ausschlag am ganzen Körper, und es juckt stark.", "ar": "بيطلعلي طفح في جسمي كله، وبيبقى في هرش جامد." },
+      { "s": "A", "de": "Gut, das schreibe ich mir auf. Vertragen Sie sonst alle Medikamente?", "ar": "تمام، حكتب ده عندي. وباقي الأدوية بتستحملها عادي؟" },
+      { "s": "P", "de": "Ja, sonst vertrage ich alles gut.", "ar": "أيوه، غير كده كله تمام معايا." }
+    ]
+  },
+  "culture": [
+    "في التقرير الألماني الحدث القديم بيتكتب بـ {{Z. n.}} يعني {{Zustand nach}}: {{Z. n. Appendektomie}}، {{Z. n. Myokardinfarkt 2020}}. حتشوفها في كل {{Arztbrief}}، واستخدمها في الامتحان لما تكتب أو تعرض الحالة.",
+    "أي مريض في ألمانيا بياخد تلات أدوية أو أكتر بشكل دايم من حقه ياخد {{Medikationsplan}} من دكتوره. اطلبه دايماً، واسأل كمان على الأدوية اللي من غير روشتة والأعشاب، ومع الستات اسأل على حبوب منع الحمل ({{die Pille}})؛ كتير منهم مش بيعتبروها دوا.",
+    "لما المريض يقول «عندي حساسية»، اسأل على طول {{Wie äußert sich die Allergie?}} واكتب نوع الرد: {{Allergie: Penicillin (Exanthem)}}. الممتحن بيستنى منك تفرّق بين الحساسية الحقيقية والـ {{Unverträglichkeit}}، واسأل كمان لو معاه {{Allergiepass}}."
+  ]
+}

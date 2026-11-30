@@ -254,7 +254,7 @@ function order(step, ctx) {
       clear(bank).append(...pool.map((p, k) => h('button', { class: 'tok', type: 'button', onclick: () => { if (done) return; picked.push(pool.splice(k, 1)[0]); draw() } }, p.w)))
       checkBtn.disabled = pool.length > 0
     }
-    const sentence = arr => arr.join(' ').replace(/\s+([.,!?;:])/g, '$1')
+    const sentence = x => (Array.isArray(x) ? x.join(' ') : String(x)).replace(/\s+([.,!?;:])/g, '$1').trim()
     const checkBtn = primary(T.check, () => {
       if (done) return
       done = true

@@ -1,0 +1,168 @@
+{
+  "id": "med-02",
+  "track": "medical",
+  "level": "MED",
+  "title": { "de": "Körper und Organe", "ar": "الجسم والأعضاء", "en": "Body and organs" },
+  "goals": [
+    { "ar": "تعرف الاسم الألماني العادي لكل عضو مهم، وتربطه بالمصطلح اللاتيني اللي إنت عارفه." },
+    { "ar": "تفكّ الكلمات المركّبة زي {{Bauchspeicheldrüse}} وتعرف الـ {{Artikel}} بتاعها من آخر جزء." },
+    { "ar": "تحدد مكان الوجع للمريض بكلام بسيط ({{im rechten Oberbauch}}) وللزميل بالمصطلحات ({{kranial}}، {{dorsal}})." },
+    { "ar": "تستخدم صفات الأعضاء زي {{kardial}} و{{renal}} في التقرير، وتقولها للمريض بالألماني العادي." }
+  ],
+  "vocab": [
+    { "id": "med-02-v01", "de": "das Gehirn", "pos": "n", "g": "n", "pl": "die Gehirne", "ar": "المخ", "ar_tech": "الدماغ", "en": "brain", "ex": { "de": "Das Gehirn ist zum Glück nicht verletzt.", "ar": "المخ الحمد لله سليم، مافيهوش إصابة.", "en": "Luckily the brain is not injured." } },
+    { "id": "med-02-v02", "de": "die Lunge", "pos": "n", "g": "f", "pl": "die Lungen", "ar": "الرئة", "en": "lung", "ex": { "de": "Ich höre jetzt Ihre Lunge ab.", "ar": "حسمع صدرك دلوقتي.", "en": "I'm going to listen to your lungs now." }, "note": "الألمان بيقولوا {{die Lunge}} مفرد حتى لو قصدهم الرئتين الاتنين." },
+    { "id": "med-02-v03", "de": "die Leber", "pos": "n", "g": "f", "pl": "die Lebern", "ar": "الكبد", "en": "liver", "ex": { "de": "Die Leber liegt rechts unter den Rippen.", "ar": "الكبد تحت الضلوع على اليمين.", "en": "The liver lies on the right under the ribs." } },
+    { "id": "med-02-v04", "de": "der Magen", "pos": "n", "g": "m", "pl": "die Mägen", "ar": "المعدة", "en": "stomach", "ex": { "de": "Mein Magen tut weh.", "ar": "معدتي بتوجعني.", "en": "My stomach hurts." }, "note": "المريض الألماني ساعات بيقول {{Magen}} وهو قصده البطن كلها من فوق، زي ما إحنا بنقول «معدتي». اسأله يشاور على المكان." },
+    { "id": "med-02-v05", "de": "der Darm", "pos": "n", "g": "m", "pl": "die Därme", "ar": "المصران", "ar_tech": "الأمعاء", "en": "bowel, intestine", "ex": { "de": "Haben Sie Probleme mit dem Darm?", "ar": "عندك مشاكل في المصران؟", "en": "Do you have problems with your bowels?" } },
+    { "id": "med-02-v06", "de": "der Dünndarm", "pos": "n", "g": "m", "pl": "die Dünndärme", "ar": "المصران الرفيع", "ar_tech": "الأمعاء الدقيقة", "en": "small intestine", "ex": { "de": "Der Dünndarm liegt in der Mitte des Bauches.", "ar": "المصران الرفيع في نص البطن.", "en": "The small intestine lies in the middle of the abdomen." }, "note": "{{dünn}} = رفيع + {{Darm}} = مصران." },
+    { "id": "med-02-v07", "de": "der Dickdarm", "fach": "das Kolon", "pos": "n", "g": "m", "pl": "die Dickdärme", "ar": "المصران الغليظ / القولون", "ar_tech": "القولون", "en": "large intestine, colon", "ex": { "de": "Wir untersuchen Ihren Dickdarm mit einer Kamera.", "ar": "حنكشف على القولون بكاميرا.", "en": "We will examine your large intestine with a camera." } },
+    { "id": "med-02-v08", "de": "der Blinddarm", "pos": "n", "g": "m", "pl": "die Blinddärme", "ar": "الزايدة", "ar_tech": "الزائدة الدودية", "en": "appendix (lay term)", "ex": { "de": "Ich habe keinen Blinddarm mehr.", "ar": "أنا شايل الزايدة.", "en": "I don't have my appendix any more." }, "note": "تشريحياً {{Blinddarm}} هو الأعور، بس المريض لما يقول {{Blinddarm}} قصده الزايدة. الدكاترة بيقولوا {{Appendix}}." },
+    { "id": "med-02-v09", "de": "die Niere", "pos": "n", "g": "f", "pl": "die Nieren", "ar": "الكلية", "en": "kidney", "ex": { "de": "Haben Sie Probleme mit den Nieren?", "ar": "عندك مشاكل في الكلى؟", "en": "Do you have kidney problems?" } },
+    { "id": "med-02-v10", "de": "die Harnblase", "pos": "n", "g": "f", "pl": "die Harnblasen", "ar": "المثانة", "en": "urinary bladder", "ex": { "de": "Ihre Harnblase ist ganz voll.", "ar": "المثانة عندك مليانة خالص.", "en": "Your bladder is completely full." }, "note": "المريض غالباً بيقول {{die Blase}} بس." },
+    { "id": "med-02-v11", "de": "die Gallenblase", "pos": "n", "g": "f", "pl": "die Gallenblasen", "ar": "المرارة", "en": "gallbladder", "ex": { "de": "In der Gallenblase sind Steine.", "ar": "في حصوة في المرارة.", "en": "There are stones in the gallbladder." }, "note": "المريض كتير بيقول {{die Galle}} وهو قصده المرارة." },
+    { "id": "med-02-v12", "de": "die Bauchspeicheldrüse", "fach": "das Pankreas", "pos": "n", "g": "f", "pl": "die Bauchspeicheldrüsen", "ar": "البنكرياس", "ar_tech": "البنكرياس", "en": "pancreas", "ex": { "de": "Die Bauchspeicheldrüse liegt hinter dem Magen.", "ar": "البنكرياس ورا المعدة.", "en": "The pancreas lies behind the stomach." }, "ex_fach": { "de": "Das Pankreas ist sonografisch unauffällig.", "ar": "البنكرياس سليم في السونار." }, "note": "خد بالك: {{die Bauchspeicheldrüse}} بس {{das Pankreas}}." },
+    { "id": "med-02-v13", "de": "die Milz", "pos": "n", "g": "f", "pl": "die Milzen", "ar": "الطحال", "en": "spleen", "ex": { "de": "Die Milz liegt links oben im Bauch.", "ar": "الطحال فوق على الشمال في البطن.", "en": "The spleen lies in the upper left of the abdomen." } },
+    { "id": "med-02-v14", "de": "die Schilddrüse", "pos": "n", "g": "f", "pl": "die Schilddrüsen", "ar": "الغدة الدرقية", "en": "thyroid gland", "ex": { "de": "Ich nehme Tabletten für die Schilddrüse.", "ar": "باخد حبوب للغدة.", "en": "I take tablets for my thyroid." }, "note": "{{Schild}} = درع + {{Drüse}} = غدة، نفس فكرة «الدرقية»." },
+    { "id": "med-02-v15", "de": "die Speiseröhre", "fach": "der Ösophagus", "pos": "n", "g": "f", "pl": "die Speiseröhren", "ar": "المريء", "ar_tech": "المريء", "en": "oesophagus", "ex": { "de": "Das Essen bleibt in der Speiseröhre stecken.", "ar": "الأكل بيقف في المريء.", "en": "The food gets stuck in the oesophagus." }, "ex_fach": { "de": "Der Ösophagus ist endoskopisch unauffällig.", "ar": "المريء سليم في المنظار." } },
+    { "id": "med-02-v16", "de": "die Luftröhre", "fach": "die Trachea", "pos": "n", "g": "f", "pl": "die Luftröhren", "ar": "القصبة الهوائية", "ar_tech": "القصبة الهوائية", "en": "windpipe, trachea", "ex": { "de": "Der Schlauch kommt in die Luftröhre.", "ar": "الخرطوم بيدخل في القصبة الهوائية.", "en": "The tube goes into the windpipe." }, "ex_fach": { "de": "Die Trachea ist mittelständig.", "ar": "القصبة الهوائية في مكانها في النص." } },
+    { "id": "med-02-v17", "de": "die Gebärmutter", "fach": "der Uterus", "pos": "n", "g": "f", "pl": "die Gebärmütter", "ar": "الرحم", "ar_tech": "الرحم", "en": "womb, uterus", "ex": { "de": "Ihre Gebärmutter ist ganz normal.", "ar": "الرحم عندك طبيعي خالص.", "en": "Your womb is completely normal." }, "ex_fach": { "de": "Der Uterus ist normal groß.", "ar": "الرحم حجمه طبيعي." } },
+    { "id": "med-02-v18", "de": "der Eierstock", "fach": "das Ovar", "pos": "n", "g": "m", "pl": "die Eierstöcke", "ar": "المبيض", "ar_tech": "المبيض", "en": "ovary", "ex": { "de": "Am rechten Eierstock ist eine kleine Zyste.", "ar": "في كيس صغير على المبيض اليمين.", "en": "There is a small cyst on the right ovary." }, "note": "جمع {{das Ovar}} هو {{die Ovarien}}." },
+    { "id": "med-02-v19", "de": "die Wirbelsäule", "pos": "n", "g": "f", "pl": "die Wirbelsäulen", "ar": "العمود الفقري / الضهر", "ar_tech": "العمود الفقري", "en": "spine", "ex": { "de": "Ich habe Probleme mit der Wirbelsäule.", "ar": "عندي مشاكل في العمود الفقري.", "en": "I have problems with my spine." } },
+    { "id": "med-02-v20", "de": "die Rippe", "pos": "n", "g": "f", "pl": "die Rippen", "ar": "ضلع", "en": "rib", "ex": { "de": "Ich glaube, eine Rippe ist gebrochen.", "ar": "شكلي كسرت ضلع.", "en": "I think a rib is broken." } },
+    { "id": "med-02-v21", "de": "das Schlüsselbein", "fach": "die Klavikula", "pos": "n", "g": "n", "pl": "die Schlüsselbeine", "ar": "عضمة الترقوة", "ar_tech": "الترقوة", "en": "collarbone, clavicle", "ex": { "de": "Das Schlüsselbein ist gebrochen.", "ar": "عضمة الترقوة مكسورة.", "en": "The collarbone is broken." }, "ex_fach": { "de": "Es besteht eine Fraktur der linken Klavikula.", "ar": "في كسر في الترقوة الشمال." } },
+    { "id": "med-02-v22", "de": "der Oberschenkelknochen", "fach": "das Femur", "pos": "n", "g": "m", "pl": "die Oberschenkelknochen", "ar": "عضمة الفخذ", "ar_tech": "عظمة الفخذ", "en": "thighbone, femur", "ex": { "de": "Der Oberschenkelknochen ist der längste Knochen im Körper.", "ar": "عضمة الفخذ أطول عضمة في الجسم.", "en": "The thighbone is the longest bone in the body." } },
+    { "id": "med-02-v23", "de": "das Schienbein", "fach": "die Tibia", "pos": "n", "g": "n", "pl": "die Schienbeine", "ar": "قصبة الرجل", "ar_tech": "عظمة القصبة", "en": "shinbone, tibia", "ex": { "de": "Ich habe mir das Schienbein gestoßen.", "ar": "خبطت قصبة رجلي.", "en": "I banged my shin." } },
+    { "id": "med-02-v24", "de": "der Knochen", "pos": "n", "g": "m", "pl": "die Knochen", "ar": "عضمة", "ar_tech": "عظم", "en": "bone", "ex": { "de": "Der Knochen ist nicht gebrochen.", "ar": "العضمة مش مكسورة.", "en": "The bone is not broken." } },
+    { "id": "med-02-v25", "de": "das Gelenk", "pos": "n", "g": "n", "pl": "die Gelenke", "ar": "مفصل", "en": "joint", "ex": { "de": "Welches Gelenk tut weh?", "ar": "أنهي مفصل بيوجعك؟", "en": "Which joint hurts?" } },
+    { "id": "med-02-v26", "de": "die Haut", "pos": "n", "g": "f", "pl": "die Häute", "ar": "الجلد", "en": "skin", "ex": { "de": "Die Haut ist sehr trocken.", "ar": "الجلد ناشف أوي.", "en": "The skin is very dry." } },
+    { "id": "med-02-v27", "de": "die Schlagader", "fach": "die Arterie", "pos": "n", "g": "f", "pl": "die Schlagadern", "ar": "شريان", "ar_tech": "شريان", "en": "artery", "ex": { "de": "Die große Schlagader kommt direkt aus dem Herzen.", "ar": "الشريان الكبير طالع من القلب على طول.", "en": "The main artery comes straight out of the heart." }, "note": "{{schlagen}} = يدق، فهي «العِرق اللي بيدق». المريض بيقول {{Hauptschlagader}} للأورطى." },
+    { "id": "med-02-v28", "de": "der Brustkorb", "fach": "der Thorax", "pos": "n", "g": "m", "pl": "die Brustkörbe", "ar": "القفص الصدري", "ar_tech": "القفص الصدري", "en": "chest, rib cage, thorax", "ex": { "de": "Haben Sie Schmerzen im Brustkorb?", "ar": "عندك وجع في صدرك؟", "en": "Do you have pain in your chest?" } },
+    { "id": "med-02-v29", "de": "das Zwerchfell", "fach": "das Diaphragma", "pos": "n", "g": "n", "pl": "die Zwerchfelle", "ar": "الحجاب الحاجز", "ar_tech": "الحجاب الحاجز", "en": "diaphragm", "ex": { "de": "Das Zwerchfell ist ein wichtiger Muskel für die Atmung.", "ar": "الحجاب الحاجز عضلة مهمة للنفس.", "en": "The diaphragm is an important muscle for breathing." }, "ex_fach": { "de": "Das Diaphragma steht rechts höher als links.", "ar": "الحجاب الحاجز على اليمين أعلى من الشمال." } },
+    { "id": "med-02-v30", "de": "das Bauchfell", "fach": "das Peritoneum", "pos": "n", "g": "n", "pl": "die Bauchfelle", "ar": "غشا البطن / البريتون", "ar_tech": "الغشاء البريتوني", "en": "peritoneum", "ex": { "de": "Das Bauchfell ist eine dünne Haut im Bauch.", "ar": "البريتون ده غشا رفيع جوه البطن.", "en": "The peritoneum is a thin membrane in the abdomen." } },
+    { "id": "med-02-v31", "de": "das Rippenfell", "fach": "die Pleura", "pos": "n", "g": "n", "pl": "die Rippenfelle", "ar": "غشا الرئة", "ar_tech": "الغشاء البلوري", "en": "pleura", "ex": { "de": "Das Rippenfell liegt innen an den Rippen.", "ar": "غشا الرئة لازق في الضلوع من جوه.", "en": "The pleura lies on the inside of the ribs." }, "ex_fach": { "de": "Es zeigt sich ein Pleuraerguss rechts.", "ar": "في ميّة على الرئة اليمين." } },
+    { "id": "med-02-v32", "de": "der Herzbeutel", "fach": "das Perikard", "pos": "n", "g": "m", "pl": "die Herzbeutel", "ar": "غشا القلب", "ar_tech": "التامور", "en": "pericardium", "ex": { "de": "Der Herzbeutel liegt um das Herz herum.", "ar": "غشا القلب ملفوف حوالين القلب.", "en": "The pericardium surrounds the heart." }, "ex_fach": { "de": "Im Perikard ist kein Erguss.", "ar": "مافيش ميّة حوالين القلب." } },
+    { "id": "med-02-v33", "de": "das Brustbein", "fach": "das Sternum", "pos": "n", "g": "n", "pl": "die Brustbeine", "ar": "عضمة الصدر", "ar_tech": "عظمة القص", "en": "breastbone, sternum", "ex": { "de": "Das Brustbein ist in der Mitte des Brustkorbs.", "ar": "عضمة الصدر في نص القفص الصدري.", "en": "The breastbone is in the middle of the chest." } },
+    { "id": "med-02-v34", "de": "der Oberbauch", "pos": "n", "g": "m", "pl": "die Oberbäuche", "ar": "فوق في البطن", "ar_tech": "أعلى البطن", "en": "upper abdomen", "ex": { "de": "Die Schmerzen sind im Oberbauch.", "ar": "الوجع فوق في البطن.", "en": "The pain is in the upper abdomen." }, "note": "والعكس {{der Unterbauch}} = تحت في البطن." }
+  ],
+  "phrases": [
+    { "id": "med-02-p01", "de": "Wo genau tut es weh?", "ar": "بيوجعك فين بالظبط؟", "en": "Where exactly does it hurt?" },
+    { "id": "med-02-p02", "de": "Zeigen Sie bitte mit dem Finger, wo es wehtut.", "ar": "شاورلي بصباعك على المكان اللي بيوجعك.", "en": "Please point with your finger to where it hurts.", "alt": ["Zeigen Sie bitte mit dem Finger, wo es weh tut."] },
+    { "id": "med-02-p03", "de": "Ist das eher in der Mitte oder an der Seite?", "ar": "ده أقرب للنص ولا للجنب؟", "en": "Is that more in the middle or at the side?" },
+    { "id": "med-02-p04", "de": "Tut es weh, wenn ich hier drücke?", "ar": "بيوجعك لما أدوس هنا؟", "en": "Does it hurt when I press here?" },
+    { "id": "med-02-p05", "de": "Die Schmerzen sind im rechten Oberbauch.", "ar": "الوجع فوق في البطن على اليمين.", "en": "The pain is in the right upper abdomen." },
+    { "id": "med-02-p06", "de": "Die Schmerzen sind im linken Unterbauch.", "ar": "الوجع تحت في البطن على الشمال.", "en": "The pain is in the left lower abdomen." },
+    { "id": "med-02-p07", "de": "Ich habe Schmerzen hinter dem Brustbein.", "ar": "عندي وجع ورا عضمة الصدر.", "en": "I have pain behind the breastbone." },
+    { "id": "med-02-p08", "de": "Die Patientin klagt über retrosternale Schmerzen.", "ar": "المريضة بتشتكي من ألم ورا عظمة القص. (للزميل)", "en": "The patient complains of retrosternal pain.", "note": "{{retrosternal}} = {{hinter dem Brustbein}}. الأولى للزميل والتانية للمريض." },
+    { "id": "med-02-p09", "de": "Es besteht ein Druckschmerz im rechten Unterbauch.", "ar": "في ألم مع الضغط تحت في البطن على اليمين. (للزميل)", "en": "There is tenderness in the right lower abdomen." },
+    { "id": "med-02-p10", "de": "Kardiopulmonal unauffällig.", "ar": "القلب والرئة سليمين في الكشف. (في التقرير)", "en": "Heart and lungs unremarkable.", "note": "جملة ثابتة في عرض الحالة والتقرير، من غير فعل." },
+    { "id": "med-02-p11", "de": "Haben Sie noch Ihren Blinddarm?", "ar": "الزايدة لسه عندك؟", "en": "Do you still have your appendix?", "alt": ["Haben Sie Ihren Blinddarm noch?"] },
+    { "id": "med-02-p12", "de": "Die Leber liegt hier, rechts unter den Rippen.", "ar": "الكبد هنا، تحت الضلوع على اليمين.", "en": "The liver is here, on the right under the ribs." },
+    { "id": "med-02-p13", "de": "Die Nieren liegen hinten, links und rechts neben der Wirbelsäule.", "ar": "الكلى ورا، على يمين وشمال العمود الفقري.", "en": "The kidneys lie at the back, to the left and right of the spine." },
+    { "id": "med-02-p14", "de": "Das Herz liegt hinter dem Brustbein, etwas nach links.", "ar": "القلب ورا عضمة الصدر، مايل شوية للشمال.", "en": "The heart lies behind the breastbone, slightly to the left." },
+    { "id": "med-02-p15", "de": "Ich erkläre Ihnen das mit einfachen Worten.", "ar": "حشرحلك ده بكلام بسيط.", "en": "I'll explain that to you in simple words." },
+    { "id": "med-02-p16", "de": "Das ist ein Problem mit der Gallenblase.", "ar": "دي مشكلة في المرارة.", "en": "This is a problem with the gallbladder." }
+  ],
+  "grammar": [
+    {
+      "id": "med-02-g01",
+      "title": { "de": "Komposita entschlüsseln", "ar": "فكّ أسماء الأعضاء المركّبة" },
+      "explain": [
+        "إنت اتعلمت إن الكلمة المركّبة بتتقري من الآخر: آخر جزء هو الأساس، وهو اللي بيحدد الـ {{Artikel}}.",
+        "أغلب أسماء الأعضاء في الألماني كلمات مركّبة بتوصف العضو: {{Bauch}} (بطن) + {{Speichel}} (ريق) + {{Drüse}} (غدة) = {{die Bauchspeicheldrüse}}، يعني «غدة الريق اللي في البطن» وهي البنكرياس.",
+        "فكّ الكلمة لأجزاء وحتفهم أسماء كتير من غير حفظ: {{Speise}} (أكل) + {{Röhre}} (ماسورة) = المريء، {{Luft}} (هوا) + {{Röhre}} = القصبة الهوائية، {{Galle}} + {{Blase}} (كيس) = المرارة.",
+        "خد بالك: {{Bein}} هنا معناها القديم «عضمة» مش «رجل»: {{Schlüsselbein}}، {{Schienbein}}، {{Brustbein}}. و{{Fell}} هنا معناها «غشا»: {{Zwerchfell}}، {{Bauchfell}}، {{Rippenfell}}.",
+        "ساعات بييجي حرف زيادة بين الجزئين، زي {{-n-}} في {{Rippenfell}} و{{Gallenblase}}. ده مالوش معنى، بس بيسهّل النطق."
+      ],
+      "table": { "head": ["Kompositum", "Teile"], "rows": [["die Bauchspeicheldrüse", "der Bauch + der Speichel + die Drüse"], ["die Speiseröhre", "die Speise + die Röhre"], ["die Gallenblase", "die Galle + die Blase"], ["das Schlüsselbein", "der Schlüssel + das Bein"], ["das Rippenfell", "die Rippe + das Fell"], ["der Herzbeutel", "das Herz + der Beutel"]] },
+      "contrast": "في العربي بنبتدي بالأساس: «غدة» وبعدين «درقية». الألماني بالعكس: الأساس في الآخر، {{Schild}} + {{Drüse}}. فالـ {{Artikel}} بييجي من آخر جزء: {{der Bauch}} بس {{die Bauchspeicheldrüse}}، و{{die Rippe}} بس {{das Rippenfell}}. الغلط المشهور إنك تاخد {{Artikel}} أول كلمة.",
+      "examples": [
+        { "de": "Die Bauchspeicheldrüse liegt hinter dem Magen.", "ar": "البنكرياس ورا المعدة.", "en": "The pancreas lies behind the stomach." },
+        { "de": "Das Schlüsselbein ist ein Knochen.", "ar": "الترقوة دي عضمة.", "en": "The collarbone is a bone." },
+        { "de": "Die Speiseröhre führt zum Magen.", "ar": "المريء بيوصّل للمعدة.", "en": "The oesophagus leads to the stomach." }
+      ]
+    },
+    {
+      "id": "med-02-g02",
+      "title": { "de": "Wo ist das? Lage für Patienten und Kollegen", "ar": "المكان: كلام المريض وكلام الدكتور" },
+      "explain": [
+        "مع المريض استخدم كلمات المكان البسيطة: {{oben}} فوق، {{unten}} تحت، {{vorne}} قدّام، {{hinten}} ورا، {{rechts}} يمين، {{links}} شمال، {{in der Mitte}} في النص.",
+        "للبطن في كلمتين جاهزين: {{der Oberbauch}} و{{der Unterbauch}}. ومعاهم {{im rechten}} أو {{im linken}}: {{im rechten Oberbauch}}، {{im linken Unterbauch}}. احفظها قالب: {{im}} + صفة آخرها {{-en}} + المكان.",
+        "جنب الأعضاء والعضم بنستخدم حروف جر مع Dativ: {{hinter dem Brustbein}}، {{unter den Rippen}}، {{neben der Wirbelsäule}}.",
+        "مع الزميل وفي التقرير بنستخدم المصطلحات: {{kranial}} ناحية الراس، {{kaudal}} ناحية الرجلين، {{ventral}} قدّام، {{dorsal}} ورا، {{medial}} ناحية النص، {{lateral}} ناحية الجنب. ومعاها بنقول كمان {{kaudal der Leber}} يعني تحت الكبد.",
+        "اليمين والشمال دايماً من ناحية المريض، مش من ناحيتك وإنت واقف قصاده."
+      ],
+      "table": { "head": ["Patient", "Arzt"], "rows": [["oben", "kranial"], ["unten", "kaudal"], ["vorne", "ventral"], ["hinten", "dorsal"], ["zur Mitte hin", "medial"], ["zur Seite hin", "lateral"]] },
+      "contrast": "اللي بيفكر بالإنجليزي بيقول {{right upper quadrant}} وبيدوّر على ترجمة حرفية. الألماني بيقول {{im rechten Oberbauch}}: الصفة قبل الاسم، و{{Ober}} لازقة في {{Bauch}}. وإحنا في المصري بنقول «البطن من فوق على اليمين»، فبنميل نقول {{im Bauch oben rechts}}؛ ده مفهوم مع المريض، بس مع الزميل الصيغة الثابتة {{im rechten Oberbauch}}. وغلط مشهور تاني: {{in rechts Oberbauch}} من غير {{im}} ومن غير {{-en}}.",
+      "examples": [
+        { "de": "Die Schmerzen sind im rechten Oberbauch.", "ar": "الوجع فوق في البطن على اليمين.", "en": "The pain is in the right upper abdomen." },
+        { "de": "Die Milz liegt links oben im Bauch.", "ar": "الطحال فوق على الشمال في البطن. (للمريض)", "en": "The spleen lies in the upper left of the abdomen. (to the patient)" },
+        { "de": "Die Gallenblase liegt kaudal der Leber.", "ar": "المرارة تحت الكبد. (للزميل)", "en": "The gallbladder lies caudal to the liver. (to a colleague)" }
+      ]
+    },
+    {
+      "id": "med-02-g03",
+      "title": { "de": "Organadjektive im Bericht", "ar": "صفات الأعضاء في التقرير" },
+      "explain": [
+        "في التقرير وبين الدكاترة بنوصف المشكلة بصفة جاية من الاسم اللاتيني للعضو: {{kardial}} (القلب)، {{pulmonal}} (الرئة)، {{hepatisch}} (الكبد)، {{renal}} (الكلى)، {{gastrointestinal}} (المعدة والمصارين).",
+        "بعد {{ist}} أو {{sind}} الصفة من غير نهاية: {{Die Ursache ist kardial}}. قبل الاسم لازم نهاية: {{eine kardiale Ursache}}، {{gastrointestinale Beschwerden}}.",
+        "مع المريض ماتستخدمش الصفات دي خالص. قول {{vom Herzen}}، {{von der Lunge}}، {{von der Leber}}، {{von den Nieren}}: {{Das kommt wahrscheinlich vom Herzen}}.",
+        "{{vom}} = {{von dem}}. وخد بالك إن {{das Herz}} في Dativ بيبقى {{dem Herzen}}، مش {{dem Herz}}.",
+        "جملة بتتقال كتير في عرض الحالة: {{Kardiopulmonal unauffällig}}، يعني القلب والرئة سليمين في الكشف."
+      ],
+      "table": { "head": ["Organ", "Arzt", "Patient"], "rows": [["das Herz", "kardial", "vom Herzen"], ["die Lunge", "pulmonal", "von der Lunge"], ["die Leber", "hepatisch", "von der Leber"], ["die Niere", "renal", "von den Nieren"], ["Magen und Darm", "gastrointestinal", "von Magen und Darm"]] },
+      "contrast": "اللي بيفكر بالإنجليزي بيقول {{cardiac}} و{{pulmonary}} و{{hepatic}}. في الألماني النهاية غالباً {{-al}} أو {{-isch}}: {{kardial}}، {{pulmonal}}، {{hepatisch}}، وبتتكتب بـ {{k}} مش {{c}}. وماتقولش الكلام ده للمريض: المريض الألماني مش بيفهم {{renal}} ولا {{hepatisch}}، زي ما المريض المصري مش بيفهم «{{hepatic}}».",
+      "examples": [
+        { "de": "Die Ursache ist wahrscheinlich kardial.", "ar": "السبب غالباً من القلب. (للزميل)", "en": "The cause is probably cardiac. (to a colleague)" },
+        { "de": "Das kommt wahrscheinlich vom Herzen.", "ar": "ده غالباً من القلب. (للمريض)", "en": "That probably comes from the heart. (to the patient)" },
+        { "de": "Der Patient hat gastrointestinale Beschwerden.", "ar": "المريض عنده أعراض في الجهاز الهضمي. (للزميل)", "en": "The patient has gastrointestinal symptoms. (to a colleague)" }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "med-02-d01", "type": "choice", "g": "med-02-g01", "q": { "ar": "في كلمة {{Bauchspeicheldrüse}}، أنهي جزء بيحدد الـ {{Artikel}}؟" }, "options": ["die Drüse", "der Bauch", "der Speichel"], "answer": 0, "why": "آخر جزء هو الأساس: {{die Drüse}}، فالكلمة كلها {{die}}." },
+    { "id": "med-02-d02", "type": "cloze", "g": "med-02-g01", "de": "___ Rippenfell liegt innen an den Rippen.", "answer": ["Das"], "options": ["Das", "Die", "Der"], "ar": "غشا الرئة لازق في الضلوع من جوه.", "why": "{{das Fell}} في الآخر، فبتبقى {{das Rippenfell}} مع إن {{die Rippe}}." },
+    { "id": "med-02-d03", "type": "cloze", "g": "med-02-g01", "de": "___ Schlüsselbein ist gebrochen.", "answer": ["Das"], "options": ["Das", "Der", "Die"], "ar": "عضمة الترقوة مكسورة.", "why": "{{das Bein}} في الآخر، مع إن {{der Schlüssel}}." },
+    { "id": "med-02-d04", "type": "choice", "g": "med-02-g01", "q": { "ar": "{{Bein}} في {{Schienbein}} و{{Brustbein}} معناها إيه؟" }, "options": ["Knochen", "Muskel", "Gelenk"], "answer": 0, "why": "{{Bein}} هنا معناها القديم: عضمة." },
+    { "id": "med-02-d05", "type": "choice", "g": "med-02-g02", "q": { "ar": "في التقرير، «ناحية الراس» بتتكتب إزاي؟" }, "options": ["kranial", "kaudal", "dorsal"], "answer": 0, "why": "{{kranial}} ناحية الراس، {{kaudal}} ناحية الرجلين." },
+    { "id": "med-02-d06", "type": "cloze", "g": "med-02-g02", "de": "Die Nieren liegen ___, neben der Wirbelsäule.", "answer": ["hinten"], "options": ["hinten", "vorne", "oben"], "ar": "الكلى ورا، جنب العمود الفقري.", "why": "«ورا» للمريض = {{hinten}}، وللزميل {{dorsal}}." },
+    { "id": "med-02-d07", "type": "order", "g": "med-02-g02", "tokens": ["Die", "Schmerzen", "sind", "im", "rechten", "Oberbauch."], "ar": "الوجع فوق في البطن على اليمين.", "why": "قالب ثابت: {{im}} + {{rechten}} + {{Oberbauch}}." },
+    { "id": "med-02-d08", "type": "translate", "g": "med-02-g02", "ar": "عندي وجع ورا عضمة الصدر.", "answer": ["Ich habe Schmerzen hinter dem Brustbein.", "Ich habe hinter dem Brustbein Schmerzen."], "why": "بعد {{hinter}} ييجي Dativ: {{hinter dem Brustbein}}." },
+    { "id": "med-02-d09", "type": "cloze", "g": "med-02-g02", "de": "Die Schmerzen sind im ___ Unterbauch.", "answer": ["linken"], "options": ["linken", "links", "linke"], "ar": "الوجع تحت في البطن على الشمال.", "why": "بعد {{im}} الصفة بتاخد {{-en}}: {{im linken Unterbauch}}." },
+    { "id": "med-02-d10", "type": "choice", "g": "med-02-g03", "q": { "ar": "في التقرير: «السبب من الكلى». أنهي صفة؟" }, "options": ["renal", "hepatisch", "kardial"], "answer": 0, "why": "{{renal}} = الكلى، {{hepatisch}} = الكبد، {{kardial}} = القلب." },
+    { "id": "med-02-d11", "type": "cloze", "g": "med-02-g03", "de": "Der Patient hat ___ Beschwerden.", "answer": ["gastrointestinale"], "options": ["gastrointestinale", "gastrointestinal", "gastrointestinalen"], "ar": "المريض عنده أعراض في الجهاز الهضمي.", "why": "قبل الاسم الصفة لازم ليها نهاية، ومن غير {{Artikel}} في الجمع بتبقى {{-e}}." },
+    { "id": "med-02-d12", "type": "choice", "g": "med-02-g03", "q": { "ar": "المريض بيسألك الكحة دي جاية منين. تقوله إيه؟" }, "options": ["Das kommt wahrscheinlich von der Lunge.", "Das ist wahrscheinlich pulmonal.", "Die Ursache ist pulmonal."], "answer": 0, "why": "مع المريض {{von der Lunge}}، و{{pulmonal}} للزميل بس." },
+    { "id": "med-02-d13", "type": "translate", "g": "med-02-g03", "ar": "السبب غالباً من الكبد. (للزميل)", "answer": ["Die Ursache ist wahrscheinlich hepatisch.", "Die Ursache ist vermutlich hepatisch.", "Wahrscheinlich ist die Ursache hepatisch.", "Vermutlich ist die Ursache hepatisch.", "Die Ursache ist am ehesten hepatisch."], "why": "بعد {{ist}} الصفة من غير نهاية: {{hepatisch}}." },
+    { "id": "med-02-d14", "type": "cloze", "de": "Die Speiseröhre heißt in der Fachsprache ___.", "answer": ["Ösophagus"], "options": ["Ösophagus", "Trachea", "Perikard"], "ar": "المريء اسمه في لغة الدكاترة {{Ösophagus}}.", "why": "{{Trachea}} = القصبة الهوائية، {{Perikard}} = غشا القلب." },
+    { "id": "med-02-d15", "type": "choice", "q": { "ar": "المريض بيشاور تحت في البطن على اليمين. تقول للاستشاري ({{Oberarzt}}) إيه؟" }, "options": ["Schmerzen im rechten Unterbauch", "Schmerzen im linken Oberbauch", "Schmerzen hinter dem Brustbein"], "answer": 0, "why": "تحت = {{Unter-}}، يمين = {{rechten}}." },
+    { "id": "med-02-d16", "type": "translate", "ar": "الزايدة لسه عندك؟", "answer": ["Haben Sie noch Ihren Blinddarm?", "Haben Sie Ihren Blinddarm noch?"], "why": "المريض بيقول {{Blinddarm}} للزايدة، و{{der Blinddarm}} في Akkusativ: {{Ihren}}." }
+  ],
+  "dialogue": {
+    "title": { "de": "In der Notaufnahme: Schmerzen im rechten Unterbauch", "ar": "في الطوارئ: وجع تحت في البطن على اليمين" },
+    "voices": { "A": "m", "P": "m", "O": "f" },
+    "lines": [
+      { "s": "A", "de": "Guten Tag, Herr Wagner. Mein Name ist Hassan, ich bin Assistenzarzt in der Notaufnahme.", "ar": "نهارك سعيد يا أستاذ فاجنر. أنا اسمي حسن، أنا طبيب مقيم في الطوارئ." },
+      { "s": "P", "de": "Guten Tag. Ich habe starke Bauchschmerzen.", "ar": "نهارك سعيد. عندي وجع جامد في بطني." },
+      { "s": "A", "de": "Wo genau tut es weh? Zeigen Sie bitte mit dem Finger, wo es wehtut.", "ar": "بيوجعك فين بالظبط؟ شاورلي بصباعك على المكان اللي بيوجعك." },
+      { "s": "P", "de": "Jetzt hier, rechts unten. Am Anfang war es in der Mitte, am Nabel.", "ar": "دلوقتي هنا، تحت على اليمين. في الأول كان في النص، عند السرة." },
+      { "s": "A", "de": "Also zuerst in der Mitte und jetzt im rechten Unterbauch?", "ar": "يعني الأول كان في النص ودلوقتي تحت في البطن على اليمين؟" },
+      { "s": "P", "de": "Ja, genau.", "ar": "أيوه، بالظبط." },
+      { "s": "A", "de": "Ich taste jetzt Ihren Bauch ab. Tut es weh, wenn ich hier drücke?", "ar": "حكشف على بطنك دلوقتي. بيوجعك لما أدوس هنا؟" },
+      { "s": "P", "de": "Au! Ja, da tut es sehr weh. Ist das der Blinddarm?", "ar": "آه! أيوه، هنا بيوجع أوي. هي دي الزايدة؟" },
+      { "s": "A", "de": "Das ist möglich. Haben Sie noch Ihren Blinddarm?", "ar": "ممكن. الزايدة لسه عندك؟" },
+      { "s": "P", "de": "Ja, ich hatte noch nie eine Operation.", "ar": "أيوه، عمري ما عملت عملية." },
+      { "s": "A", "de": "Gut. Ich spreche jetzt mit meiner Oberärztin. Ich erkläre Ihnen danach alles mit einfachen Worten.", "ar": "تمام. حتكلم مع الاستشارية دلوقتي، وبعدين حشرحلك كل حاجة بكلام بسيط." },
+      { "s": "A", "de": "Frau Doktor Krüger, ich habe einen neuen Patienten mit Schmerzen im rechten Unterbauch.", "ar": "دكتورة كروجر، عندي مريض جديد عنده ألم تحت في البطن على اليمين." },
+      { "s": "O", "de": "Wo haben die Schmerzen angefangen?", "ar": "الألم بدأ فين؟" },
+      { "s": "A", "de": "Initial periumbilikal, jetzt im rechten Unterbauch.", "ar": "في الأول حوالين السرة، ودلوقتي تحت على اليمين." },
+      { "s": "O", "de": "Gibt es einen Druckschmerz?", "ar": "في ألم مع الضغط؟" },
+      { "s": "A", "de": "Ja, deutlicher Druckschmerz im rechten Unterbauch. Kardiopulmonal unauffällig.", "ar": "أيوه، ألم واضح مع الضغط تحت على اليمين. القلب والرئة سليمين." },
+      { "s": "O", "de": "Gut, dann machen wir zuerst eine Sonografie des Abdomens.", "ar": "تمام، يبقى نعمل سونار على البطن الأول." }
+    ]
+  },
+  "culture": [
+    "في امتحان الـ FSP لازم تتكلم باللغتين في نفس الحالة: مع المريض {{Bauchspeicheldrüse}} و{{Speiseröhre}}، ومع الممتحن اللي بيلعب دور الزميل {{Pankreas}} و{{Ösophagus}}. اللي بيقول للمريض مصطلحات لاتيني بيخسر درجات في التواصل.",
+    "المصطلح اللاتيني في الألماني بياخد {{Artikel}} حسب آخره غالباً: {{-us}} مذكر ({{der Uterus}}، {{der Ösophagus}})، {{-um}} محايد ({{das Peritoneum}})، و{{-ma}} اليوناني محايد برضه ({{das Diaphragma}})، أما {{-a}} العادية فمؤنث ({{die Trachea}}، {{die Pleura}}). وبيتكتب بـ {{k}} و{{z}} بدل {{c}}: {{Klavikula}}، {{Kolon}}، {{kardial}}.",
+    "المريض الألماني كتير بيستخدم كلمات قصيرة: {{die Galle}} للمرارة، {{die Blase}} للمثانة، {{der Magen}} لأي وجع فوق في البطن. ماتفترضش إنه يقصد العضو بالظبط؛ خليه يشاور على المكان."
+  ]
+}

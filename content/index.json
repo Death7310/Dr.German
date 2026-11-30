@@ -46,100 +46,221 @@
      "id": "a1-02",
      "title": {
       "de": "Zahlen, Alter, Beruf",
-      "ar": "الأرقام والسن والشغل"
+      "ar": "الأرقام والسن والشغل",
+      "en": "Numbers, age, occupation"
      },
      "focus": "تصريف الفعل في المضارع، {{haben}}، أسئلة آه/لأ",
-     "ready": false
+     "ready": true,
+     "file": "a1/a1-02.json",
+     "parts": 10,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 35,
+      "phrases": 16,
+      "grammar": 3,
+      "drills": 18
+     },
+     "audio": "f572485a1f"
     },
     {
      "id": "a1-03",
      "title": {
       "de": "Meine Familie",
-      "ar": "عيلتي"
+      "ar": "عيلتي",
+      "en": "My family"
      },
      "focus": "{{der/die/das}}، {{ein/eine/kein}}، {{mein/dein}}، الجمع",
-     "ready": false
+     "ready": true,
+     "file": "a1/a1-03.json",
+     "parts": 9,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 33,
+      "phrases": 17,
+      "grammar": 3,
+      "drills": 18
+     },
+     "audio": "bcc5a07ee6"
     },
     {
      "id": "a1-04",
      "title": {
       "de": "Essen und Trinken",
-      "ar": "الأكل والشرب"
+      "ar": "الأكل والشرب",
+      "en": "Food and drink"
      },
      "focus": "المفعول به (Akkusativ)، {{möchten}}، النفي بـ {{nicht}} و {{kein}}",
-     "ready": false
+     "ready": true,
+     "file": "a1/a1-04.json",
+     "parts": 10,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 35,
+      "phrases": 17,
+      "grammar": 3,
+      "drills": 18
+     },
+     "audio": "c30f05593f"
     },
     {
      "id": "a1-05",
      "title": {
       "de": "Uhrzeit und Tagesablauf",
-      "ar": "الساعة واليوم العادي"
+      "ar": "الساعة واليوم العادي",
+      "en": "Clock time and daily routine"
      },
      "focus": "الأفعال المنفصلة، {{um/am}}، الفعل في المكان التاني",
-     "ready": false
+     "ready": true,
+     "file": "a1/a1-05.json",
+     "parts": 10,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 35,
+      "phrases": 17,
+      "grammar": 3,
+      "drills": 18
+     },
+     "audio": "695fcd195b"
     },
     {
      "id": "a1-06",
      "title": {
       "de": "Wohnen",
-      "ar": "السكن والبيت"
+      "ar": "السكن والبيت",
+      "en": "Home and housing"
      },
      "focus": "{{es gibt}}، الصفات، {{wo?}} مع {{in/auf}}",
-     "ready": false
+     "ready": true,
+     "file": "a1/a1-06.json",
+     "parts": 9,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 34,
+      "phrases": 15,
+      "grammar": 3,
+      "drills": 18
+     },
+     "audio": "793f86016c"
     },
     {
      "id": "a1-07",
      "title": {
       "de": "Einkaufen",
-      "ar": "الشرا والأسعار"
+      "ar": "الشرا والأسعار",
+      "en": "Shopping and prices"
      },
      "focus": "الأمر بصيغة {{Sie}}، ضمائر المفعول ({{ihn/sie/es}})، {{welch-}}",
-     "ready": false
+     "ready": true,
+     "file": "a1/a1-07.json",
+     "parts": 10,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 35,
+      "phrases": 17,
+      "grammar": 3,
+      "drills": 18
+     },
+     "audio": "f91b10d410"
     },
     {
      "id": "a1-08",
      "title": {
       "de": "In der Stadt unterwegs",
-      "ar": "في المدينة والمواصلات"
+      "ar": "في المدينة والمواصلات",
+      "en": "Getting around town"
      },
      "focus": "Dativ بعد {{mit/zu/bei/nach}}، وصف الطريق",
-     "ready": false
+     "ready": true,
+     "file": "a1/a1-08.json",
+     "parts": 10,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 35,
+      "phrases": 16,
+      "grammar": 3,
+      "drills": 18
+     },
+     "audio": "9b3970346a"
     },
     {
      "id": "a1-09",
      "title": {
       "de": "Freizeit und Verabredungen",
-      "ar": "وقت الفراغ والمواعيد"
+      "ar": "وقت الفراغ والمواعيد",
+      "en": "Free time and making plans"
      },
      "focus": "{{können/wollen/müssen}} وقوس الجملة",
-     "ready": false
+     "ready": true,
+     "file": "a1/a1-09.json",
+     "parts": 9,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 34,
+      "phrases": 16,
+      "grammar": 3,
+      "drills": 18
+     },
+     "audio": "2a67c0a55d"
     },
     {
      "id": "a1-10",
      "title": {
       "de": "Körper und Gesundheit",
-      "ar": "الجسم والصحة"
+      "ar": "الجسم والصحة",
+      "en": "Body and health"
      },
      "focus": "{{sollen/dürfen}}، الأمر بصيغة {{du}}، {{sein/ihr}}",
-     "ready": false
+     "ready": true,
+     "file": "a1/a1-10.json",
+     "parts": 10,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 35,
+      "phrases": 17,
+      "grammar": 3,
+      "drills": 18
+     },
+     "audio": "808a779eb1"
     },
     {
      "id": "a1-11",
      "title": {
       "de": "Was hast du gestern gemacht?",
-      "ar": "عملت إيه إمبارح؟"
+      "ar": "عملت إيه إمبارح؟",
+      "en": "What did you do yesterday?"
      },
      "focus": "الماضي Perfekt مع {{haben}} و {{sein}}، {{war/hatte}}",
-     "ready": false
+     "ready": true,
+     "file": "a1/a1-11.json",
+     "parts": 9,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 34,
+      "phrases": 16,
+      "grammar": 3,
+      "drills": 18
+     },
+     "audio": "a4f96e37b7"
     },
     {
      "id": "a1-12",
      "title": {
       "de": "Termine, Formulare, Reisen",
-      "ar": "مواعيد واستمارات وسفر"
+      "ar": "مواعيد واستمارات وسفر",
+      "en": "Appointments, forms, travel"
      },
      "focus": "{{seit/vor/ab}}، {{mir/dir/Ihnen}}، مراجعة لامتحان A1",
-     "ready": false
+     "ready": true,
+     "file": "a1/a1-12.json",
+     "parts": 9,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 33,
+      "phrases": 17,
+      "grammar": 3,
+      "drills": 18
+     },
+     "audio": "0d8dfb4a54"
     }
    ]
   },
@@ -689,19 +810,41 @@
      "id": "med-01",
      "title": {
       "de": "Im Krankenhaus: Menschen und Stationen",
-      "ar": "في المستشفى: الناس والأقسام"
+      "ar": "في المستشفى: الناس والأقسام",
+      "en": "In the hospital: people and wards"
      },
      "focus": "الوظايف والأقسام واليوم على القسم",
-     "ready": false
+     "ready": true,
+     "file": "med/med-01.json",
+     "parts": 10,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 34,
+      "phrases": 17,
+      "grammar": 3,
+      "drills": 16
+     },
+     "audio": "442a2eac7f"
     },
     {
      "id": "med-02",
      "title": {
       "de": "Körper und Organe",
-      "ar": "الجسم والأعضاء"
+      "ar": "الجسم والأعضاء",
+      "en": "Body and organs"
      },
      "focus": "الاسم الألماني العادي مقابل اللاتيني",
-     "ready": false
+     "ready": true,
+     "file": "med/med-02.json",
+     "parts": 9,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 34,
+      "phrases": 16,
+      "grammar": 3,
+      "drills": 16
+     },
+     "audio": "6a5c8f6d0e"
     },
     {
      "id": "med-03",
@@ -727,28 +870,61 @@
      "id": "med-04",
      "title": {
       "de": "Anamnese II: Vegetative Anamnese",
-      "ar": "التاريخ المرضي ٢: الوظايف الحيوية"
+      "ar": "التاريخ المرضي ٢: الوظايف الحيوية",
+      "en": "History taking II: vegetative history"
      },
      "focus": "الشهية، الوزن، النوم، الإخراج",
-     "ready": false
+     "ready": true,
+     "file": "med/med-04.json",
+     "parts": 10,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 33,
+      "phrases": 18,
+      "grammar": 3,
+      "drills": 16
+     },
+     "audio": "059eb86969"
     },
     {
      "id": "med-05",
      "title": {
       "de": "Anamnese III: Vorgeschichte, Medikamente, Allergien",
-      "ar": "التاريخ المرضي ٣: السوابق والأدوية والحساسية"
+      "ar": "التاريخ المرضي ٣: السوابق والأدوية والحساسية",
+      "en": "History taking III: past history, medication, allergies"
      },
      "focus": "Perfekt في أسئلة السوابق",
-     "ready": false
+     "ready": true,
+     "file": "med/med-05.json",
+     "parts": 9,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 33,
+      "phrases": 17,
+      "grammar": 3,
+      "drills": 16
+     },
+     "audio": "bcffffc87c"
     },
     {
      "id": "med-06",
      "title": {
       "de": "Anamnese IV: Noxen, Familie, Soziales",
-      "ar": "التاريخ المرضي ٤: العادات والعيلة والحياة الاجتماعية"
+      "ar": "التاريخ المرضي ٤: العادات والعيلة والحياة الاجتماعية",
+      "en": "History taking IV: habits, family and social history"
      },
      "focus": "أسئلة حساسة بأدب",
-     "ready": false
+     "ready": true,
+     "file": "med/med-06.json",
+     "parts": 10,
+     "hasWrap": true,
+     "counts": {
+      "vocab": 34,
+      "phrases": 18,
+      "grammar": 3,
+      "drills": 16
+     },
+     "audio": "23b7528a13"
     },
     {
      "id": "med-07",

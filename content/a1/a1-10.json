@@ -1,0 +1,195 @@
+{
+  "id": "a1-10",
+  "track": "general",
+  "level": "A1",
+  "title": { "de": "Körper und Gesundheit", "ar": "الجسم والصحة", "en": "Body and health" },
+  "goals": [
+    { "ar": "تسمّي أعضاء الجسم الأساسية وتقول إيه اللي بيوجعك." },
+    { "ar": "تحجز ميعاد في العيادة وتوصف أعراض بسيطة زي السخونية والكحة." },
+    { "ar": "تفهم كلام الدكتور بـ {{sollen}} و {{dürfen}} وتفرّق بين «ممنوع» و«مش لازم»." },
+    { "ar": "تدي نصيحة أو أمر لحد بتقوله {{du}}." }
+  ],
+  "vocab": [
+    { "id": "a1-10-v01", "de": "der Kopf", "pos": "n", "g": "m", "pl": "die Köpfe", "ar": "راس", "en": "head", "ex": { "de": "Mein Kopf tut weh.", "ar": "راسي بتوجعني.", "en": "My head hurts." } },
+    { "id": "a1-10-v02", "de": "das Auge", "pos": "n", "g": "n", "pl": "die Augen", "ar": "عين", "en": "eye", "ex": { "de": "Meine Augen sind rot.", "ar": "عينيّا حمرا.", "en": "My eyes are red." } },
+    { "id": "a1-10-v03", "de": "das Ohr", "pos": "n", "g": "n", "pl": "die Ohren", "ar": "ودن", "en": "ear", "ex": { "de": "Das Kind hat Ohrenschmerzen.", "ar": "الطفل ودنه بتوجعه.", "en": "The child has earache." }, "note": "خد بالك: {{Ohrenschmerzen}} بـ {{n}} في النص." },
+    { "id": "a1-10-v04", "de": "die Nase", "pos": "n", "g": "f", "pl": "die Nasen", "ar": "مناخير", "en": "nose", "ex": { "de": "Meine Nase läuft.", "ar": "مناخيري بترشّح.", "en": "My nose is running." } },
+    { "id": "a1-10-v05", "de": "der Mund", "pos": "n", "g": "m", "pl": "die Münder", "ar": "بُق", "en": "mouth", "ex": { "de": "Öffnen Sie bitte den Mund.", "ar": "افتح بقك لو سمحت.", "en": "Please open your mouth." }, "note": "الدكتور الألماني بيقول {{den Mund}} مش {{Ihren Mund}}." },
+    { "id": "a1-10-v06", "de": "der Zahn", "pos": "n", "g": "m", "pl": "die Zähne", "ar": "سنّة", "en": "tooth", "ex": { "de": "Mein Zahn tut sehr weh.", "ar": "سنّتي بتوجعني أوي.", "en": "My tooth hurts a lot." } },
+    { "id": "a1-10-v07", "de": "der Hals", "pos": "n", "g": "m", "pl": "die Hälse", "ar": "زور / رقبة", "en": "throat / neck", "ex": { "de": "Das Kind hat Halsschmerzen.", "ar": "الطفل زوره بيوجعه.", "en": "The child has a sore throat." }, "note": "{{Hals}} بيقصد الزور والرقبة الاتنين." },
+    { "id": "a1-10-v08", "de": "der Rücken", "pos": "n", "g": "m", "pl": "die Rücken", "ar": "ضهر", "en": "back", "ex": { "de": "Er hat oft Rückenschmerzen.", "ar": "هو ضهره بيوجعه كتير.", "en": "He often has back pain." } },
+    { "id": "a1-10-v09", "de": "der Bauch", "pos": "n", "g": "m", "pl": "die Bäuche", "ar": "بطن", "en": "belly / abdomen", "ex": { "de": "Sein Bauch tut weh.", "ar": "بطنه بتوجعه.", "en": "His belly hurts." }, "note": "في المصري البطن مؤنثة، في الألماني {{der Bauch}} مذكر." },
+    { "id": "a1-10-v10", "de": "der Arm", "pos": "n", "g": "m", "pl": "die Arme", "ar": "دراع", "en": "arm", "ex": { "de": "Ihr Arm tut weh.", "ar": "دراعها بيوجعها.", "en": "Her arm hurts." } },
+    { "id": "a1-10-v11", "de": "die Hand", "pos": "n", "g": "f", "pl": "die Hände", "ar": "إيد", "en": "hand", "ex": { "de": "Waschen Sie bitte die Hände.", "ar": "اغسل إيدك لو سمحت.", "en": "Please wash your hands." } },
+    { "id": "a1-10-v12", "de": "der Finger", "pos": "n", "g": "m", "pl": "die Finger", "ar": "صباع", "en": "finger", "ex": { "de": "Mein Finger ist rot.", "ar": "صباعي أحمر.", "en": "My finger is red." } },
+    { "id": "a1-10-v13", "de": "das Bein", "pos": "n", "g": "n", "pl": "die Beine", "ar": "رجل (من الورك للكعب)", "en": "leg", "ex": { "de": "Sein Bein tut weh.", "ar": "رجله بتوجعه.", "en": "His leg hurts." }, "note": "في المصري «رجل» للاتنين. {{Bein}} = الرجل كلها، {{Fuß}} = القدم بس." },
+    { "id": "a1-10-v14", "de": "der Fuß", "pos": "n", "g": "m", "pl": "die Füße", "ar": "قدم / رجل (من تحت)", "en": "foot", "ex": { "de": "Meine Füße tun weh.", "ar": "رجليّا بيوجعوني.", "en": "My feet hurt." } },
+    { "id": "a1-10-v15", "de": "das Herz", "pos": "n", "g": "n", "pl": "die Herzen", "ar": "قلب", "en": "heart", "ex": { "de": "Das Herz ist gesund.", "ar": "القلب سليم.", "en": "The heart is healthy." } },
+    { "id": "a1-10-v16", "de": "krank", "pos": "adj", "ar": "عيّان", "en": "ill / sick", "ex": { "de": "Ich bin heute krank.", "ar": "أنا عيّان النهارده.", "en": "I am ill today." } },
+    { "id": "a1-10-v17", "de": "gesund", "pos": "adj", "ar": "سليم / صحي", "en": "healthy", "ex": { "de": "Obst ist gesund.", "ar": "الفاكهة صحية.", "en": "Fruit is healthy." } },
+    { "id": "a1-10-v18", "de": "wehtun", "pos": "v", "forms": "es tut weh, sie tun weh", "ar": "يوجع", "en": "to hurt", "ex": { "de": "Tut das weh?", "ar": "ده بيوجعك؟", "en": "Does that hurt?" }, "note": "فعل منفصل: {{tut}} في المكان التاني و {{weh}} في الآخر." },
+    { "id": "a1-10-v19", "de": "das Fieber", "pos": "n", "g": "n", "pl": "-", "ar": "سخونية", "en": "fever", "ex": { "de": "Er hat Fieber und Husten.", "ar": "هو عنده سخونية وكحة.", "en": "He has a fever and a cough." }, "note": "من غير {{ein}}: {{Ich habe Fieber}}." },
+    { "id": "a1-10-v20", "de": "der Husten", "pos": "n", "g": "m", "pl": "-", "ar": "كحة", "en": "cough", "ex": { "de": "Haben Sie auch Husten?", "ar": "حضرتك عندك كحة كمان؟", "en": "Do you have a cough too?" } },
+    { "id": "a1-10-v21", "de": "der Schnupfen", "pos": "n", "g": "m", "pl": "-", "ar": "رشح", "en": "runny nose / head cold", "ex": { "de": "Mein Sohn hat Schnupfen.", "ar": "ابني عنده رشح.", "en": "My son has a runny nose." } },
+    { "id": "a1-10-v22", "de": "die Erkältung", "pos": "n", "g": "f", "pl": "die Erkältungen", "ar": "برد", "en": "cold", "ex": { "de": "Ich habe eine Erkältung.", "ar": "أنا واخد برد.", "en": "I have a cold." }, "note": "نفس المعنى: {{Ich bin erkältet}}." },
+    { "id": "a1-10-v23", "de": "die Grippe", "pos": "n", "g": "f", "pl": "-", "ar": "إنفلونزا", "en": "flu", "ex": { "de": "Sie hat Grippe.", "ar": "هي عندها إنفلونزا.", "en": "She has the flu." }, "note": "{{Grippe}} أتقل من {{Erkältung}}: سخونية عالية وتكسير في الجسم." },
+    { "id": "a1-10-v24", "de": "die Tablette", "pos": "n", "g": "f", "pl": "die Tabletten", "ar": "قرص / برشامة", "en": "tablet / pill", "ex": { "de": "Nehmen Sie eine Tablette am Morgen.", "ar": "خد قرص الصبح.", "en": "Take one tablet in the morning." } },
+    { "id": "a1-10-v25", "de": "das Medikament", "pos": "n", "g": "n", "pl": "die Medikamente", "ar": "دوا", "en": "medicine / drug", "ex": { "de": "Nehmen Sie Medikamente?", "ar": "حضرتك بتاخد أدوية؟", "en": "Do you take any medication?" } },
+    { "id": "a1-10-v26", "de": "das Rezept", "pos": "n", "g": "n", "pl": "die Rezepte", "ar": "روشتة", "en": "prescription", "ex": { "de": "Hier ist Ihr Rezept.", "ar": "اتفضل الروشتة بتاعة حضرتك.", "en": "Here is your prescription." }, "note": "{{Rezept}} كمان معناها وصفة أكل. و {{receipt}} الإنجليزي (إيصال) حاجة تانية خالص." },
+    { "id": "a1-10-v27", "de": "der Termin", "pos": "n", "g": "m", "pl": "die Termine", "ar": "ميعاد", "en": "appointment", "ex": { "de": "Ich habe morgen einen Termin.", "ar": "عندي ميعاد بكرة.", "en": "I have an appointment tomorrow." }, "note": "مش {{term}} الإنجليزي. {{Termin}} = ميعاد محجوز." },
+    { "id": "a1-10-v28", "de": "die Praxis", "pos": "n", "g": "f", "pl": "die Praxen", "ar": "عيادة", "en": "(doctor's) practice", "ex": { "de": "Die Praxis ist am Montag geschlossen.", "ar": "العيادة مقفولة يوم الاتنين.", "en": "The practice is closed on Monday." }, "note": "الجمع {{Praxen}}. {{Praxis}} = عيادة برا المستشفى." },
+    { "id": "a1-10-v29", "de": "die Krankenversicherung", "pos": "n", "g": "f", "pl": "die Krankenversicherungen", "ar": "تأمين صحي", "en": "health insurance", "ex": { "de": "Haben Sie eine Krankenversicherung?", "ar": "حضرتك عندك تأمين صحي؟", "en": "Do you have health insurance?" } },
+    { "id": "a1-10-v30", "de": "sollen", "pos": "v", "forms": "ich soll, du sollst, er soll", "ar": "المفروض (عشان حد قال كده)", "en": "to be supposed to", "ex": { "de": "Ich soll viel Wasser trinken.", "ar": "المفروض أشرب مية كتير (الدكتور قال).", "en": "I am supposed to drink a lot of water." } },
+    { "id": "a1-10-v31", "de": "dürfen", "pos": "v", "forms": "ich darf, du darfst, er darf", "ar": "ينفع / مسموح", "en": "to be allowed to", "ex": { "de": "Darf ich hier rauchen?", "ar": "ينفع أدخّن هنا؟", "en": "May I smoke here?" }, "note": "{{nicht dürfen}} = ممنوع." },
+    { "id": "a1-10-v32", "de": "bleiben", "pos": "v", "forms": "ich bleibe, du bleibst, er bleibt", "ar": "يفضل / يقعد", "en": "to stay", "ex": { "de": "Bleiben Sie heute im Bett.", "ar": "خليك في السرير النهارده.", "en": "Stay in bed today." } },
+    { "id": "a1-10-v33", "de": "rauchen", "pos": "v", "forms": "ich rauche, du rauchst, er raucht", "ar": "يدخّن", "en": "to smoke", "ex": { "de": "Mein Vater raucht nicht.", "ar": "أبويا مابيدخّنش.", "en": "My father doesn't smoke." } },
+    { "id": "a1-10-v34", "de": "die Kopfschmerzen", "pos": "n", "g": "pl", "ar": "صداع", "en": "headache", "ex": { "de": "Ich habe oft Kopfschmerzen.", "ar": "عندي صداع كتير.", "en": "I often have headaches." }, "note": "عادةً بالجمع ومن غير {{ein}}. وبنفس الطريقة: {{Bauchschmerzen}}، {{Halsschmerzen}}، {{Zahnschmerzen}}." },
+    { "id": "a1-10-v35", "de": "schlimm", "pos": "adj", "ar": "وحش / خطير", "en": "bad / serious", "ex": { "de": "Die Erkältung ist nicht schlimm.", "ar": "البرد مش خطير.", "en": "The cold is not serious." } }
+  ],
+  "phrases": [
+    { "id": "a1-10-p01", "de": "Was fehlt Ihnen?", "ar": "حضرتك عندك إيه؟ / مالك؟", "en": "What's the matter with you?", "note": "أول سؤال بيسأله الدكتور الألماني للمريض." },
+    { "id": "a1-10-p02", "de": "Wie fühlen Sie sich?", "ar": "حضرتك حاسس بإيه؟", "en": "How do you feel?" },
+    { "id": "a1-10-p03", "de": "Ich fühle mich nicht gut.", "ar": "أنا تعبان شوية / مش حاسس إني كويس.", "en": "I don't feel well.", "note": "احفظها كتلة: {{ich fühle mich}}، {{Sie fühlen sich}}." },
+    { "id": "a1-10-p04", "de": "Ich fühle mich besser.", "ar": "أنا أحسن دلوقتي.", "en": "I feel better." },
+    { "id": "a1-10-p05", "de": "Wo tut es weh?", "ar": "بيوجعك فين؟", "en": "Where does it hurt?" },
+    { "id": "a1-10-p06", "de": "Ich habe Bauchschmerzen.", "ar": "بطني بتوجعني.", "en": "I have a stomach ache." },
+    { "id": "a1-10-p07", "de": "Ich bin erkältet.", "ar": "أنا واخد برد.", "en": "I have a cold." },
+    { "id": "a1-10-p08", "de": "Haben Sie Fieber?", "ar": "حضرتك عندك سخونية؟", "en": "Do you have a fever?" },
+    { "id": "a1-10-p09", "de": "Ich brauche einen Termin.", "ar": "أنا محتاج ميعاد.", "en": "I need an appointment." },
+    { "id": "a1-10-p10", "de": "Ist heute noch ein Termin frei?", "ar": "فيه ميعاد فاضي النهارده؟", "en": "Is there a free appointment today?" },
+    { "id": "a1-10-p11", "de": "Ihre Versichertenkarte, bitte.", "ar": "كارت التأمين بتاع حضرتك لو سمحت.", "en": "Your insurance card, please." },
+    { "id": "a1-10-p12", "de": "Ist das schlimm?", "ar": "هو ده خطير؟", "en": "Is it serious?" },
+    { "id": "a1-10-p13", "de": "Gute Besserung!", "ar": "ألف سلامة!", "en": "Get well soon!" },
+    { "id": "a1-10-p14", "de": "Ich brauche eine Krankschreibung.", "ar": "أنا محتاج إجازة مرضية (ورقة من الدكتور).", "en": "I need a sick note." },
+    { "id": "a1-10-p15", "de": "Nehmen Sie die Tabletten dreimal am Tag.", "ar": "خد البرشام 3 مرات في اليوم.", "en": "Take the tablets three times a day." },
+    { "id": "a1-10-p16", "de": "Was soll ich machen?", "ar": "المفروض أعمل إيه؟", "en": "What should I do?" },
+    { "id": "a1-10-p17", "de": "Darf ich Sport machen?", "ar": "ينفع أعمل رياضة؟", "en": "Am I allowed to do sport?" }
+  ],
+  "grammar": [
+    {
+      "id": "a1-10-g01",
+      "title": { "de": "sollen und dürfen", "ar": "«المفروض» و«مسموح»" },
+      "explain": [
+        "{{sollen}} و {{dürfen}} أفعال مساعدة زي {{können}} و {{müssen}} اللي خدناهم: الفعل المساعد في المكان التاني، والفعل الأساسي في آخر الجملة بصيغة المصدر: {{Sie sollen viel trinken}}.",
+        "{{sollen}} = المفروض، بس لأن حد تاني قال كده: الدكتور، المدير، القانون. الدكتور قالك «اشرب كتير»؛ إنت تحكي لمراتك: {{Ich soll viel trinken}}.",
+        "{{dürfen}} = ينفع / مسموح. ومع النفي {{nicht dürfen}} = ممنوع: {{Sie dürfen nicht rauchen}} يعني ماينفعش تدخّن خالص.",
+        "أهم نقطة في الوحدة: {{nicht müssen}} مش معناها ممنوع. معناها «مش لازم، مافيش داعي»: {{Sie müssen nicht kommen}} = مش لازم تيجي، ولو جيت مافيش مشكلة.",
+        "زي {{können}}: مع {{ich}} و {{er/sie}} نفس الشكل ومن غير نهاية: {{ich darf}} و {{er darf}}، {{ich soll}} و {{er soll}}."
+      ],
+      "table": { "head": ["", "sollen", "dürfen"], "rows": [["ich", "soll", "darf"], ["du", "sollst", "darfst"], ["er / sie / es", "soll", "darf"], ["wir", "sollen", "dürfen"], ["ihr", "sollt", "dürft"], ["sie / Sie", "sollen", "dürfen"]] },
+      "contrast": "اللي بيفكر بالإنجليزي بيقع هنا: {{must not}} في الإنجليزي = ممنوع، لكن {{muss nicht}} في الألماني = مش لازم. لو قلت للمريض {{Sie müssen nicht rauchen}} كأنك بتقوله «مافيش داعي تدخّن»! الصح: {{Sie dürfen nicht rauchen}}. وفي المصري ساعات بنقول «مش لازم تدخّن» وإحنا قصدنا «ماتدخّنش»؛ في الألماني ماينفعش الخلط ده. وغلطة تانية: {{er darft}} أو {{er sollt}}؛ مع {{er}} مافيش {{-t}}.",
+      "examples": [
+        { "de": "Sie sollen viel Wasser trinken.", "ar": "المفروض حضرتك تشرب مية كتير.", "en": "You should drink a lot of water." },
+        { "de": "Ich soll im Bett bleiben.", "ar": "الدكتور قالي أفضل في السرير.", "en": "I am supposed to stay in bed." },
+        { "de": "Sie dürfen nicht rauchen.", "ar": "حضرتك ماينفعش تدخّن.", "en": "You must not smoke." },
+        { "de": "Darf ich Kaffee trinken?", "ar": "ينفع أشرب قهوة؟", "en": "May I drink coffee?" },
+        { "de": "Sie müssen nicht kommen.", "ar": "مش لازم حضرتك تيجي.", "en": "You don't have to come." }
+      ]
+    },
+    {
+      "id": "a1-10-g02",
+      "title": { "de": "Imperativ mit du", "ar": "الأمر لحد بتقوله {{du}}" },
+      "explain": [
+        "في الوحدة 7 اتعلمنا الأمر مع {{Sie}}: {{Trinken Sie viel Wasser!}} مع حد بتقوله {{du}} الأمر أقصر وأسهل.",
+        "الطريقة: خد صيغة {{du}}، شيل {{du}} وشيل النهاية {{-st}}: {{du trinkst}} ← {{Trink!}}، و {{du bleibst}} ← {{Bleib!}}",
+        "لو الفعل بيغيّر {{e}} لـ {{i}} مع {{du}}، التغيير ده بيفضل في الأمر: {{du nimmst}} ← {{Nimm!}}، و {{du isst}} ← {{Iss!}} لكن الـ {{ä}} بترجع {{a}}: {{du schläfst}} ← {{Schlaf!}}",
+        "الفعل المنفصل: الجزء الصغير بيروح آخر الجملة: {{Ruf den Arzt an!}} وفعل {{sein}} شاذ: {{Sei ruhig!}}",
+        "الأمر دايماً في أول الجملة. وعشان تبقى ألطف زوّد {{bitte}}: {{Trink bitte viel Wasser!}}"
+      ],
+      "table": { "head": ["Infinitiv", "du …", "du-Imperativ", "Sie-Imperativ"], "rows": [["trinken", "du trinkst", "Trink!", "Trinken Sie!"], ["bleiben", "du bleibst", "Bleib!", "Bleiben Sie!"], ["nehmen", "du nimmst", "Nimm!", "Nehmen Sie!"], ["schlafen", "du schläfst", "Schlaf!", "Schlafen Sie!"], ["anrufen", "du rufst an", "Ruf … an!", "Rufen Sie … an!"], ["sein", "du bist", "Sei!", "Seien Sie!"]] },
+      "contrast": "في المصري الأمر برضه من غير ضمير («اشرب!»)، فده سهل علينا. الغلطات المشهورة: {{Trinkst viel Wasser!}} (نسيت تشيل {{-st}})، و {{Du trink!}} (زي ما بنقول «إنت اشرب» في المصري)، و {{Nehm!}} بدل {{Nimm!}}. وساعات حتشوف {{Trinke!}} بـ {{-e}}؛ صح بس رسمي ومكتوب أكتر. وخد بالك: مع المريض الكبير دايماً {{Trinken Sie!}} مش {{Trink!}}",
+      "examples": [
+        { "de": "Trink viel Wasser!", "ar": "اشرب مية كتير!", "en": "Drink a lot of water!" },
+        { "de": "Bleib im Bett!", "ar": "خليك في السرير!", "en": "Stay in bed!" },
+        { "de": "Nimm die Tabletten!", "ar": "خد البرشام!", "en": "Take the tablets!" },
+        { "de": "Ruf den Arzt an!", "ar": "كلّم الدكتور!", "en": "Call the doctor!" },
+        { "de": "Sei bitte ruhig!", "ar": "اهدى لو سمحت!", "en": "Please calm down!" }
+      ]
+    },
+    {
+      "id": "a1-10-g03",
+      "title": { "de": "Mein Kopf tut weh · Ich habe Kopfschmerzen", "ar": "إزاي تقول إيه اللي بيوجعك" },
+      "explain": [
+        "فيه طريقتين، بالظبط زي المصري. الأولى: العضو هو الفاعل مع الفعل {{wehtun}}: {{Mein Kopf tut weh}} = راسي بتوجعني.",
+        "{{wehtun}} فعل منفصل: {{tut}} في المكان التاني و {{weh}} في الآخر. عضو واحد ← {{tut weh}}، أكتر من عضو ← {{tun weh}}: {{Meine Füße tun weh}}.",
+        "التانية: {{Ich habe}} + اسم العضو و {{schmerzen}} في كلمة واحدة: {{Kopfschmerzen}}، {{Bauchschmerzen}}، {{Halsschmerzen}}، {{Rückenschmerzen}}، {{Zahnschmerzen}}، و {{Ohrenschmerzen}} بـ {{n}}. من غير {{ein}}، وبالجمع عادةً.",
+        "مين صاحب العضو؟ زي ما اتعلمنا في الوحدة 3: {{mein}} (بتاعي)، {{dein}} (بتاعك)، {{Ihr}} (بتاع حضرتك)، {{sein}} (بتاعه)، {{ihr}} (بتاعها). لو العضو مؤنث أو جمع زوّد {{-e}}: {{meine Hand}}، {{seine Augen}}، {{ihre Nase}}."
+      ],
+      "table": { "head": ["", "der Kopf", "die Hand", "das Bein", "die Füße"], "rows": [["ich", "mein Kopf", "meine Hand", "mein Bein", "meine Füße"], ["er", "sein Kopf", "seine Hand", "sein Bein", "seine Füße"], ["sie", "ihr Kopf", "ihre Hand", "ihr Bein", "ihre Füße"], ["Sie", "Ihr Kopf", "Ihre Hand", "Ihr Bein", "Ihre Füße"]] },
+      "contrast": "في المصري الملكية في آخر الكلمة: «إيده» و«إيدها». في الألماني كلمة قبل العضو، بس المنطق واحد: {{sein}} ولا {{ihr}} حسب صاحب العضو، مش حسب العضو. سارة: {{ihr Bauch}}، عمر: {{seine Hand}}. الغلطات المشهورة: {{Ich habe Kopf weh}} و {{Mein Kopf weh}} (نسيت {{tut}})، و {{Meine Füße tut weh}}. واللي بيترجم من {{I have a headache}} بيقول {{Ich habe einen Kopfschmerz}}؛ الألمان بيقولوا {{Ich habe Kopfschmerzen}}.",
+      "examples": [
+        { "de": "Mein Kopf tut weh.", "ar": "راسي بتوجعني.", "en": "My head hurts." },
+        { "de": "Ich habe Kopfschmerzen.", "ar": "عندي صداع.", "en": "I have a headache." },
+        { "de": "Seine Füße tun weh.", "ar": "رجليه بيوجعوه.", "en": "His feet hurt." },
+        { "de": "Sara hat Bauchschmerzen. Ihr Bauch tut weh.", "ar": "سارة عندها مغص. بطنها بتوجعها.", "en": "Sara has a stomach ache. Her belly hurts." },
+        { "de": "Tut Ihr Rücken weh?", "ar": "ضهر حضرتك بيوجعك؟", "en": "Does your back hurt?" }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "a1-10-d01", "type": "cloze", "g": "a1-10-g01", "de": "Herr Hassan, Sie ___ viel Wasser trinken.", "answer": ["sollen"], "options": ["sollen", "soll", "sollst"], "ar": "يا أستاذ حسن، المفروض حضرتك تشرب مية كتير.", "why": "{{Sie}} (حضرتك) بتاخد {{sollen}}، والمصدر {{trinken}} في الآخر." },
+    { "id": "a1-10-d02", "type": "cloze", "g": "a1-10-g01", "de": "Du ___ hier nicht rauchen.", "answer": ["darfst"], "options": ["darfst", "darf", "dürft"], "ar": "ممنوع تدخّن هنا.", "why": "ممنوع = {{nicht dürfen}}، ومع {{du}}: {{darfst}}." },
+    { "id": "a1-10-d03", "type": "choice", "g": "a1-10-g01", "q": { "ar": "الدكتورة عايزة تقول للمريض: «مافيش داعي تيجي بكرة». تقول إيه؟" }, "options": ["Sie müssen morgen nicht kommen.", "Sie dürfen morgen nicht kommen.", "Sie sollen morgen kommen."], "answer": 0, "why": "{{nicht müssen}} = مش لازم. {{nicht dürfen}} = ممنوع." },
+    { "id": "a1-10-d04", "type": "order", "g": "a1-10-g01", "tokens": ["Sie", "dürfen", "keinen", "Kaffee", "trinken."], "ar": "حضرتك ماينفعش تشرب قهوة.", "why": "{{dürfen}} في المكان التاني و {{trinken}} في الآخر." },
+    { "id": "a1-10-d05", "type": "translate", "g": "a1-10-g01", "ar": "هو المفروض يفضل في السرير (الدكتور قال كده).", "answer": ["Er soll im Bett bleiben."], "why": "المفروض بأمر حد تاني = {{sollen}}، ومع {{er}}: {{soll}} من غير نهاية." },
+    { "id": "a1-10-d06", "type": "cloze", "g": "a1-10-g02", "de": "___ viel Wasser, Lina!", "answer": ["Trink", "Trinke"], "options": ["Trink", "Trinkst", "Trinken"], "ar": "اشربي مية كتير يا لينا!", "why": "{{du trinkst}} من غير {{du}} ومن غير {{-st}}." },
+    { "id": "a1-10-d07", "type": "cloze", "g": "a1-10-g02", "de": "___ heute nicht zur Arbeit!", "answer": ["Geh", "Gehe"], "options": ["Geh", "Gehst", "Gehen"], "ar": "ماتروحش الشغل النهارده!", "why": "شيل {{du}} و {{-st}}: {{du gehst}} ← {{Geh!}}" },
+    { "id": "a1-10-d08", "type": "cloze", "g": "a1-10-g02", "de": "Omar, ___ die Tabletten!", "answer": ["nimm"], "options": ["nimm", "nehm", "nimmst"], "ar": "يا عمر، خد البرشام!", "why": "{{du nimmst}} ← {{nimm}}: الـ {{i}} بتفضل." },
+    { "id": "a1-10-d09", "type": "choice", "g": "a1-10-g02", "q": { "ar": "صاحبك واخد برد. عايز تقوله «نام كتير». تقول إيه؟" }, "options": ["Schlaf viel!", "Schläf viel!", "Du schläfst viel!"], "answer": 0, "why": "في الأمر الـ {{ä}} بترجع {{a}}: {{Schlaf!}}" },
+    { "id": "a1-10-d10", "type": "order", "g": "a1-10-g02", "tokens": ["Bleib", "heute", "im", "Bett!"], "ar": "خليك في السرير النهارده!", "why": "الأمر في أول الجملة ومن غير {{du}}." },
+    { "id": "a1-10-d11", "type": "cloze", "g": "a1-10-g03", "de": "Mein Kopf ___ weh.", "answer": ["tut"], "options": ["tut", "tun", "ist"], "ar": "راسي بتوجعني.", "why": "عضو واحد ← {{tut weh}}." },
+    { "id": "a1-10-d12", "type": "cloze", "g": "a1-10-g03", "de": "Meine Füße ___ weh.", "answer": ["tun"], "options": ["tun", "tut", "sind"], "ar": "رجليّا بيوجعوني.", "why": "{{Füße}} جمع ← {{tun weh}}." },
+    { "id": "a1-10-d13", "type": "cloze", "g": "a1-10-g03", "de": "Sara hat Bauchschmerzen. ___ Bauch tut weh.", "answer": ["Ihr"], "options": ["Ihr", "Sein", "Ihre"], "ar": "سارة عندها مغص. بطنها بتوجعها.", "why": "صاحبة البطن ست ← {{ihr}}، و {{der Bauch}} مذكر فمن غير {{-e}}." },
+    { "id": "a1-10-d14", "type": "cloze", "g": "a1-10-g03", "de": "Omar kann nicht gehen. ___ Bein tut weh.", "answer": ["Sein"], "options": ["Sein", "Seine", "Ihr"], "ar": "عمر مش قادر يمشي. رجله بتوجعه.", "why": "صاحب الرجل راجل ← {{sein}}، و {{das Bein}} محايد فمن غير {{-e}}." },
+    { "id": "a1-10-d15", "type": "translate", "g": "a1-10-g03", "ar": "عندي صداع.", "answer": ["Ich habe Kopfschmerzen.", "Mein Kopf tut weh.", "Ich habe Kopfweh."], "why": "من غير {{ein}}: {{Ich habe Kopfschmerzen}}." },
+    { "id": "a1-10-d16", "type": "translate", "ar": "أنا محتاج ميعاد لو سمحت.", "answer": ["Ich brauche einen Termin, bitte.", "Ich brauche bitte einen Termin.", "Ich brauche einen Termin bitte."], "why": "{{der Termin}} مذكر ← {{einen Termin}}." },
+    { "id": "a1-10-d17", "type": "choice", "q": { "ar": "زميلتك في الشغل عيانة. تقولها إيه؟" }, "options": ["Gute Besserung!", "Freut mich!", "Bitte schön!"], "answer": 0, "why": "{{Gute Besserung}} = ألف سلامة." },
+    { "id": "a1-10-d18", "type": "cloze", "de": "Ich habe Husten und Schnupfen. Ich habe eine ___.", "answer": ["Erkältung"], "options": ["Erkältung", "Tablette", "Praxis"], "ar": "عندي كحة ورشح. أنا واخد برد." }
+  ],
+  "dialogue": {
+    "title": { "de": "In der Hausarztpraxis", "ar": "في عيادة دكتور العيلة" },
+    "voices": { "A": "f", "H": "m", "B": "f" },
+    "lines": [
+      { "s": "A", "de": "Guten Morgen! Was kann ich für Sie tun?", "ar": "صباح الخير! أقدر أساعد حضرتك إزاي؟" },
+      { "s": "H", "de": "Guten Morgen! Ich fühle mich nicht gut. Ich brauche einen Termin.", "ar": "صباح الخير! أنا تعبان شوية. أنا محتاج ميعاد." },
+      { "s": "A", "de": "Haben Sie Fieber?", "ar": "حضرتك عندك سخونية؟" },
+      { "s": "H", "de": "Ja, und Husten. Ist heute noch ein Termin frei?", "ar": "أيوه، وكحة كمان. فيه ميعاد فاضي النهارده؟" },
+      { "s": "A", "de": "Ja, um zehn Uhr. Ihre Versichertenkarte, bitte.", "ar": "أيوه، الساعة 10. كارت التأمين بتاع حضرتك لو سمحت." },
+      { "s": "B", "de": "Guten Tag, Herr Hassan. Was fehlt Ihnen?", "ar": "نهارك سعيد يا أستاذ حسن. حضرتك عندك إيه؟" },
+      { "s": "H", "de": "Ich habe Fieber und Husten. Und mein Kopf tut weh.", "ar": "عندي سخونية وكحة. وراسي بتوجعني." },
+      { "s": "B", "de": "Tut Ihr Hals auch weh?", "ar": "وزورك بيوجعك كمان؟" },
+      { "s": "H", "de": "Ja, ein bisschen. Ist das schlimm?", "ar": "أيوه، شوية. هو ده خطير؟" },
+      { "s": "B", "de": "Nein, das ist eine Grippe. Sie sollen viel trinken und im Bett bleiben.", "ar": "لأ، دي إنفلونزا. المفروض حضرتك تشرب كتير وتفضل في السرير." },
+      { "s": "H", "de": "Darf ich arbeiten? Ich bin Arzt im Krankenhaus.", "ar": "ينفع أشتغل؟ أنا دكتور في مستشفى." },
+      { "s": "B", "de": "Nein, bis Freitag dürfen Sie nicht arbeiten. Hier ist Ihre Krankschreibung.", "ar": "لأ، ماينفعش حضرتك تشتغل لحد الجمعة. اتفضل الإجازة المرضية بتاعتك." },
+      { "s": "H", "de": "Muss ich ein Antibiotikum nehmen?", "ar": "لازم آخد مضاد حيوي؟" },
+      { "s": "B", "de": "Nein, das müssen Sie nicht. Bei Fieber nehmen Sie Paracetamol.", "ar": "لأ، مش لازم. ولو عندك سخونية خد باراسيتامول." },
+      { "s": "B", "de": "Gute Besserung, Herr Hassan!", "ar": "ألف سلامة يا أستاذ حسن!" },
+      { "s": "H", "de": "Danke schön! Auf Wiedersehen!", "ar": "شكراً جزيلاً! مع السلامة!" }
+    ]
+  },
+  "pron": [
+    {
+      "focus": "h",
+      "explain": [
+        "{{h}} في أول الكلمة بيتنطق زي الهاء العربي بالظبط: {{Hals}}، {{Hand}}، {{Herz}}، {{Husten}}. ماتبلعهاش زي الفرنساوي.",
+        "بعد حرف متحرك الـ {{h}} مابتتنطقش خالص؛ هي بس علامة إن الحرف اللي قبلها طويل: {{Zahn}} = «تسااان»، {{Ohr}}، {{wehtun}}، {{fühlen}}."
+      ],
+      "pairs": [["hier", "ihr"], ["Hals", "als"]],
+      "words": ["Hals", "Hand", "Herz", "Husten", "Zahn", "Ohr", "wehtun", "fühlen"]
+    },
+    {
+      "focus": "z",
+      "explain": [
+        "تاني: {{z}} في الألماني بتتنطق «تس» مش «ز»: {{Zahn}} = «تسان»، {{Herz}} = «هيرتس»، {{zehn}} = «تسين».",
+        "خد بالك منها في كلمات العيادة: {{Arzt}}، {{Schmerzen}}، {{Zahnarzt}}. لو قلت «زان» الألماني حيفهمها غلط."
+      ],
+      "words": ["Zahn", "Herz", "zehn", "Arzt", "Schmerzen", "Zahnarzt"]
+    }
+  ],
+  "culture": [
+    "لما تتعب في ألمانيا أول خطوة دكتور العيلة ({{Hausarzt}}) في العيادة، مش المستشفى. اتصل الصبح واطلب {{Termin}}. والتأمين الصحي ({{Krankenversicherung}}) إجباري، فخد كارت التأمين معاك كل مرة.",
+    "لو عيّان لازم تبلّغ الشغل في نفس اليوم قبل ما الشغل يبدأ. ولو العيا أكتر من 3 أيام لازم إجازة مرضية من الدكتور ({{Krankschreibung}})، وفيه أماكن بتطلبها من أول يوم.",
+    "أدوية كتير بتتشري في مصر من الصيدلية من غير روشتة، زي المضاد الحيوي؛ في ألمانيا لازم {{Rezept}}. وحتى المسكنات البسيطة زي الباراسيتامول بتتباع في الصيدلية ({{Apotheke}}) بس، مش في السوبر ماركت."
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "a1-06",
+  "track": "general",
+  "level": "A1",
+  "title": { "de": "Wohnen", "ar": "السكن والبيت", "en": "Home and housing" },
+  "goals": [
+    { "ar": "توصف شقتك أو بيتك: فيه كام أوضة وفيه إيه." },
+    { "ar": "تقول المكان شكله إيه (منوّر، هادي، غالي...) وتفرّق بين «أوي» و«زيادة عن اللزوم»." },
+    { "ar": "تقول الحاجة فين في البيت: في المطبخ، في الحمام، في البلكونة." },
+    { "ar": "تسأل عن شقة إيجار: الإيجار كام، فيها إيه، وفاضية إمتى." }
+  ],
+  "vocab": [
+    { "id": "a1-06-v01", "de": "die Wohnung", "pos": "n", "g": "f", "pl": "die Wohnungen", "ar": "شقة", "en": "flat / apartment", "ex": { "de": "Ich suche eine Wohnung in Köln.", "ar": "أنا بدوّر على شقة في كولونيا.", "en": "I am looking for a flat in Cologne." } },
+    { "id": "a1-06-v02", "de": "das Haus", "pos": "n", "g": "n", "pl": "die Häuser", "ar": "بيت (المبنى كله)", "en": "house / building", "ex": { "de": "Das Haus ist sehr alt.", "ar": "البيت قديم أوي.", "en": "The house is very old." }, "note": "{{Haus}} هو المبنى. الشقة اللي جواه اسمها {{Wohnung}}." },
+    { "id": "a1-06-v03", "de": "das Zimmer", "pos": "n", "g": "n", "pl": "die Zimmer", "ar": "أوضة", "en": "room", "ex": { "de": "Die Wohnung hat drei Zimmer.", "ar": "الشقة فيها 3 أوض.", "en": "The flat has three rooms." }, "note": "الجمع نفس الكلمة، بس الأداة بتبقى {{die}}: {{die Zimmer}}." },
+    { "id": "a1-06-v04", "de": "die Küche", "pos": "n", "g": "f", "pl": "die Küchen", "ar": "مطبخ", "en": "kitchen", "ex": { "de": "Die Küche ist klein.", "ar": "المطبخ صغير.", "en": "The kitchen is small." }, "note": "المطبخ مذكر في العربي، بس {{Küche}} مؤنث. احفظ الأداة مع الكلمة." },
+    { "id": "a1-06-v05", "de": "das Bad", "pos": "n", "g": "n", "pl": "die Bäder", "ar": "حمّام", "en": "bathroom", "ex": { "de": "Wo ist das Bad?", "ar": "الحمام فين؟", "en": "Where is the bathroom?" }, "note": "{{Bad}} هو الأوضة اللي فيها دش أو بانيو. التواليت لوحده اسمه {{die Toilette}}." },
+    { "id": "a1-06-v06", "de": "das Schlafzimmer", "pos": "n", "g": "n", "pl": "die Schlafzimmer", "ar": "أوضة نوم", "en": "bedroom", "ex": { "de": "Das Schlafzimmer ist ruhig.", "ar": "أوضة النوم هادية.", "en": "The bedroom is quiet." }, "note": "{{schlafen}} + {{Zimmer}}. الكلمة المركبة بتاخد أداة آخر كلمة: {{das Zimmer}} ← {{das Schlafzimmer}}." },
+    { "id": "a1-06-v07", "de": "das Wohnzimmer", "pos": "n", "g": "n", "pl": "die Wohnzimmer", "ar": "أوضة المعيشة / الصالة", "en": "living room", "ex": { "de": "Das Wohnzimmer ist groß und hell.", "ar": "الصالة كبيرة ومنوّرة.", "en": "The living room is big and bright." } },
+    { "id": "a1-06-v08", "de": "der Balkon", "pos": "n", "g": "m", "pl": "die Balkone", "ar": "بلكونة", "en": "balcony", "ex": { "de": "Gibt es einen Balkon?", "ar": "فيه بلكونة؟", "en": "Is there a balcony?" }, "note": "الجمع {{Balkone}} أو {{Balkons}}، الاتنين صح." },
+    { "id": "a1-06-v09", "de": "der Tisch", "pos": "n", "g": "m", "pl": "die Tische", "ar": "ترابيزة", "en": "table", "ex": { "de": "Der Tisch ist in der Küche.", "ar": "الترابيزة في المطبخ.", "en": "The table is in the kitchen." } },
+    { "id": "a1-06-v10", "de": "der Stuhl", "pos": "n", "g": "m", "pl": "die Stühle", "ar": "كرسي", "en": "chair", "ex": { "de": "Es gibt vier Stühle.", "ar": "فيه 4 كراسي.", "en": "There are four chairs." } },
+    { "id": "a1-06-v11", "de": "das Bett", "pos": "n", "g": "n", "pl": "die Betten", "ar": "سرير", "en": "bed", "ex": { "de": "Das Bett ist zu klein.", "ar": "السرير صغير زيادة عن اللزوم.", "en": "The bed is too small." } },
+    { "id": "a1-06-v12", "de": "der Schrank", "pos": "n", "g": "m", "pl": "die Schränke", "ar": "دولاب", "en": "cupboard / wardrobe", "ex": { "de": "Der Schrank ist im Schlafzimmer.", "ar": "الدولاب في أوضة النوم.", "en": "The wardrobe is in the bedroom." } },
+    { "id": "a1-06-v13", "de": "das Sofa", "pos": "n", "g": "n", "pl": "die Sofas", "ar": "كنبة", "en": "sofa", "ex": { "de": "Das Sofa ist im Wohnzimmer.", "ar": "الكنبة في الصالة.", "en": "The sofa is in the living room." }, "note": "الـ {{s}} في أول الكلمة قبل حرف متحرك بتتنطق «ز»: «زوفا» مش «سوفا»." },
+    { "id": "a1-06-v14", "de": "die Lampe", "pos": "n", "g": "f", "pl": "die Lampen", "ar": "أباجورة / لمبة", "en": "lamp", "ex": { "de": "Die Lampe ist auf dem Tisch.", "ar": "الأباجورة على الترابيزة.", "en": "The lamp is on the table." } },
+    { "id": "a1-06-v15", "de": "der Kühlschrank", "pos": "n", "g": "m", "pl": "die Kühlschränke", "ar": "تلاجة", "en": "fridge", "ex": { "de": "Der Kühlschrank ist sehr alt.", "ar": "التلاجة قديمة أوي.", "en": "The fridge is very old." }, "note": "{{kühl}} (بارد) + {{Schrank}} (دولاب) = «دولاب بارد». أداتها {{der}} زي {{Schrank}}." },
+    { "id": "a1-06-v16", "de": "das Fenster", "pos": "n", "g": "n", "pl": "die Fenster", "ar": "شباك", "en": "window", "ex": { "de": "Das Fenster ist groß.", "ar": "الشباك كبير.", "en": "The window is big." } },
+    { "id": "a1-06-v17", "de": "die Tür", "pos": "n", "g": "f", "pl": "die Türen", "ar": "باب", "en": "door", "ex": { "de": "Die Tür ist alt.", "ar": "الباب قديم.", "en": "The door is old." } },
+    { "id": "a1-06-v18", "de": "die Miete", "pos": "n", "g": "f", "pl": "die Mieten", "ar": "إيجار", "en": "rent", "ex": { "de": "Die Miete ist 700 Euro.", "ar": "الإيجار 700 يورو.", "en": "The rent is 700 euros." }, "note": "مذكر في العربي، مؤنث في الألماني: {{die Miete}}." },
+    { "id": "a1-06-v19", "de": "der Quadratmeter", "pos": "n", "g": "m", "pl": "die Quadratmeter", "ar": "متر مربع", "en": "square metre", "ex": { "de": "Die Wohnung hat 60 Quadratmeter.", "ar": "الشقة مساحتها 60 متر.", "en": "The flat is 60 square metres." }, "note": "في الإعلانات بيتكتب {{m²}} أو {{qm}}." },
+    { "id": "a1-06-v20", "de": "hell", "pos": "adj", "ar": "منوّر", "en": "bright / light", "ex": { "de": "Das Zimmer ist sehr hell.", "ar": "الأوضة منوّرة أوي.", "en": "The room is very bright." } },
+    { "id": "a1-06-v21", "de": "dunkel", "pos": "adj", "ar": "ضلمة", "en": "dark", "ex": { "de": "Die Küche ist dunkel.", "ar": "المطبخ ضلمة.", "en": "The kitchen is dark." } },
+    { "id": "a1-06-v22", "de": "teuer", "pos": "adj", "ar": "غالي", "en": "expensive", "ex": { "de": "Die Wohnung ist teuer.", "ar": "الشقة غالية.", "en": "The flat is expensive." } },
+    { "id": "a1-06-v23", "de": "billig", "pos": "adj", "ar": "رخيص", "en": "cheap", "ex": { "de": "Das Sofa ist billig.", "ar": "الكنبة رخيصة.", "en": "The sofa is cheap." }, "note": "{{billig}} ممكن تتفهم «رخيص وحش». في الكلام المؤدب قول {{günstig}} (سعره كويس)." },
+    { "id": "a1-06-v24", "de": "schön", "pos": "adj", "ar": "حلو / جميل", "en": "beautiful / nice", "ex": { "de": "Der Balkon ist schön.", "ar": "البلكونة حلوة.", "en": "The balcony is nice." } },
+    { "id": "a1-06-v25", "de": "neu", "pos": "adj", "ar": "جديد", "en": "new", "ex": { "de": "Die Küche ist neu.", "ar": "المطبخ جديد.", "en": "The kitchen is new." } },
+    { "id": "a1-06-v26", "de": "ruhig", "pos": "adj", "ar": "هادي", "en": "quiet", "ex": { "de": "Das Haus ist sehr ruhig.", "ar": "البيت هادي أوي.", "en": "The house is very quiet." } },
+    { "id": "a1-06-v27", "de": "laut", "pos": "adj", "ar": "فيه دوشة / صوته عالي", "en": "loud / noisy", "ex": { "de": "Das Zimmer ist laut.", "ar": "الأوضة فيها دوشة.", "en": "The room is noisy." }, "note": "للمكان معناها «فيه دوشة»، ولحد أو حاجة معناها «صوته عالي»." },
+    { "id": "a1-06-v28", "de": "suchen", "pos": "v", "forms": "ich suche, du suchst, er sucht", "ar": "يدوّر على", "en": "to look for", "ex": { "de": "Wir suchen ein Haus.", "ar": "إحنا بندوّر على بيت.", "en": "We are looking for a house." }, "note": "الحاجة بتيجي بعده على طول في الأكوزاتيف: {{Ich suche einen Tisch}}. مافيش حرف قصاد «على»." },
+    { "id": "a1-06-v29", "de": "mieten", "pos": "v", "forms": "ich miete, du mietest, er mietet", "ar": "يأجّر (ياخد بالإيجار)", "en": "to rent", "ex": { "de": "Er mietet ein Zimmer.", "ar": "هو بيأجّر أوضة.", "en": "He is renting a room." }, "note": "الفعل بينتهي بـ {{t}}، فبنزود {{e}}: {{du mietest}}، {{er mietet}}. وصاحب الشقة اسمه {{der Vermieter}}." },
+    { "id": "a1-06-v30", "de": "kosten", "pos": "v", "forms": "ich koste, du kostest, es kostet", "ar": "يتكلف / بكام", "en": "to cost", "ex": { "de": "Was kostet die Wohnung?", "ar": "الشقة بكام؟", "en": "How much is the flat?" }, "note": "غالباً مع حاجة مش مع شخص: {{Das kostet 20 Euro}}، ومع الجمع {{Die Stühle kosten 50 Euro}}." },
+    { "id": "a1-06-v31", "de": "es gibt", "pos": "phrase", "ar": "فيه", "en": "there is / there are", "ex": { "de": "Es gibt zwei Bäder.", "ar": "فيه حمامين.", "en": "There are two bathrooms." }, "note": "بعده أكوزاتيف: {{Es gibt einen Balkon}}." },
+    { "id": "a1-06-v32", "de": "zu", "pos": "adv", "ar": "زيادة عن اللزوم", "en": "too", "ex": { "de": "Das Zimmer ist zu dunkel.", "ar": "الأوضة ضلمة زيادة عن اللزوم.", "en": "The room is too dark." }, "note": "{{zu}} دايماً فيها شكوى: يعني مش مناسب ليّا." },
+    { "id": "a1-06-v33", "de": "aber", "pos": "conj", "ar": "بس / لكن", "en": "but", "ex": { "de": "Die Wohnung ist klein, aber hell.", "ar": "الشقة صغيرة، بس منوّرة.", "en": "The flat is small but bright." } },
+    { "id": "a1-06-v34", "de": "oder", "pos": "conj", "ar": "ولا / أو", "en": "or", "ex": { "de": "Suchen Sie ein Zimmer oder eine Wohnung?", "ar": "حضرتك بتدوّر على أوضة ولا شقة؟", "en": "Are you looking for a room or a flat?" }, "note": "في السؤال بنقول «ولا» وفي الجملة العادية «أو»، والاتنين بالألماني {{oder}}." }
+  ],
+  "phrases": [
+    { "id": "a1-06-p01", "de": "Ich suche eine Wohnung.", "ar": "أنا بدوّر على شقة.", "en": "I am looking for a flat." },
+    { "id": "a1-06-p02", "de": "Ist die Wohnung noch frei?", "ar": "الشقة لسه فاضية؟", "en": "Is the flat still available?" },
+    { "id": "a1-06-p03", "de": "Wie groß ist die Wohnung?", "ar": "الشقة مساحتها كام؟", "en": "How big is the flat?" },
+    { "id": "a1-06-p04", "de": "Die Wohnung hat zwei Zimmer, Küche und Bad.", "ar": "الشقة فيها أوضتين ومطبخ وحمام.", "en": "The flat has two rooms, a kitchen and a bathroom." },
+    { "id": "a1-06-p05", "de": "Wie hoch ist die Miete?", "ar": "الإيجار كام؟", "en": "How much is the rent?", "note": "بالألماني الإيجار «عالي» أو «واطي»، فبنسأل بـ {{wie hoch}}." },
+    { "id": "a1-06-p06", "de": "Wie hoch sind die Nebenkosten?", "ar": "المصاريف اللي فوق الإيجار كام؟", "en": "How much are the additional costs?", "note": "{{die Nebenkosten}} = التدفئة والمية والزبالة وغيرهم، بيتدفعوا فوق الإيجار." },
+    { "id": "a1-06-p07", "de": "Ist die Wohnung möbliert?", "ar": "الشقة مفروشة؟", "en": "Is the flat furnished?" },
+    { "id": "a1-06-p08", "de": "Gibt es hier eine Waschmaschine?", "ar": "فيه غسالة هنا؟", "en": "Is there a washing machine here?" },
+    { "id": "a1-06-p09", "de": "Ich möchte die Wohnung besichtigen.", "ar": "عايز أتفرج على الشقة.", "en": "I would like to view the flat.", "note": "{{besichtigen}} = تشوف الشقة قبل ما تأجّر. المعاد نفسه اسمه {{die Besichtigung}}." },
+    { "id": "a1-06-p10", "de": "Wann ist die Wohnung frei?", "ar": "الشقة حتفضى إمتى؟", "en": "When is the flat available?" },
+    { "id": "a1-06-p11", "de": "Kommen Sie herein!", "ar": "اتفضل ادخل!", "en": "Come in!", "note": "دي صيغة أمر مع {{Sie}}، حتاخدها بالتفصيل بعدين. دلوقتي احفظها زي ما هي." },
+    { "id": "a1-06-p12", "de": "Das ist leider zu teuer.", "ar": "للأسف ده غالي عليّا.", "en": "Unfortunately that is too expensive." },
+    { "id": "a1-06-p13", "de": "Die Wohnung gefällt mir.", "ar": "الشقة عاجباني.", "en": "I like the flat.", "note": "زي «عاجباني» في المصري بالظبط: الشقة هي الفاعل و {{mir}} = «ـني». عشان كده مع الجمع: {{Die Zimmer gefallen mir}}." },
+    { "id": "a1-06-p14", "de": "Ich nehme die Wohnung.", "ar": "أنا حاخد الشقة.", "en": "I'll take the flat." },
+    { "id": "a1-06-p15", "de": "Wo ist die Toilette, bitte?", "ar": "التواليت فين لو سمحت؟", "en": "Where is the toilet, please?" }
+  ],
+  "grammar": [
+    {
+      "id": "a1-06-g01",
+      "title": { "de": "es gibt + Akkusativ", "ar": "إزاي تقول «فيه»" },
+      "explain": [
+        "عشان تقول «فيه» بتستخدم {{es gibt}}: {{Es gibt einen Balkon}} = فيه بلكونة. الـ {{es}} هنا مالهاش معنى، بس لازم تتقال.",
+        "اللي بعد {{es gibt}} دايماً أكوزاتيف، زي ما اتعلمت في درس الأكل: المذكر بس بيتغير ويبقى {{einen}} أو {{keinen}}، والمؤنث والمحايد والجمع زي ما هم.",
+        "{{gibt}} ثابتة حتى مع الجمع: {{Es gibt zwei Zimmer}}. ماتقولش {{Es geben}}.",
+        "السؤال: الفعل الأول {{Gibt es einen Balkon?}}. و«مافيش»: {{Es gibt keinen Balkon}} / {{keine Küche}} / {{kein Bad}}.",
+        "لو بدأت بالمكان، الفعل يفضل في المكان التاني و {{es}} تيجي بعده: {{In der Küche gibt es einen Tisch}}."
+      ],
+      "table": { "head": ["", "es gibt …", "es gibt kein…"], "rows": [["der Balkon", "einen Balkon", "keinen Balkon"], ["die Küche", "eine Küche", "keine Küche"], ["das Bad", "ein Bad", "kein Bad"], ["die Stühle", "zwei Stühle", "keine Stühle"]] },
+      "contrast": "«فيه» في العربي مابتغيرش الكلمة اللي بعدها، عشان كده المصريين بيقولوا {{Es gibt ein Balkon}}. {{Balkon}} مذكر، فالصح {{einen Balkon}}. واللي بيفكر بالإنجليزي بيترجم {{there is}} حرف بحرف لـ {{Da ist…}}؛ دي بتتقال وإنت بتشاور على حاجة. للوصف قول {{Es gibt…}} أو {{Die Wohnung hat…}}، والاتنين بعدهم أكوزاتيف.",
+      "examples": [
+        { "de": "Es gibt einen Balkon.", "ar": "فيه بلكونة.", "en": "There is a balcony." },
+        { "de": "In der Wohnung gibt es zwei Zimmer.", "ar": "الشقة فيها أوضتين.", "en": "There are two rooms in the flat." },
+        { "de": "Gibt es eine Waschmaschine?", "ar": "فيه غسالة؟", "en": "Is there a washing machine?" },
+        { "de": "Es gibt keine Stühle.", "ar": "مافيش كراسي.", "en": "There are no chairs." }
+      ]
+    },
+    {
+      "id": "a1-06-g02",
+      "title": { "de": "Adjektiv nach sein · sehr oder zu?", "ar": "الصفة بعد «يكون»، و«أوي» ولا «زيادة»؟" },
+      "explain": [
+        "بعد {{sein}} الصفة مابتتغيرش أبداً: {{Der Balkon ist schön}}، {{Die Küche ist schön}}، {{Das Bad ist schön}}، {{Die Zimmer sind schön}}. نفس الكلمة مع المذكر والمؤنث والمحايد والجمع.",
+        "في العربي بنقول حلو / حلوة / حلوين. في الألماني لأ: ماتزودش {{e}} ولا {{er}} على الصفة بعد {{ist}} أو {{sind}}.",
+        "«أوي» في المصري ليها معنيين: «الشقة غالية أوي» ممكن تكون وصف عادي، وممكن معناها «مش حقدر عليها». الألماني بيفرّق: {{sehr teuer}} = غالية أوي (وصف)، {{zu teuer}} = غالية زيادة عن اللزوم (يعني مش حاخدها).",
+        "عشان كده {{zu}} فيها شكوى دايماً. {{Das Zimmer ist zu schön}} غريبة، لأن الحلاوة مش مشكلة. قول {{sehr schön}}."
+      ],
+      "table": { "head": ["Adjektiv", "Gegenteil"], "rows": [["hell", "dunkel"], ["teuer", "billig"], ["laut", "ruhig"], ["neu", "alt"], ["groß", "klein"]] },
+      "contrast": "غلطتين مشهورين. الأولى {{Die Wohnung ist schöne}}، لأن العربي بيأنّث الصفة؛ الصح {{schön}} من غير نهاية. التانية خلط {{sehr}} و {{zu}}، لأن «أوي» بتغطي الاتنين. اللي بيفكر بالإنجليزي أسهل عليه: {{very}} = {{sehr}} و {{too}} = {{zu}}. ومكانهم قبل الصفة: مش {{teuer sehr}}، الصح {{sehr teuer}}.",
+      "examples": [
+        { "de": "Die Wohnung ist klein, aber hell.", "ar": "الشقة صغيرة بس منوّرة.", "en": "The flat is small but bright." },
+        { "de": "Die Zimmer sind sehr ruhig.", "ar": "الأوض هادية أوي.", "en": "The rooms are very quiet." },
+        { "de": "Die Miete ist zu hoch.", "ar": "الإيجار عالي زيادة عن اللزوم.", "en": "The rent is too high." },
+        { "de": "Das Wohnzimmer ist sehr schön.", "ar": "الصالة حلوة أوي.", "en": "The living room is very nice." }
+      ]
+    },
+    {
+      "id": "a1-06-g03",
+      "title": { "de": "Wo? im Bad, in der Küche, auf dem Balkon", "ar": "فين في البيت؟" },
+      "explain": [
+        "لما تجاوب على {{Wo?}} (فين؟) بـ {{in}} أو {{auf}}، أداة الكلمة بتتغير. القاعدة الكاملة اسمها {{Dativ}} وحتاخدها بعدين. دلوقتي احفظ الجمل دي زي ما هي.",
+        "المؤنث: {{die}} بتبقى {{der}} ← {{in der Küche}}، {{in der Wohnung}}.",
+        "المذكر والمحايد: {{der}} و {{das}} بيبقوا {{dem}}، و {{in}} + {{dem}} بيتلزقوا ويبقوا {{im}} ← {{im Bad}}، {{im Wohnzimmer}}، {{im Schrank}}.",
+        "{{auf}} = «على» (فوق حاجة): {{auf dem Tisch}}، {{auf dem Sofa}}. والبلكونة والشارع بالألماني إنت «عليهم» مش «جواهم»: {{auf dem Balkon}}، {{auf der Straße}}."
+      ],
+      "table": { "head": ["", "der", "das", "die"], "rows": [["in", "im Schrank", "im Bad", "in der Küche"], ["in", "im Kühlschrank", "im Zimmer", "in der Wohnung"], ["auf", "auf dem Balkon", "auf dem Sofa", "auf der Straße"]] },
+      "contrast": "في العربي «في» لكل حاجة ومابتغيرش حاجة، وفي الإنجليزي {{the}} ثابتة: {{in the kitchen}}. في الألماني لأ. الغلطة المشهورة {{in die Küche}} أو {{in das Bad}} مع {{Wo?}}؛ دي موجودة بس معناها «رايح على المطبخ»، وحتاخدها بعدين. وخد بالك: «في البلكونة» و«في الشارع» بالألماني {{auf}} مش {{in}}.",
+      "examples": [
+        { "de": "Wo ist der Tisch? In der Küche.", "ar": "الترابيزة فين؟ في المطبخ.", "en": "Where is the table? In the kitchen." },
+        { "de": "Die Milch ist im Kühlschrank.", "ar": "اللبن في التلاجة.", "en": "The milk is in the fridge." },
+        { "de": "Ich trinke Kaffee auf dem Balkon.", "ar": "أنا بشرب قهوة في البلكونة.", "en": "I drink coffee on the balcony." },
+        { "de": "Das Bett ist im Schlafzimmer.", "ar": "السرير في أوضة النوم.", "en": "The bed is in the bedroom." }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "a1-06-d01", "type": "cloze", "g": "a1-06-g01", "de": "In der Küche ___ es einen Tisch.", "answer": ["gibt"], "options": ["gibt", "ist", "hat"], "ar": "فيه ترابيزة في المطبخ.", "why": "«فيه» = {{es gibt}}، والفعل في المكان التاني، فـ {{gibt}} قبل {{es}}." },
+    { "id": "a1-06-d02", "type": "cloze", "g": "a1-06-g01", "de": "Es gibt ___ Balkon.", "answer": ["einen"], "options": ["ein", "einen", "eine"], "ar": "فيه بلكونة.", "why": "{{Balkon}} مذكر، وبعد {{es gibt}} أكوزاتيف: {{einen}}." },
+    { "id": "a1-06-d03", "type": "cloze", "g": "a1-06-g01", "de": "Im Bad gibt es ___ Fenster.", "answer": ["kein"], "options": ["kein", "keinen", "nicht"], "ar": "مافيش شباك في الحمام.", "why": "{{das Fenster}} محايد، فالنفي {{kein}} من غير نهاية." },
+    { "id": "a1-06-d04", "type": "order", "g": "a1-06-g01", "tokens": ["Gibt", "es", "einen", "Kühlschrank?"], "ar": "فيه تلاجة؟", "why": "سؤال آه/لأ: {{gibt}} الأول وبعده {{es}}." },
+    { "id": "a1-06-d05", "type": "choice", "g": "a1-06-g01", "q": { "ar": "عايز تقول «في الأوضة فيه سريرين». الصح إيه؟" }, "options": ["Im Zimmer gibt es zwei Betten.", "Im Zimmer es gibt zwei Betten.", "Im Zimmer gibt zwei Betten."], "answer": 0, "why": "بدأت بالمكان، فـ {{gibt}} في المكان التاني، و {{es}} مايتشالش." },
+    { "id": "a1-06-d06", "type": "cloze", "g": "a1-06-g02", "de": "Die Zimmer sind ___.", "answer": ["hell"], "options": ["hell", "helle", "hellen"], "ar": "الأوض منوّرة.", "why": "بعد {{sein}} الصفة من غير نهاية، حتى مع الجمع." },
+    { "id": "a1-06-d07", "type": "cloze", "g": "a1-06-g02", "de": "Die Küche ist sehr ___.", "answer": ["schön"], "options": ["schön", "schöne", "schöner"], "ar": "المطبخ حلو أوي.", "why": "مذكر أو مؤنث، الصفة بعد {{ist}} ثابتة." },
+    { "id": "a1-06-d08", "type": "choice", "g": "a1-06-g02", "q": { "ar": "الإيجار 1500 يورو، وده أكتر من اللي تقدر عليه. تقول لصاحب الشقة إيه؟" }, "options": ["Das ist zu teuer.", "Das ist sehr billig.", "Das ist teuer sehr."], "answer": 0, "why": "{{zu}} = زيادة عن اللزوم، يعني مش حاخدها." },
+    { "id": "a1-06-d09", "type": "cloze", "g": "a1-06-g02", "de": "Das Bett ist ___ klein.", "answer": ["zu"], "options": ["zu", "sehr", "auch"], "ar": "السرير صغير زيادة عن اللزوم، مش حينفعني.", "why": "فيه مشكلة، فـ {{zu}} مش {{sehr}}." },
+    { "id": "a1-06-d10", "type": "translate", "g": "a1-06-g02", "ar": "الشقة هادية بس غالية.", "answer": ["Die Wohnung ist ruhig, aber teuer.", "Die Wohnung ist ruhig, aber sie ist teuer."], "why": "{{ruhig}} و {{teuer}} من غير نهاية بعد {{ist}}." },
+    { "id": "a1-06-d11", "type": "cloze", "g": "a1-06-g03", "de": "Der Kühlschrank ist ___ Küche.", "answer": ["in der"], "options": ["in der", "im", "auf dem"], "ar": "التلاجة في المطبخ.", "why": "{{die Küche}} مؤنث ← {{in der Küche}}." },
+    { "id": "a1-06-d12", "type": "cloze", "g": "a1-06-g03", "de": "Das Sofa ist ___ Wohnzimmer.", "answer": ["im"], "options": ["im", "in der", "in das"], "ar": "الكنبة في الصالة.", "why": "{{das Wohnzimmer}} محايد ← {{in dem}} = {{im}}." },
+    { "id": "a1-06-d13", "type": "choice", "g": "a1-06-g03", "q": { "ar": "صاحبك بيدوّر عليك وإنت قاعد في البلكونة. تقول له إيه؟" }, "options": ["Ich bin auf dem Balkon.", "Ich bin im Balkon.", "Ich bin in der Balkon."], "answer": 0, "why": "البلكونة بالألماني بـ {{auf}}، و {{der Balkon}} مذكر ← {{auf dem}}." },
+    { "id": "a1-06-d14", "type": "translate", "g": "a1-06-g03", "ar": "الدولاب في أوضة النوم.", "answer": ["Der Schrank ist im Schlafzimmer.", "Im Schlafzimmer ist der Schrank."], "why": "{{das Schlafzimmer}} محايد ← {{im Schlafzimmer}}." },
+    { "id": "a1-06-d15", "type": "order", "g": "a1-06-g03", "tokens": ["Der", "Stuhl", "ist", "auf", "dem", "Balkon."], "ar": "الكرسي في البلكونة.", "why": "{{der Balkon}} مذكر، والبلكونة بـ {{auf}} ← {{auf dem Balkon}}." },
+    { "id": "a1-06-d16", "type": "order", "tokens": ["In", "der", "Wohnung", "gibt", "es", "keinen", "Balkon."], "ar": "مافيش بلكونة في الشقة.", "why": "المكان الأول، بعده {{gibt}}، بعده {{es}}، و {{Balkon}} مذكر ← {{keinen}}." },
+    { "id": "a1-06-d17", "type": "translate", "ar": "أنا بدوّر على شقة في برلين.", "answer": ["Ich suche eine Wohnung in Berlin.", "In Berlin suche ich eine Wohnung."], "why": "{{suchen}} بعده الحاجة على طول من غير حرف جر." },
+    { "id": "a1-06-d18", "type": "translate", "ar": "الإيجار كام؟", "answer": ["Wie hoch ist die Miete?", "Was kostet die Miete?", "Wie viel kostet die Miete?"] }
+  ],
+  "dialogue": {
+    "title": { "de": "Die Wohnungsbesichtigung", "ar": "بنتفرج على شقة" },
+    "voices": { "V": "f", "M": "m" },
+    "lines": [
+      { "s": "V", "de": "Guten Tag! Sind Sie Herr Mansour?", "ar": "نهارك سعيد! حضرتك أستاذ منصور؟" },
+      { "s": "M", "de": "Ja, guten Tag, Frau Schneider! Ich bin Arzt hier in der Klinik.", "ar": "أيوه، نهارك سعيد يا مدام شنايدر! أنا دكتور هنا في المستشفى." },
+      { "s": "V", "de": "Kommen Sie herein! Das ist das Wohnzimmer.", "ar": "اتفضل ادخل! دي الصالة." },
+      { "s": "M", "de": "Oh, das Wohnzimmer ist sehr hell!", "ar": "الله، الصالة منوّرة أوي!" },
+      { "s": "V", "de": "Ja, es gibt zwei Fenster und einen Balkon.", "ar": "أيوه، فيه شباكين وبلكونة." },
+      { "s": "M", "de": "Schön! Und wo ist die Küche?", "ar": "حلو! والمطبخ فين؟" },
+      { "s": "V", "de": "Hier. Die Küche ist neu. Es gibt einen Kühlschrank, aber keine Waschmaschine.", "ar": "هنا. المطبخ جديد. فيه تلاجة، بس مافيش غسالة." },
+      { "s": "M", "de": "Kein Problem. Und das Schlafzimmer?", "ar": "مش مشكلة. وأوضة النوم؟" },
+      { "s": "V", "de": "Das Schlafzimmer ist klein, aber sehr ruhig.", "ar": "أوضة النوم صغيرة، بس هادية أوي." },
+      { "s": "M", "de": "Ist die Wohnung möbliert?", "ar": "الشقة مفروشة؟" },
+      { "s": "V", "de": "Ja. Es gibt ein Bett, ein Sofa, einen Tisch und zwei Stühle.", "ar": "أيوه. فيه سرير وكنبة وترابيزة وكرسيين." },
+      { "s": "M", "de": "Wie hoch ist die Miete?", "ar": "الإيجار كام؟" },
+      { "s": "V", "de": "Die Miete ist 650 Euro. Die Nebenkosten sind 150 Euro.", "ar": "الإيجار 650 يورو، والمصاريف التانية 150 يورو." },
+      { "s": "M", "de": "Das ist nicht billig, aber auch nicht zu teuer. Wann ist die Wohnung frei?", "ar": "ده مش رخيص، بس برضه مش غالي زيادة. الشقة حتفضى إمتى؟" },
+      { "s": "V", "de": "Die Wohnung ist jetzt frei.", "ar": "الشقة فاضية دلوقتي." },
+      { "s": "M", "de": "Sehr gut. Die Wohnung gefällt mir. Ich nehme die Wohnung!", "ar": "كويس أوي. الشقة عاجباني. أنا حاخدها!" }
+    ]
+  },
+  "pron": [
+    {
+      "focus": "s / sch / st",
+      "explain": [
+        "الـ {{s}} في أول الكلمة أو المقطع قبل حرف متحرك بتتنطق «ز»: {{Sofa}}، {{suchen}}، {{Sohn}}. في آخر الكلمة بتتنطق «س»: {{Haus}}، {{Bus}}.",
+        "{{sch}} دايماً «ش»: {{schön}}، {{Schrank}}، {{Tisch}}. وفي أول الكلمة {{st}} و {{sp}} بيتنطقوا «شت» و«شب»: {{Stuhl}}، {{Stadt}}، {{sprechen}}. اللي بيقرا بالإنجليزي بيقول «ستول» و«سوفا»، وده غلط."
+      ],
+      "pairs": [["Sohn", "schon"], ["Tasse", "Tasche"]],
+      "words": ["Sofa", "suchen", "Haus", "schön", "Schrank", "Tisch", "Stuhl", "Schlafzimmer"]
+    },
+    {
+      "focus": "b / d / g am Wortende",
+      "explain": [
+        "في آخر الكلمة {{b}} و {{d}} و {{g}} بيتنطقوا ناشفين زي {{p}} و {{t}} و {{k}}: {{Bad}} زي «بات»، {{Tag}} زي «تاك»، {{halb}} آخرها زي {{p}} الإنجليزي.",
+        "لما ييجي بعدهم حرف متحرك الصوت الطري بيرجع: {{Bäder}} بـ «د»، {{Tage}} بـ «ج» القاهرية."
+      ],
+      "pairs": [["Bad", "Bäder"], ["Tag", "Tage"], ["Freund", "Freunde"]],
+      "words": ["Bad", "Tag", "und", "halb", "Abend", "Freund"]
+    }
+  ],
+  "culture": [
+    "في إعلانات الشقق حتلاقي {{Kaltmiete}} (الإيجار لوحده) و {{Warmmiete}} (الإيجار + {{Nebenkosten}} زي التدفئة والمية). اسأل دايماً عن الـ {{Warmmiete}}. وصاحب الشقة بياخد تأمين اسمه {{Kaution}}، ممكن يوصل لحد 3 شهور من الـ {{Kaltmiete}}.",
+    "{{2-Zimmer-Wohnung}} يعني أوضتين والصالة محسوبة منهم، والمطبخ والحمام مش محسوبين؛ يعني اللي بنسميه في مصر «أوضة وصالة». وكتير من الشقق بتتأجر من غير مطبخ ولا لمبات خالص، فاسأل: {{Gibt es eine Küche?}}",
+    "أول ما تسكن لازم تسجّل عنوانك في الـ {{Bürgeramt}} في خلال أسبوعين ({{Anmeldung}})، ومعاك ورقة من صاحب الشقة اسمها {{Wohnungsgeberbestätigung}}. من غيرها حاجات كتير بتتعطل زي حساب البنك. وكتير من المستشفيات عندها سكن للموظفين الجداد ({{Personalwohnheim}})، اسأل عليه قبل ما توصل."
+  ]
+}

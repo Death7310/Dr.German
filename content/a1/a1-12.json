@@ -1,0 +1,1248 @@
+{
+  "id": "a1-12",
+  "track": "general",
+  "level": "A1",
+  "title": {
+    "de": "Termine, Formulare, Reisen",
+    "ar": "مواعيد واستمارات وسفر",
+    "en": "Appointments, forms, travel"
+  },
+  "goals": [
+    {
+      "ar": "تاخد ميعاد وتأجّله أو تلغيه، في التليفون أو على الشباك."
+    },
+    {
+      "ar": "تملا استمارة: الاسم، تاريخ ومكان الميلاد، الجنسية، والإمضا."
+    },
+    {
+      "ar": "تقول التاريخ، وتقول من إمتى بتعمل حاجة بـ {{seit}} و {{vor}} و {{ab}}."
+    },
+    {
+      "ar": "تتكلم عن السفر والجو والفصول، وتعرف امتحان {{A1}} شكله إيه."
+    }
+  ],
+  "vocab": [
+    {
+      "id": "a1-12-v01",
+      "de": "vereinbaren",
+      "pos": "v",
+      "forms": "ich vereinbare, du vereinbarst, er vereinbart",
+      "ar": "يتفق على (ميعاد)",
+      "en": "to arrange (an appointment)",
+      "ex": {
+        "de": "Wann können wir einen Termin vereinbaren?",
+        "ar": "إمتى نقدر نحدد ميعاد؟",
+        "en": "When can we arrange an appointment?"
+      },
+      "note": "بتيجي دايماً مع {{Termin}}: {{einen Termin vereinbaren}} = تاخد ميعاد. الفعل مابيتفصلش."
+    },
+    {
+      "id": "a1-12-v02",
+      "de": "absagen",
+      "pos": "v",
+      "forms": "ich sage ab, du sagst ab, er sagt ab",
+      "ar": "يلغي (ميعاد)",
+      "en": "to cancel",
+      "ex": {
+        "de": "Frau Weber sagt den Termin ab.",
+        "ar": "مدام فيبر بتلغي الميعاد.",
+        "en": "Mrs Weber is cancelling the appointment."
+      },
+      "note": "فعل منفصل زي {{anrufen}}: {{ab}} بتروح آخر الجملة."
+    },
+    {
+      "id": "a1-12-v03",
+      "de": "verschieben",
+      "pos": "v",
+      "forms": "ich verschiebe, du verschiebst, er verschiebt",
+      "ar": "يأجّل / يغيّر ميعاد",
+      "en": "to postpone / reschedule",
+      "ex": {
+        "de": "Der Arzt verschiebt den Termin.",
+        "ar": "الدكتور بيأجّل الميعاد.",
+        "en": "The doctor is rescheduling the appointment."
+      },
+      "note": "مش منفصل: {{ver-}} بتفضل لازقة في الفعل."
+    },
+    {
+      "id": "a1-12-v04",
+      "de": "das Formular",
+      "pos": "n",
+      "g": "n",
+      "pl": "die Formulare",
+      "ar": "استمارة",
+      "en": "form",
+      "ex": {
+        "de": "Das Formular ist nur auf Deutsch.",
+        "ar": "الاستمارة بالألماني بس.",
+        "en": "The form is only in German."
+      }
+    },
+    {
+      "id": "a1-12-v05",
+      "de": "ausfüllen",
+      "pos": "v",
+      "forms": "ich fülle aus, du füllst aus, er füllt aus",
+      "ar": "يملا (استمارة)",
+      "en": "to fill in",
+      "ex": {
+        "de": "Ich fülle das Formular aus.",
+        "ar": "أنا بملا الاستمارة.",
+        "en": "I am filling in the form."
+      },
+      "note": "فعل منفصل: {{Füllen Sie bitte das Formular aus.}}"
+    },
+    {
+      "id": "a1-12-v06",
+      "de": "der Vorname",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Vornamen",
+      "ar": "الاسم الأول",
+      "en": "first name",
+      "ex": {
+        "de": "Mein Vorname ist Omar.",
+        "ar": "اسمي الأول عمر.",
+        "en": "My first name is Omar."
+      },
+      "note": "اكتب هنا اسمك إنت بس، من غير اسم الأب والجد."
+    },
+    {
+      "id": "a1-12-v07",
+      "de": "der Familienname",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Familiennamen",
+      "ar": "اسم العيلة",
+      "en": "surname",
+      "ex": {
+        "de": "Mein Familienname ist Hassan.",
+        "ar": "اسم عيلتي حسن.",
+        "en": "My surname is Hassan."
+      },
+      "note": "ساعات مكتوب {{Nachname}}، نفس المعنى. اكتبه بالظبط زي الباسبور."
+    },
+    {
+      "id": "a1-12-v08",
+      "de": "das Geburtsdatum",
+      "pos": "n",
+      "g": "n",
+      "pl": "die Geburtsdaten",
+      "ar": "تاريخ الميلاد",
+      "en": "date of birth",
+      "ex": {
+        "de": "Wie ist Ihr Geburtsdatum?",
+        "ar": "تاريخ ميلاد حضرتك إيه؟",
+        "en": "What is your date of birth?"
+      }
+    },
+    {
+      "id": "a1-12-v09",
+      "de": "der Geburtsort",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Geburtsorte",
+      "ar": "مكان الميلاد",
+      "en": "place of birth",
+      "ex": {
+        "de": "Mein Geburtsort ist Alexandria.",
+        "ar": "أنا مولود في إسكندرية.",
+        "en": "My place of birth is Alexandria."
+      }
+    },
+    {
+      "id": "a1-12-v10",
+      "de": "die Staatsangehörigkeit",
+      "pos": "n",
+      "g": "f",
+      "pl": "die Staatsangehörigkeiten",
+      "ar": "الجنسية",
+      "en": "nationality / citizenship",
+      "ex": {
+        "de": "Staatsangehörigkeit: ägyptisch.",
+        "ar": "الجنسية: مصري.",
+        "en": "Nationality: Egyptian."
+      },
+      "note": "على الاستمارة بتكتب الصفة بحرف صغير: {{ägyptisch}}، مش {{Ägypten}}."
+    },
+    {
+      "id": "a1-12-v11",
+      "de": "die Unterschrift",
+      "pos": "n",
+      "g": "f",
+      "pl": "die Unterschriften",
+      "ar": "الإمضا",
+      "en": "signature",
+      "ex": {
+        "de": "Ihre Unterschrift, bitte.",
+        "ar": "إمضا حضرتك لو سمحت.",
+        "en": "Your signature, please."
+      }
+    },
+    {
+      "id": "a1-12-v12",
+      "de": "unterschreiben",
+      "pos": "v",
+      "forms": "ich unterschreibe, du unterschreibst, er unterschreibt",
+      "ar": "يمضي",
+      "en": "to sign",
+      "ex": {
+        "de": "Ich unterschreibe das Formular.",
+        "ar": "أنا بمضي الاستمارة.",
+        "en": "I am signing the form."
+      },
+      "note": "مش منفصل: {{Ich unterschreibe}}، مش {{Ich schreibe unter}}."
+    },
+    {
+      "id": "a1-12-v13",
+      "de": "der Pass",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Pässe",
+      "ar": "الباسبور",
+      "en": "passport",
+      "ex": {
+        "de": "Hier ist mein Pass.",
+        "ar": "اتفضل، ده الباسبور بتاعي.",
+        "en": "Here is my passport."
+      }
+    },
+    {
+      "id": "a1-12-v14",
+      "de": "der Ausweis",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Ausweise",
+      "ar": "بطاقة / إثبات شخصية",
+      "en": "ID card",
+      "ex": {
+        "de": "Haben Sie einen Ausweis?",
+        "ar": "حضرتك معاك بطاقة؟",
+        "en": "Do you have an ID?"
+      },
+      "note": "أي كارنيه فيه صورتك واسمك. للأجنبي الباسبور بيكفي غالباً."
+    },
+    {
+      "id": "a1-12-v15",
+      "de": "das Visum",
+      "pos": "n",
+      "g": "n",
+      "pl": "die Visa",
+      "ar": "الفيزا / التأشيرة",
+      "en": "visa",
+      "ex": {
+        "de": "Ich brauche ein Visum für Deutschland.",
+        "ar": "أنا محتاج فيزا لألمانيا.",
+        "en": "I need a visa for Germany."
+      },
+      "note": "الجمع شاذ: {{die Visa}}. والـ {{V}} هنا بتتنطق «ڤ»."
+    },
+    {
+      "id": "a1-12-v17",
+      "de": "der Flug",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Flüge",
+      "ar": "الرحلة (بالطيارة)",
+      "en": "flight",
+      "ex": {
+        "de": "Der Flug nach Kairo ist um acht.",
+        "ar": "طيارة القاهرة الساعة 8.",
+        "en": "The flight to Cairo is at eight."
+      }
+    },
+    {
+      "id": "a1-12-v18",
+      "de": "das Gepäck",
+      "pos": "n",
+      "g": "n",
+      "pl": "-",
+      "ar": "الشنط (العفش)",
+      "en": "luggage",
+      "ex": {
+        "de": "Wo ist mein Gepäck?",
+        "ar": "الشنط بتاعتي فين؟",
+        "en": "Where is my luggage?"
+      },
+      "note": "مفرد دايماً، حتى لو معاك 3 شنط: {{Das Gepäck ist schwer}}."
+    },
+    {
+      "id": "a1-12-v19",
+      "de": "der Koffer",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Koffer",
+      "ar": "شنطة السفر",
+      "en": "suitcase",
+      "ex": {
+        "de": "Der Koffer ist zu groß.",
+        "ar": "الشنطة كبيرة زيادة عن اللزوم.",
+        "en": "The suitcase is too big."
+      },
+      "note": "الجمع زي المفرد، والأداة بس اللي بتتغير: {{der Koffer}} ← {{die Koffer}}."
+    },
+    {
+      "id": "a1-12-v20",
+      "de": "das Hotel",
+      "pos": "n",
+      "g": "n",
+      "pl": "die Hotels",
+      "ar": "الفندق",
+      "en": "hotel",
+      "ex": {
+        "de": "Das Hotel ist neu und ruhig.",
+        "ar": "الفندق جديد وهادي.",
+        "en": "The hotel is new and quiet."
+      }
+    },
+    {
+      "id": "a1-12-v21",
+      "de": "reservieren",
+      "pos": "v",
+      "forms": "ich reserviere, du reservierst, er reserviert",
+      "ar": "يحجز",
+      "en": "to book / reserve",
+      "ex": {
+        "de": "Ich möchte ein Zimmer reservieren.",
+        "ar": "عايز أحجز أوضة.",
+        "en": "I would like to book a room."
+      }
+    },
+    {
+      "id": "a1-12-v22",
+      "de": "das Wetter",
+      "pos": "n",
+      "g": "n",
+      "pl": "-",
+      "ar": "الجو",
+      "en": "weather",
+      "ex": {
+        "de": "Das Wetter ist heute sehr schön.",
+        "ar": "الجو حلو أوي النهارده.",
+        "en": "The weather is very nice today."
+      }
+    },
+    {
+      "id": "a1-12-v23",
+      "de": "die Sonne",
+      "pos": "n",
+      "g": "f",
+      "pl": "die Sonnen",
+      "ar": "الشمس",
+      "en": "sun",
+      "ex": {
+        "de": "In Ägypten gibt es viel Sonne.",
+        "ar": "في مصر فيه شمس كتير.",
+        "en": "There is a lot of sun in Egypt."
+      }
+    },
+    {
+      "id": "a1-12-v24",
+      "de": "der Regen",
+      "pos": "n",
+      "g": "m",
+      "pl": "-",
+      "ar": "المطر",
+      "en": "rain",
+      "ex": {
+        "de": "Ich mag keinen Regen.",
+        "ar": "أنا مابحبش المطر.",
+        "en": "I don't like rain."
+      }
+    },
+    {
+      "id": "a1-12-v25",
+      "de": "der Schnee",
+      "pos": "n",
+      "g": "m",
+      "pl": "-",
+      "ar": "التلج",
+      "en": "snow",
+      "ex": {
+        "de": "Im Winter gibt es oft Schnee.",
+        "ar": "في الشتا غالباً بيبقى فيه تلج.",
+        "en": "There is often snow in winter."
+      }
+    },
+    {
+      "id": "a1-12-v26",
+      "de": "warm",
+      "pos": "adj",
+      "ar": "دافي",
+      "en": "warm",
+      "ex": {
+        "de": "Im Sommer ist es warm.",
+        "ar": "في الصيف الجو بيبقى دافي.",
+        "en": "In summer it is warm."
+      },
+      "note": "الحر الجامد بتاع أغسطس في مصر اسمه {{heiß}}، مش {{warm}}."
+    },
+    {
+      "id": "a1-12-v27",
+      "de": "kalt",
+      "pos": "adj",
+      "ar": "برد / ساقع",
+      "en": "cold",
+      "ex": {
+        "de": "Heute ist es sehr kalt.",
+        "ar": "الدنيا برد أوي النهارده.",
+        "en": "It is very cold today."
+      },
+      "note": "عن الجو بتقول {{Es ist kalt}}، وعن نفسك {{Mir ist kalt}} (أنا بردان)، مش {{Ich bin kalt}}."
+    },
+    {
+      "id": "a1-12-v28",
+      "de": "der Frühling",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Frühlinge",
+      "ar": "الربيع",
+      "en": "spring",
+      "ex": {
+        "de": "Im Frühling ist das Wetter schön.",
+        "ar": "في الربيع الجو بيبقى حلو.",
+        "en": "In spring the weather is nice."
+      },
+      "note": "الفصول الأربعة مذكر: {{der Frühling}}، {{der Sommer}}، {{der Herbst}}، {{der Winter}}. ومعاهم {{im}}."
+    },
+    {
+      "id": "a1-12-v29",
+      "de": "der Sommer",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Sommer",
+      "ar": "الصيف",
+      "en": "summer",
+      "ex": {
+        "de": "Im Sommer fahre ich nach Ägypten.",
+        "ar": "في الصيف بسافر مصر.",
+        "en": "In summer I go to Egypt."
+      }
+    },
+    {
+      "id": "a1-12-v30",
+      "de": "der Herbst",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Herbste",
+      "ar": "الخريف",
+      "en": "autumn",
+      "ex": {
+        "de": "Im Herbst gibt es viel Regen.",
+        "ar": "في الخريف الدنيا بتمطر كتير.",
+        "en": "There is a lot of rain in autumn."
+      }
+    },
+    {
+      "id": "a1-12-v31",
+      "de": "der Winter",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Winter",
+      "ar": "الشتا",
+      "en": "winter",
+      "ex": {
+        "de": "Der Winter in Deutschland ist lang.",
+        "ar": "الشتا في ألمانيا طويل.",
+        "en": "Winter in Germany is long."
+      }
+    },
+    {
+      "id": "a1-12-v32",
+      "de": "der Monat",
+      "pos": "n",
+      "g": "m",
+      "pl": "die Monate",
+      "ar": "شهر",
+      "en": "month",
+      "ex": {
+        "de": "Ich bin seit einem Monat hier.",
+        "ar": "بقالي شهر هنا.",
+        "en": "I have been here for a month."
+      },
+      "note": "الشهور كلها مذكر: {{der Januar}}، {{der Mai}}، {{der Dezember}}."
+    },
+    {
+      "id": "a1-12-v33",
+      "de": "das Datum",
+      "pos": "n",
+      "g": "n",
+      "pl": "die Daten",
+      "ar": "التاريخ (اليوم والشهر)",
+      "en": "date",
+      "ex": {
+        "de": "Schreiben Sie bitte das Datum hier.",
+        "ar": "اكتب التاريخ هنا لو سمحت.",
+        "en": "Please write the date here."
+      },
+      "note": "مش «تاريخ» بمعنى الماضي والتاريخ القديم؛ ده اسمه {{die Geschichte}}."
+    },
+    {
+      "id": "a1-12-v35",
+      "de": "seit",
+      "pos": "prep",
+      "ar": "من (ولسه مستمر) / بقالي",
+      "en": "since / for",
+      "ex": {
+        "de": "Er wohnt seit 2023 in Köln.",
+        "ar": "هو ساكن في كولونيا من 2023.",
+        "en": "He has lived in Cologne since 2023."
+      }
+    }
+  ],
+  "phrases": [
+    {
+      "id": "a1-12-p01",
+      "de": "Ich möchte einen Termin vereinbaren.",
+      "ar": "عايز آخد ميعاد.",
+      "en": "I would like to make an appointment."
+    },
+    {
+      "id": "a1-12-p02",
+      "de": "Passt Ihnen Dienstag um zehn Uhr?",
+      "ar": "التلات الساعة 10 يناسب حضرتك؟",
+      "en": "Does Tuesday at ten suit you?"
+    },
+    {
+      "id": "a1-12-p03",
+      "de": "Ich muss den Termin leider absagen.",
+      "ar": "للأسف لازم ألغي الميعاد.",
+      "en": "Unfortunately I have to cancel the appointment."
+    },
+    {
+      "id": "a1-12-p04",
+      "de": "Kann ich den Termin verschieben?",
+      "ar": "ممكن أأجّل الميعاد؟",
+      "en": "Can I reschedule the appointment?"
+    },
+    {
+      "id": "a1-12-p05",
+      "de": "Können Sie mir helfen?",
+      "ar": "ممكن حضرتك تساعدني؟",
+      "en": "Can you help me?"
+    },
+    {
+      "id": "a1-12-p06",
+      "de": "Können Sie das bitte buchstabieren?",
+      "ar": "ممكن حضرتك تقولها حرف حرف؟",
+      "en": "Could you spell that, please?"
+    },
+    {
+      "id": "a1-12-p07",
+      "de": "Wann sind Sie geboren?",
+      "ar": "حضرتك مولود إمتى؟",
+      "en": "When were you born?"
+    },
+    {
+      "id": "a1-12-p08",
+      "de": "Ich bin am zwölften März 1990 geboren.",
+      "ar": "أنا مولود يوم 12 مارس 1990.",
+      "en": "I was born on the twelfth of March 1990.",
+      "alt": [
+        "Ich bin am 12. März 1990 geboren."
+      ]
+    },
+    {
+      "id": "a1-12-p09",
+      "de": "Welches Datum ist heute?",
+      "ar": "النهارده كام في الشهر؟",
+      "en": "What is the date today?"
+    },
+    {
+      "id": "a1-12-p10",
+      "de": "Heute ist der erste Dezember.",
+      "ar": "النهارده 1 ديسمبر.",
+      "en": "Today is the first of December.",
+      "alt": [
+        "Heute ist der 1. Dezember."
+      ]
+    },
+    {
+      "id": "a1-12-p11",
+      "de": "Unterschreiben Sie bitte hier unten.",
+      "ar": "امضي هنا تحت لو سمحت.",
+      "en": "Please sign down here."
+    },
+    {
+      "id": "a1-12-p12",
+      "de": "Ich habe ein Zimmer reserviert.",
+      "ar": "أنا حاجز أوضة.",
+      "en": "I have booked a room."
+    },
+    {
+      "id": "a1-12-p13",
+      "de": "Wie ist das Wetter?",
+      "ar": "الجو عامل إيه؟",
+      "en": "What is the weather like?"
+    },
+    {
+      "id": "a1-12-p14",
+      "de": "Es regnet.",
+      "ar": "الدنيا بتمطر.",
+      "en": "It is raining."
+    },
+    {
+      "id": "a1-12-p15",
+      "de": "Es schneit.",
+      "ar": "التلج نازل.",
+      "en": "It is snowing."
+    },
+    {
+      "id": "a1-12-p16",
+      "de": "Die Sonne scheint.",
+      "ar": "الشمس طالعة.",
+      "en": "The sun is shining."
+    },
+    {
+      "id": "a1-12-p17",
+      "de": "Gute Reise!",
+      "ar": "توصل بالسلامة!",
+      "en": "Have a good trip!"
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-12-g01",
+      "title": {
+        "de": "seit, vor, ab, bis",
+        "ar": "من إمتى ولحد إمتى"
+      },
+      "explain": [
+        "أربع كلمات بيقولوا الحاجة بدأت إمتى أو حتخلص إمتى: {{seit}} = من وقت كذا ولسه مستمرة (بقالي). {{vor}} = من كذا وخلصت خلاص. {{ab}} = ابتداءً من، بداية من دلوقتي أو في المستقبل. {{bis}} = لحد.",
+        "{{seit}} و {{vor}} بياخدوا {{Dativ}} زي {{mit}}: {{seit einem Jahr}}، {{seit einer Woche}}، {{vor einem Monat}}. وفي الجمع الكلمة بتاخد {{-n}} في الآخر: {{seit drei Monaten}}، {{vor zwei Wochen}}، {{seit fünf Jahren}}.",
+        "أهم نقطة: مع {{seit}} الفعل في المضارع، عشان الحاجة لسه مستمرة: {{Ich wohne seit einem Monat in Köln}}. بالظبط زي المصري «بقالي شهر ساكن في كولونيا». ومع {{vor}} الحاجة خلصت، فبتستخدم الماضي: {{Ich bin vor einem Monat gekommen}}.",
+        "{{ab}} و {{bis}} مع أيام الأسبوع من غير أداة: {{ab Montag}}، {{bis Freitag}}، {{von Montag bis Freitag}}. ومع التاريخ: {{ab dem ersten Juni}}، {{bis zum dritten Mai}}."
+      ],
+      "table": {
+        "head": [
+          "",
+          "Beispiel"
+        ],
+        "rows": [
+          [
+            "seit",
+            "seit drei Monaten"
+          ],
+          [
+            "vor",
+            "vor zwei Wochen"
+          ],
+          [
+            "ab",
+            "ab Montag"
+          ],
+          [
+            "bis",
+            "bis Freitag"
+          ],
+          [
+            "von … bis",
+            "von Montag bis Freitag"
+          ]
+        ]
+      },
+      "contrast": "اللي بيفكر بالإنجليزي بيقول {{Ich habe seit drei Jahren hier gewohnt}} عشان {{I have lived}}. غلط: الألماني بيقول {{Ich wohne seit drei Jahren hier}} بالمضارع. وكلمة {{vor}} بتيجي قبل المدة، مش بعدها زي {{ago}}: {{vor zwei Wochen}}، مش {{zwei Wochen vor}}. وفي المصري كلمة «من» بتقول المعنيين: «من سنة» ممكن تبقى «بقالي سنة» أو «من سنة فاتت». في الألماني لازم تختار: لسه مستمر؟ {{seit}}. خلص؟ {{vor}}.",
+      "examples": [
+        {
+          "de": "Ich lerne seit sechs Monaten Deutsch.",
+          "ar": "بقالي 6 شهور بتعلم ألماني.",
+          "en": "I have been learning German for six months."
+        },
+        {
+          "de": "Ich bin vor zwei Wochen gekommen.",
+          "ar": "أنا جيت من أسبوعين.",
+          "en": "I came two weeks ago."
+        },
+        {
+          "de": "Ab Juni arbeite ich in Köln.",
+          "ar": "من يونيو حشتغل في كولونيا.",
+          "en": "From June I will work in Cologne."
+        },
+        {
+          "de": "Die Praxis ist bis Freitag geschlossen.",
+          "ar": "العيادة قافلة لحد الجمعة.",
+          "en": "The practice is closed until Friday."
+        }
+      ]
+    },
+    {
+      "id": "a1-12-g02",
+      "title": {
+        "de": "mir, dir, Ihnen",
+        "ar": "ليّا، ليك، لحضرتك"
+      },
+      "explain": [
+        "من أول وحدة وإنت بتقول {{Wie geht es Ihnen?}} من غير ما تاخد بالك إن {{Ihnen}} ضمير في حالة {{Dativ}}. فيه أفعال بتاخد {{Dativ}} مش {{Akkusativ}}، وأهمهم دلوقتي: {{helfen}}، {{passen}} (يناسب)، {{gefallen}} (يعجب)، {{schmecken}}، و {{Wie geht es …?}}",
+        "الضماير: {{mir}} (ليّا)، {{dir}} (ليك)، {{ihm}} (ليه)، {{ihr}} (ليها)، {{uns}} (لينا)، {{Ihnen}} (لحضرتك). قارنهم بضماير المفعول اللي خدناها: {{mich}}، {{dich}}، {{ihn}}، {{sie}}.",
+        "مع {{gefallen}} و {{passen}} الجملة ماشية زي المصري بالظبط: «الفندق عاجبني» = {{Das Hotel gefällt mir}}. الحاجة هي الفاعل، والشخص في {{Dativ}}. وعشان كده {{Passt Ihnen Montag?}} = الاتنين يناسب حضرتك؟",
+        "خد بالك: {{ihr}} ليها معنيين: «ليها» في {{Ich helfe ihr}}، و«إنتو» في {{ihr seid}}. الفعل والجملة بيوضّحوا المعنى."
+      ],
+      "table": {
+        "head": [
+          "Nominativ",
+          "Akkusativ",
+          "Dativ"
+        ],
+        "rows": [
+          [
+            "ich",
+            "mich",
+            "mir"
+          ],
+          [
+            "du",
+            "dich",
+            "dir"
+          ],
+          [
+            "er",
+            "ihn",
+            "ihm"
+          ],
+          [
+            "sie",
+            "sie",
+            "ihr"
+          ],
+          [
+            "es",
+            "es",
+            "ihm"
+          ],
+          [
+            "wir",
+            "uns",
+            "uns"
+          ],
+          [
+            "ihr",
+            "euch",
+            "euch"
+          ],
+          [
+            "Sie",
+            "Sie",
+            "Ihnen"
+          ]
+        ]
+      },
+      "contrast": "الغلطة المشهورة: {{Können Sie mich helfen?}}، عشان في الإنجليزي {{help me}} وفي المصري «ساعدني». في الألماني {{helfen}} دايماً مع {{Dativ}}: {{Können Sie mir helfen?}} وغلطة تانية: {{Ich bin gut}} بمعنى «أنا كويس». الألماني بيقول {{Es geht mir gut}} أو {{Mir geht es gut}}. ونفس الحكاية مع البرد: {{Mir ist kalt}} = أنا بردان.",
+      "examples": [
+        {
+          "de": "Können Sie mir helfen?",
+          "ar": "ممكن حضرتك تساعدني؟",
+          "en": "Can you help me?"
+        },
+        {
+          "de": "Das Hotel gefällt mir.",
+          "ar": "الفندق عاجبني.",
+          "en": "I like the hotel."
+        },
+        {
+          "de": "Passt Ihnen Freitag?",
+          "ar": "الجمعة يناسب حضرتك؟",
+          "en": "Does Friday suit you?"
+        },
+        {
+          "de": "Mein Vater ist krank. Ich helfe ihm.",
+          "ar": "أبويا عيان. أنا بساعده.",
+          "en": "My father is ill. I help him."
+        },
+        {
+          "de": "Wie geht es dir?",
+          "ar": "إنت عامل إيه؟",
+          "en": "How are you?"
+        }
+      ]
+    },
+    {
+      "id": "a1-12-g03",
+      "title": {
+        "de": "Das Datum: am dritten Mai",
+        "ar": "التاريخ والأرقام الترتيبية"
+      },
+      "explain": [
+        "في المصري بنقول التاريخ بالرقم العادي: «يوم 3 مايو». في الألماني لازم الرقم الترتيبي (التالت): {{der dritte Mai}}. ولما تكتبه بالأرقام بتحط نقطة بعد الرقم: {{3. Mai}}. النقطة دي معناها «ترتيبي».",
+        "القاعدة: من 1 لـ 19 زوّد {{-te}}: {{vierte}}، {{zehnte}}، {{zwölfte}}. من 20 وطالع زوّد {{-ste}}: {{zwanzigste}}، {{einunddreißigste}}. واحفظ الشواذ: {{erste}}، {{dritte}}، {{siebte}}، و {{achte}} (بـ {{t}} واحدة بس).",
+        "سؤالين وشكلين: «النهارده كام؟» ← {{Heute ist der dritte Mai}} بـ {{-e}}. «إمتى؟» ← {{am dritten Mai}} بـ {{-en}}، عشان {{am}} = {{an dem}} و {{Dativ}}.",
+        "مع الشهر أو الفصل لوحده بتقول {{im}}: {{im Mai}}، {{im Winter}}. مع يوم بالظبط بتقول {{am}}: {{am 3. Mai}}. والسنة بتتقري بالمئات: {{1990}} = {{neunzehnhundertneunzig}}، لكن {{2026}} = {{zweitausendsechsundzwanzig}}.",
+        "على الاستمارة الألمانية التاريخ يوم.شهر.سنة: {{03.05.1990}} يعني 3 مايو، مش 5 مارس زي النظام الأمريكي."
+      ],
+      "table": {
+        "head": [
+          "",
+          "Heute ist der …",
+          "am …"
+        ],
+        "rows": [
+          [
+            "1.",
+            "erste",
+            "ersten"
+          ],
+          [
+            "2.",
+            "zweite",
+            "zweiten"
+          ],
+          [
+            "3.",
+            "dritte",
+            "dritten"
+          ],
+          [
+            "4.",
+            "vierte",
+            "vierten"
+          ],
+          [
+            "7.",
+            "siebte",
+            "siebten"
+          ],
+          [
+            "8.",
+            "achte",
+            "achten"
+          ],
+          [
+            "12.",
+            "zwölfte",
+            "zwölften"
+          ],
+          [
+            "20.",
+            "zwanzigste",
+            "zwanzigsten"
+          ],
+          [
+            "31.",
+            "einunddreißigste",
+            "einunddreißigsten"
+          ]
+        ]
+      },
+      "contrast": "الغلطة الأولى: {{am drei Mai}} بالرقم العادي زي المصري. الصح {{am dritten Mai}}. التانية: النهاية الغلط: {{Heute ist der dritten Mai}}؛ بعد {{der}} بـ {{-e}}، وبعد {{am}} بـ {{-en}}. واللي متعود على الإنجليزي بيكتب {{May 3}} أو {{05/03}}؛ في الألماني اليوم الأول وبعده الشهر دايماً. وماتقولش {{im 1990}}: قول {{1990}} لوحدها: {{Ich bin 1990 geboren}}.",
+      "examples": [
+        {
+          "de": "Heute ist der erste Juni.",
+          "ar": "النهارده 1 يونيو.",
+          "en": "Today is the first of June."
+        },
+        {
+          "de": "Mein Termin ist am vierten Mai.",
+          "ar": "ميعادي يوم 4 مايو.",
+          "en": "My appointment is on the fourth of May."
+        },
+        {
+          "de": "Ich bin am 7. März geboren.",
+          "ar": "أنا مولود يوم 7 مارس.",
+          "en": "I was born on the 7th of March."
+        },
+        {
+          "de": "Im Juli bin ich in Kairo.",
+          "ar": "في يوليو حكون في القاهرة.",
+          "en": "In July I will be in Cairo."
+        }
+      ]
+    }
+  ],
+  "drills": [
+    {
+      "id": "a1-12-d01",
+      "type": "cloze",
+      "g": "a1-12-g01",
+      "de": "Ich wohne ___ drei Monaten in Köln.",
+      "answer": [
+        "seit"
+      ],
+      "options": [
+        "seit",
+        "vor",
+        "ab"
+      ],
+      "ar": "بقالي 3 شهور ساكن في كولونيا.",
+      "why": "لسه ساكن هناك: {{seit}} والفعل في المضارع."
+    },
+    {
+      "id": "a1-12-d02",
+      "type": "cloze",
+      "g": "a1-12-g01",
+      "de": "Er ist ___ zwei Wochen nach Berlin gekommen.",
+      "answer": [
+        "vor"
+      ],
+      "options": [
+        "vor",
+        "seit",
+        "ab"
+      ],
+      "ar": "هو جه برلين من أسبوعين.",
+      "why": "المجي خلص خلاص: {{vor}} مع الماضي."
+    },
+    {
+      "id": "a1-12-d03",
+      "type": "cloze",
+      "g": "a1-12-g01",
+      "de": "___ Montag arbeite ich im Krankenhaus.",
+      "answer": [
+        "Ab"
+      ],
+      "options": [
+        "Ab",
+        "Seit",
+        "Vor"
+      ],
+      "ar": "من الاتنين الجاي حشتغل في المستشفى.",
+      "why": "بداية في المستقبل: {{ab}}."
+    },
+    {
+      "id": "a1-12-d04",
+      "type": "cloze",
+      "g": "a1-12-g01",
+      "de": "Ich lerne seit zwei ___ Deutsch.",
+      "answer": [
+        "Monaten"
+      ],
+      "options": [
+        "Monaten",
+        "Monate",
+        "Monat"
+      ],
+      "ar": "بقالي شهرين بتعلم ألماني.",
+      "why": "بعد {{seit}} {{Dativ}}، والجمع بياخد {{-n}}: {{Monaten}}."
+    },
+    {
+      "id": "a1-12-d05",
+      "type": "translate",
+      "g": "a1-12-g01",
+      "ar": "بقالي سنة ساكن في ألمانيا.",
+      "answer": [
+        "Ich wohne seit einem Jahr in Deutschland.",
+        "Seit einem Jahr wohne ich in Deutschland."
+      ],
+      "why": "{{seit einem Jahr}} والفعل في المضارع، مش في الماضي."
+    },
+    {
+      "id": "a1-12-d06",
+      "type": "cloze",
+      "g": "a1-12-g02",
+      "de": "Entschuldigung, können Sie ___ helfen?",
+      "answer": [
+        "mir"
+      ],
+      "options": [
+        "mir",
+        "mich",
+        "ich"
+      ],
+      "ar": "لو سمحت، ممكن حضرتك تساعدني؟",
+      "why": "{{helfen}} بياخد {{Dativ}}: {{mir}}، مش {{mich}}."
+    },
+    {
+      "id": "a1-12-d07",
+      "type": "cloze",
+      "g": "a1-12-g02",
+      "de": "Herr Hassan, passt ___ Dienstag um zehn Uhr?",
+      "answer": [
+        "Ihnen"
+      ],
+      "options": [
+        "Ihnen",
+        "Sie",
+        "dich"
+      ],
+      "ar": "يا أستاذ حسن، التلات الساعة 10 يناسب حضرتك؟",
+      "why": "{{passen}} بياخد {{Dativ}}، و«حضرتك» في {{Dativ}} = {{Ihnen}}."
+    },
+    {
+      "id": "a1-12-d08",
+      "type": "cloze",
+      "g": "a1-12-g02",
+      "de": "Meine Mutter ist krank. Ich helfe ___.",
+      "answer": [
+        "ihr"
+      ],
+      "options": [
+        "ihr",
+        "sie",
+        "ihm"
+      ],
+      "ar": "أمي عيانة. أنا بساعدها.",
+      "why": "«ليها» في {{Dativ}} = {{ihr}}. {{ihm}} للمذكر."
+    },
+    {
+      "id": "a1-12-d09",
+      "type": "order",
+      "g": "a1-12-g02",
+      "tokens": [
+        "Gefällt",
+        "Ihnen",
+        "das",
+        "Hotel?"
+      ],
+      "ar": "الفندق عاجب حضرتك؟",
+      "why": "سؤال آه/لأ: الفعل الأول، والضمير القصير {{Ihnen}} قبل الاسم."
+    },
+    {
+      "id": "a1-12-d10",
+      "type": "translate",
+      "g": "a1-12-g02",
+      "ar": "إنت ممكن تساعدني؟",
+      "answer": [
+        "Kannst du mir helfen?"
+      ],
+      "why": "مع {{du}}: {{kannst}}، و {{helfen}} مع {{mir}}."
+    },
+    {
+      "id": "a1-12-d11",
+      "type": "cloze",
+      "g": "a1-12-g03",
+      "de": "Heute ist der ___ Mai.",
+      "answer": [
+        "dritte",
+        "3."
+      ],
+      "options": [
+        "dritte",
+        "drei",
+        "dritten"
+      ],
+      "ar": "النهارده 3 مايو.",
+      "why": "بعد {{der}} الرقم الترتيبي بـ {{-e}}: {{dritte}}."
+    },
+    {
+      "id": "a1-12-d12",
+      "type": "cloze",
+      "g": "a1-12-g03",
+      "de": "Mein Termin ist am ___ Juni.",
+      "answer": [
+        "zwanzigsten",
+        "20."
+      ],
+      "options": [
+        "zwanzigsten",
+        "zwanzigste",
+        "zwanzig"
+      ],
+      "ar": "ميعادي يوم 20 يونيو.",
+      "why": "بعد {{am}} النهاية {{-en}}، ومن 20 وطالع {{-st-}}."
+    },
+    {
+      "id": "a1-12-d13",
+      "type": "choice",
+      "g": "a1-12-g03",
+      "q": {
+        "ar": "إزاي تقرا {{am 7. März}}؟"
+      },
+      "options": [
+        "am siebten März",
+        "am sieben März",
+        "am siebte März"
+      ],
+      "answer": 0,
+      "why": "{{siebte}} شاذة، وبعد {{am}} بتبقى {{siebten}}."
+    },
+    {
+      "id": "a1-12-d14",
+      "type": "choice",
+      "g": "a1-12-g03",
+      "q": {
+        "ar": "على استمارة ألمانية مكتوب {{03.05.2026}}. ده يوم إيه؟"
+      },
+      "options": [
+        "der dritte Mai",
+        "der fünfte März"
+      ],
+      "answer": 0,
+      "why": "في ألمانيا اليوم الأول، بعده الشهر، بعده السنة."
+    },
+    {
+      "id": "a1-12-d15",
+      "type": "translate",
+      "g": "a1-12-g03",
+      "ar": "أنا مولود يوم 1 يناير.",
+      "answer": [
+        "Ich bin am ersten Januar geboren.",
+        "Ich bin am 1. Januar geboren."
+      ],
+      "why": "{{am ersten}}، مش {{am eins}}."
+    },
+    {
+      "id": "a1-12-d16",
+      "type": "translate",
+      "ar": "عايز أأجّل الميعاد.",
+      "answer": [
+        "Ich möchte den Termin verschieben.",
+        "Ich will den Termin verschieben."
+      ],
+      "why": "{{verschieben}} في آخر الجملة بعد {{möchte}}."
+    },
+    {
+      "id": "a1-12-d17",
+      "type": "order",
+      "tokens": [
+        "Ich",
+        "fülle",
+        "das",
+        "Formular",
+        "aus."
+      ],
+      "ar": "أنا بملا الاستمارة.",
+      "why": "فعل منفصل: {{fülle}} في المكان التاني و {{aus}} في الآخر."
+    },
+    {
+      "id": "a1-12-d18",
+      "type": "cloze",
+      "de": "Im Winter ist es in Deutschland oft ___.",
+      "answer": [
+        "kalt"
+      ],
+      "options": [
+        "kalt",
+        "warm"
+      ],
+      "ar": "في الشتا الدنيا في ألمانيا غالباً بتبقى برد.",
+      "why": "{{kalt}} = برد، {{warm}} = دافي."
+    }
+  ],
+  "dialogue": {
+    "title": {
+      "de": "Im Bürgeramt",
+      "ar": "في مكتب تسجيل السكن"
+    },
+    "voices": {
+      "B": "f",
+      "H": "m"
+    },
+    "lines": [
+      {
+        "s": "B",
+        "de": "Guten Tag! Wie kann ich Ihnen helfen?",
+        "ar": "نهارك سعيد! أقدر أساعد حضرتك إزاي؟"
+      },
+      {
+        "s": "H",
+        "de": "Guten Tag! Mein Name ist Omar Hassan. Ich habe um neun Uhr einen Termin.",
+        "ar": "نهارك سعيد! اسمي عمر حسن. عندي ميعاد الساعة 9."
+      },
+      {
+        "s": "B",
+        "de": "Ah ja, Herr Hassan. Seit wann sind Sie in Deutschland?",
+        "ar": "آه أيوه، يا أستاذ حسن. حضرتك في ألمانيا من إمتى؟"
+      },
+      {
+        "s": "H",
+        "de": "Seit drei Wochen. Und seit einer Woche wohne ich in Köln.",
+        "ar": "بقالي 3 أسابيع. وبقالي أسبوع ساكن في كولونيا."
+      },
+      {
+        "s": "B",
+        "de": "Und was sind Sie von Beruf?",
+        "ar": "وحضرتك شغلتك إيه؟"
+      },
+      {
+        "s": "H",
+        "de": "Ich bin Arzt. Ab Montag arbeite ich im Krankenhaus.",
+        "ar": "أنا دكتور. من يوم الاتنين حشتغل في المستشفى."
+      },
+      {
+        "s": "B",
+        "de": "Schön! Ihren Pass, bitte.",
+        "ar": "حلو! الباسبور بتاع حضرتك لو سمحت."
+      },
+      {
+        "s": "H",
+        "de": "Hier, bitte.",
+        "ar": "اتفضلي."
+      },
+      {
+        "s": "B",
+        "de": "Danke. Füllen Sie bitte dieses Formular aus.",
+        "ar": "شكراً. حضرتك تملا الاستمارة دي لو سمحت."
+      },
+      {
+        "s": "H",
+        "de": "Entschuldigung, können Sie mir helfen? Was ist „Staatsangehörigkeit“?",
+        "ar": "لو سمحتي، ممكن حضرتك تساعديني؟ يعني إيه «{{Staatsangehörigkeit}}»؟"
+      },
+      {
+        "s": "B",
+        "de": "Das ist Ihr Land. Sie schreiben hier „ägyptisch“.",
+        "ar": "دي بلد حضرتك. حضرتك تكتب هنا «مصري»."
+      },
+      {
+        "s": "H",
+        "de": "Danke. Und das Geburtsdatum? Ich bin am dritten Mai 1990 geboren.",
+        "ar": "شكراً. وتاريخ الميلاد؟ أنا مولود يوم 3 مايو 1990."
+      },
+      {
+        "s": "B",
+        "de": "Dann schreiben Sie hier: 03.05.1990. Und unten unterschreiben Sie, bitte.",
+        "ar": "يبقى حضرتك تكتب هنا: 03.05.1990. وتمضي تحت لو سمحت."
+      },
+      {
+        "s": "H",
+        "de": "So, fertig. Es ist sehr kalt heute, oder?",
+        "ar": "كده خلصت. الجو برد أوي النهارده، مش كده؟"
+      },
+      {
+        "s": "B",
+        "de": "Ja, im Winter ist es in Köln oft kalt. Auf Wiedersehen, Herr Hassan!",
+        "ar": "أيوه، في الشتا كولونيا غالباً بتبقى برد. مع السلامة يا أستاذ حسن!"
+      },
+      {
+        "s": "H",
+        "de": "Auf Wiedersehen und vielen Dank!",
+        "ar": "مع السلامة، وشكراً جزيلاً!"
+      }
+    ]
+  },
+  "pron": [
+    {
+      "focus": "v = f",
+      "explain": [
+        "في الكلمات الألمانية الأصلية حرف {{v}} بيتنطق «ف»، زي {{f}} بالظبط: {{vier}}، {{Vater}}، {{Vorname}}، {{vor}}، {{verschieben}}، {{vereinbaren}}.",
+        "في الكلمات اللي جاية من لغات تانية بيتنطق «ڤ» زي الإنجليزي: {{Visum}}، {{November}}. لو مش متأكد، ابدأ بـ «ف»؛ ده الأغلب."
+      ],
+      "words": [
+        "vier",
+        "Vater",
+        "Vorname",
+        "vor",
+        "verschieben",
+        "Visum",
+        "November"
+      ]
+    },
+    {
+      "focus": "ver- · unter-",
+      "explain": [
+        "{{ver-}} عمرها ما بتاخد الضغط، وبتتنطق خفيفة «فِر». الضغط على اللي بعدها: {{verSCHIEben}}، {{verEINbaren}}.",
+        "قارنها بالأفعال المنفصلة، الضغط فيها على أولها: {{ABsagen}}، {{AUSfüllen}}. وفي {{unterschreiben}} الضغط على {{SCHREI}}، وده نفسه علامة إن الفعل مابيتفصلش: {{Ich unterschreibe}}."
+      ],
+      "pairs": [
+        [
+          "verschieben",
+          "absagen"
+        ],
+        [
+          "unterschreiben",
+          "ausfüllen"
+        ]
+      ],
+      "words": [
+        "verschieben",
+        "vereinbaren",
+        "absagen",
+        "ausfüllen",
+        "unterschreiben"
+      ]
+    }
+  ],
+  "culture": [
+    "في ألمانيا كل حاجة بـ {{Termin}}: الدكتور، الـ {{Bürgeramt}}، مكتب الأجانب ({{Ausländerbehörde}})، البنك. لو مش حتقدر تروح، الغي أو أجّل بدري بتليفون أو إيميل. عيادات كتير بتاخد فلوس على الميعاد اللي ماتلغاش. والتأخير بيتشاف قلة احترام، فلو حتتأخر اتصل وقول.",
+    "أول ما تسكن في شقة لازم تسجّل عنوانك في الـ {{Bürgeramt}} في خلال أسبوعين، وده اسمه {{Anmeldung}}. خد الباسبور وورقة من صاحب الشقة. وفي الاستمارات اكتب بحروف كبيرة واضحة، واكتب اسمك واسم العيلة بالظبط زي الباسبور، من غير ما تزوّد اسم الأب أو الجد.",
+    "امتحان {{Start Deutsch 1}} ({{A1}}) فيه أربع أجزاء: سماع، قراية، كتابة، وكلام. في الكتابة بتملا استمارة وتكتب رسالة قصيرة (إيميل أو ورقة) حوالي 30 كلمة. وفي الكلام بتعرّف نفسك (الاسم، السن، البلد، السكن، اللغات، الشغل)، وبعدين تسأل وتجاوب، وتطلب حاجة بأدب زي {{Können Sie mir helfen?}} المواعيد والتواريخ والجو مواضيع بتيجي كتير."
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "med-01",
+  "track": "medical",
+  "level": "MED",
+  "title": { "de": "Im Krankenhaus: Menschen und Stationen", "ar": "في المستشفى: الناس والأقسام", "en": "In the hospital: people and wards" },
+  "goals": [
+    { "ar": "تعرّف نفسك على القسم وعلى التليفون: اسمك ووظيفتك وقسمك." },
+    { "ar": "تعرف الوظايف والأقسام في المستشفى الألماني، باسمها اللي المريض بيقوله واسمها الطبي." },
+    { "ar": "تستخدم حرف الجر الصح مع أماكن المستشفى: {{auf Station}}، {{in der Notaufnahme}}، {{im OP}}، {{zur Visite}}." },
+    { "ar": "تنادي المريض والممرضة والاستشاري ورئيس القسم بالطريقة اللي تناسب كل واحد." }
+  ],
+  "vocab": [
+    { "id": "med-01-v01", "de": "die Station", "pos": "n", "g": "f", "pl": "die Stationen", "ar": "القسم (الداخلي) / العنبر", "en": "ward", "ex": { "de": "Herr Becker liegt auf Station 3.", "ar": "الأستاذ بيكر نايم في قسم 3.", "en": "Mr Becker is on ward 3." }, "note": "{{die Station}} = المكان اللي فيه السراير. التخصص نفسه اسمه {{die Abteilung}} أو {{die Klinik}}." },
+    { "id": "med-01-v02", "de": "die Notaufnahme", "pos": "n", "g": "f", "pl": "die Notaufnahmen", "ar": "الطوارئ / الاستقبال", "en": "emergency department", "ex": { "de": "Der Patient ist noch in der Notaufnahme.", "ar": "المريض لسه في الطوارئ.", "en": "The patient is still in the emergency department." } },
+    { "id": "med-01-v03", "de": "die Intensivstation", "pos": "n", "g": "f", "pl": "die Intensivstationen", "ar": "العناية المركزة", "en": "intensive care unit", "ex": { "de": "Ihr Vater liegt auf der Intensivstation.", "ar": "والدك في العناية المركزة.", "en": "Your father is in the intensive care unit." }, "note": "الدكاترة والممرضين بيختصروها في الكلام: {{die Intensiv}}." },
+    { "id": "med-01-v04", "de": "der Operationssaal", "pos": "n", "g": "m", "pl": "die Operationssäle", "ar": "أوضة العمليات", "en": "operating theatre", "ex": { "de": "Wir bringen Sie gleich in den Operationssaal.", "ar": "حندخّلك أوضة العمليات دلوقتي.", "en": "We will take you to the operating theatre shortly." }, "note": "في الكلام كل الناس بتقول {{der OP}}، وبتتنطق الحرفين: {{O-P}}." },
+    { "id": "med-01-v05", "de": "die Ambulanz", "pos": "n", "g": "f", "pl": "die Ambulanzen", "ar": "العيادة الخارجية", "en": "outpatient clinic", "ex": { "de": "Ihr Termin ist morgen in der Ambulanz.", "ar": "ميعادك بكرة في العيادة الخارجية.", "en": "Your appointment is tomorrow in the outpatient clinic." }, "note": "خد بالك: دي مش عربية الإسعاف! عربية الإسعاف اسمها {{der Rettungswagen}}." },
+    { "id": "med-01-v06", "de": "die Sprechstunde", "pos": "n", "g": "f", "pl": "die Sprechstunden", "ar": "مواعيد العيادة / الكشف", "en": "consultation hours", "ex": { "de": "Die Sprechstunde ist montags von 8 bis 12 Uhr.", "ar": "العيادة يوم الاتنين من 8 لـ 12.", "en": "Consultation hours are on Mondays from 8 to 12." } },
+    { "id": "med-01-v07", "de": "die Visite", "pos": "n", "g": "f", "pl": "die Visiten", "ar": "المرور", "en": "ward round", "ex": { "de": "Die Visite beginnt um acht Uhr.", "ar": "المرور بيبدأ الساعة تمانية.", "en": "The ward round starts at eight o'clock." } },
+    { "id": "med-01-v08", "de": "der Dienst", "pos": "n", "g": "m", "pl": "die Dienste", "ar": "النبطشية / الشيفت", "en": "duty, shift", "ex": { "de": "Ich habe heute bis 16 Uhr Dienst.", "ar": "عندي نبطشية النهارده لحد الساعة 4.", "en": "I am on duty today until 4 pm." }, "note": "الدكتور النبطشي: {{der diensthabende Arzt}}." },
+    { "id": "med-01-v09", "de": "der Nachtdienst", "pos": "n", "g": "m", "pl": "die Nachtdienste", "ar": "نبطشية الليل", "en": "night shift", "ex": { "de": "Wer hat heute Nachtdienst?", "ar": "مين عليه نبطشية الليل النهارده؟", "en": "Who is on night shift today?" } },
+    { "id": "med-01-v10", "de": "der Bereitschaftsdienst", "pos": "n", "g": "m", "pl": "die Bereitschaftsdienste", "ar": "نبطشية تحت الطلب", "en": "on-call duty", "ex": { "de": "Am Wochenende habe ich Bereitschaftsdienst.", "ar": "آخر الأسبوع عندي نبطشية تحت الطلب.", "en": "I am on call at the weekend." }, "note": "في {{Bereitschaftsdienst}} بتبقى غالباً جوه المستشفى. لو قاعد في البيت ومستني تليفون، اسمها {{die Rufbereitschaft}}." },
+    { "id": "med-01-v11", "de": "die Übergabe", "pos": "n", "g": "f", "pl": "die Übergaben", "ar": "تسليم النبطشية", "en": "handover", "ex": { "de": "Die Übergabe ist um sieben Uhr.", "ar": "التسليم الساعة سبعة.", "en": "Handover is at seven o'clock." }, "note": "الفعل: {{übergeben}} — {{Ich übergebe Ihnen die Patienten.}}" },
+    { "id": "med-01-v12", "de": "der Chefarzt", "pos": "n", "g": "m", "pl": "die Chefärzte", "ar": "رئيس القسم", "en": "head of department", "ex": { "de": "Der Chefarzt macht heute die Visite.", "ar": "رئيس القسم حيعمل المرور النهارده.", "en": "The head of department is doing the ward round today." }, "note": "للست: {{die Chefärztin}}." },
+    { "id": "med-01-v13", "de": "der Oberarzt", "pos": "n", "g": "m", "pl": "die Oberärzte", "ar": "الاستشاري (تقريباً)", "en": "senior physician, consultant", "ex": { "de": "Ich frage kurz den Oberarzt.", "ar": "حسأل الاستشاري بسرعة.", "en": "I'll quickly ask the senior physician." }, "note": "للست: {{die Oberärztin}}. ده الأخصائي الكبير اللي مسؤول عن القسم أو جزء منه، وهو اللي بتكلمه لما تحتار." },
+    { "id": "med-01-v14", "de": "der Assistenzarzt", "pos": "n", "g": "m", "pl": "die Assistenzärzte", "ar": "الطبيب المقيم / النايب", "en": "resident, junior doctor", "ex": { "de": "Ich bin Assistenzarzt in der Chirurgie.", "ar": "أنا طبيب مقيم في الجراحة.", "en": "I am a resident in surgery." }, "note": "للست: {{die Assistenzärztin}}. يعني دكتور لسه بياخد التخصص ({{in Weiterbildung}})، مش مساعد دكتور." },
+    { "id": "med-01-v15", "de": "der Facharzt", "pos": "n", "g": "m", "pl": "die Fachärzte", "ar": "الأخصائي", "en": "specialist", "ex": { "de": "Sie ist Fachärztin für Innere Medizin.", "ar": "هي أخصائية باطنة.", "en": "She is a specialist in internal medicine." }, "note": "دايماً مع {{für}}: {{Facharzt für Chirurgie}}، {{Fachärztin für Kinderheilkunde}}." },
+    { "id": "med-01-v16", "de": "die Pflegekraft", "pos": "n", "g": "f", "pl": "die Pflegekräfte", "ar": "الممرض / الممرضة", "en": "nurse", "ex": { "de": "Die Pflegekraft misst gleich Ihren Blutdruck.", "ar": "الممرضة حتقيسلك الضغط دلوقتي.", "en": "The nurse will take your blood pressure shortly." }, "note": "كلمة {{die Pflegekraft}} مؤنثة دايماً، حتى لو راجل. في الكلام: {{der Pfleger}} / {{die Pflegerin}}، أو {{die Pflege}} للفريق كله." },
+    { "id": "med-01-v17", "de": "die Hebamme", "pos": "n", "g": "f", "pl": "die Hebammen", "ar": "المولّدة", "ar_tech": "القابلة", "en": "midwife", "ex": { "de": "Die Hebamme kommt gleich zu Ihnen.", "ar": "المولّدة جاية لحضرتك دلوقتي.", "en": "The midwife is coming to you shortly." } },
+    { "id": "med-01-v18", "de": "die Angehörigen", "pos": "n", "g": "pl", "ar": "أهل المريض", "en": "relatives", "ex": { "de": "Die Angehörigen warten draußen.", "ar": "أهل المريض مستنيين برّه.", "en": "The relatives are waiting outside." }, "note": "واحد منهم: {{der Angehörige}}، {{ein Angehöriger}}؛ واحدة: {{die Angehörige}}. بتتصرف زي الصفة." },
+    { "id": "med-01-v19", "de": "die Aufnahme", "pos": "n", "g": "f", "pl": "die Aufnahmen", "ar": "دخول المريض", "en": "admission", "ex": { "de": "Nach der Aufnahme bringen wir Sie auf Station.", "ar": "بعد ما نسجّل دخولك حنطلّعك القسم.", "en": "After admission we will take you to the ward." }, "note": "الفعل: {{aufnehmen}} — {{Wir nehmen den Patienten auf.}} وزمايلك حيقولوا «عندي {{Aufnahme}}» يعني عندي حالة داخلة." },
+    { "id": "med-01-v20", "de": "die Entlassung", "pos": "n", "g": "f", "pl": "die Entlassungen", "ar": "خروج المريض", "en": "discharge", "ex": { "de": "Ihre Entlassung ist für morgen geplant.", "ar": "خروجك حيكون بكرة إن شاء الله.", "en": "Your discharge is planned for tomorrow." }, "note": "الفعل: {{entlassen}} — {{Sie werden morgen entlassen.}}" },
+    { "id": "med-01-v21", "de": "die Überweisung", "pos": "n", "g": "f", "pl": "die Überweisungen", "ar": "تحويل (لدكتور أخصائي)", "en": "referral", "ex": { "de": "Haben Sie eine Überweisung von Ihrem Hausarzt?", "ar": "معاك تحويل من دكتور العيلة؟", "en": "Do you have a referral from your GP?" }, "note": "نفس الكلمة معناها كمان تحويل فلوس في البنك." },
+    { "id": "med-01-v22", "de": "die Einweisung", "pos": "n", "g": "f", "pl": "die Einweisungen", "ar": "تحويل لدخول المستشفى", "en": "hospital admission referral", "ex": { "de": "Ihr Hausarzt hat eine Einweisung ins Krankenhaus geschrieben.", "ar": "دكتور العيلة كتبلك تحويل عشان تدخل المستشفى.", "en": "Your GP has written a referral for hospital admission." }, "note": "{{Überweisung}} = روح لدكتور تاني. {{Einweisung}} = ادخل المستشفى." },
+    { "id": "med-01-v23", "de": "der Hausarzt", "pos": "n", "g": "m", "pl": "die Hausärzte", "ar": "دكتور العيلة / الممارس العام", "en": "general practitioner, GP", "ex": { "de": "Ich schicke den Brief an Ihren Hausarzt.", "ar": "حبعت الجواب لدكتور العيلة بتاعك.", "en": "I will send the letter to your GP." }, "note": "للست: {{die Hausärztin}}." },
+    { "id": "med-01-v24", "de": "die Krankenkasse", "pos": "n", "g": "f", "pl": "die Krankenkassen", "ar": "التأمين الصحي (الشركة)", "en": "health insurance fund", "ex": { "de": "Bei welcher Krankenkasse sind Sie versichert?", "ar": "التأمين بتاعك مع أنهي شركة؟", "en": "Which health insurance fund are you with?" } },
+    { "id": "med-01-v25", "de": "der Befund", "pos": "n", "g": "m", "pl": "die Befunde", "ar": "النتيجة (تحليل أو أشعة)", "en": "finding, result", "ex": { "de": "Der Befund ist zum Glück gut.", "ar": "النتيجة الحمد لله كويسة.", "en": "Fortunately the result is good." }, "note": "مع الزملاء: {{Der Befund ist unauffällig}} = النتيجة طبيعية." },
+    { "id": "med-01-v26", "de": "die Patientenakte", "pos": "n", "g": "f", "pl": "die Patientenakten", "ar": "ملف المريض", "en": "patient record", "ex": { "de": "Ich schaue kurz in die Patientenakte.", "ar": "حبص بسرعة في ملف المريض.", "en": "I'll take a quick look at the patient record." }, "note": "في الكلام: {{die Akte}}. وعلى القسم بيقولوا كمان {{die Kurve}} على ورقة المتابعة اليومية." },
+    { "id": "med-01-v27", "de": "die Anordnung", "pos": "n", "g": "f", "pl": "die Anordnungen", "ar": "أوامر الدكتور", "en": "medical order", "ex": { "de": "Bitte schreiben Sie die Anordnung in die Akte.", "ar": "اكتب الأوامر في الملف لو سمحت.", "en": "Please write the order in the record." }, "note": "الفعل: {{anordnen}}. والممرضين مابيعملوش حاجة من غير {{ärztliche Anordnung}} مكتوبة." },
+    { "id": "med-01-v28", "de": "die Kinderheilkunde", "fach": "die Pädiatrie", "pos": "n", "g": "f", "pl": "-", "ar": "طب الأطفال / قسم الأطفال", "ar_tech": "طب الأطفال", "en": "paediatrics", "ex": { "de": "Meine Schwester ist Ärztin für Kinderheilkunde.", "ar": "أختي دكتورة أطفال.", "en": "My sister is a paediatrician." }, "ex_fach": { "de": "Das Kind wird in die Pädiatrie verlegt.", "ar": "الطفل حيتنقل لقسم الأطفال." }, "note": "المريض كمان بيقول {{die Kinderklinik}}." },
+    { "id": "med-01-v29", "de": "die Frauenheilkunde", "fach": "die Gynäkologie", "pos": "n", "g": "f", "pl": "-", "ar": "قسم النسا", "ar_tech": "أمراض النساء", "en": "gynaecology", "ex": { "de": "Die Frauenheilkunde ist im zweiten Stock.", "ar": "قسم النسا في الدور التاني.", "en": "Gynaecology is on the second floor." }, "ex_fach": { "de": "Die Gynäkologie übernimmt die Patientin.", "ar": "قسم النسا حيستلم المريضة." }, "note": "المريضة كمان بتقول {{die Frauenklinik}} أو {{der Frauenarzt}} للدكتور." },
+    { "id": "med-01-v30", "de": "die Hautklinik", "fach": "die Dermatologie", "pos": "n", "g": "f", "pl": "die Hautkliniken", "ar": "قسم الجلدية", "ar_tech": "الأمراض الجلدية", "en": "dermatology department", "ex": { "de": "Mit dem Ausschlag gehen Sie bitte in die Hautklinik.", "ar": "بالطفح ده روح قسم الجلدية لو سمحت.", "en": "Please go to the dermatology department with this rash." }, "ex_fach": { "de": "Wir bitten die Dermatologie um ein Konsil.", "ar": "حنطلب استشارة من الجلدية." } },
+    { "id": "med-01-v31", "de": "die Hals-Nasen-Ohren-Heilkunde", "fach": "die Otorhinolaryngologie", "pos": "n", "g": "f", "pl": "-", "ar": "قسم الأنف والأذن", "ar_tech": "طب الأنف والأذن والحنجرة", "en": "ear, nose and throat medicine", "ex": { "de": "Mit Ihren Ohrenschmerzen gehen Sie bitte in die Hals-Nasen-Ohren-Heilkunde.", "ar": "بوجع الودن ده روح قسم الأنف والأذن لو سمحت.", "en": "With your earache please go to the ENT department." }, "note": "في الكلام كل الناس، مرضى ودكاترة، بيقولوا {{die HNO}} و {{der HNO-Arzt}}. الكلمة الطويلة {{Otorhinolaryngologie}} للكتابة الرسمية بس." },
+    { "id": "med-01-v32", "de": "die Augenheilkunde", "fach": "die Ophthalmologie", "pos": "n", "g": "f", "pl": "-", "ar": "قسم الرمد", "ar_tech": "طب العيون", "en": "ophthalmology", "ex": { "de": "Morgen haben Sie einen Termin in der Augenheilkunde.", "ar": "بكرة عندك ميعاد في قسم الرمد.", "en": "Tomorrow you have an appointment in ophthalmology." }, "note": "المريض كمان بيقول {{die Augenklinik}} و {{der Augenarzt}}." },
+    { "id": "med-01-v33", "de": "die Unfallchirurgie", "pos": "n", "g": "f", "pl": "-", "ar": "جراحة الحوادث", "ar_tech": "جراحة الإصابات", "en": "trauma surgery", "ex": { "de": "Nach dem Unfall kam er in die Unfallchirurgie.", "ar": "بعد الحادثة دخل قسم جراحة الحوادث.", "en": "After the accident he was taken to trauma surgery." }, "note": "الدكاترة كمان بيقولوا {{Unfallchirurgie}} في الكلام والكتابة؛ {{Traumatologie}} موجودة بس بتتسمع أقل." },
+    { "id": "med-01-v34", "de": "die Narkose", "fach": "die Anästhesie", "pos": "n", "g": "f", "pl": "die Narkosen", "ar": "البنج", "ar_tech": "التخدير", "en": "anaesthesia", "ex": { "de": "Für die Operation bekommen Sie eine Narkose.", "ar": "حتاخد بنج عشان العملية.", "en": "You will have an anaesthetic for the operation." }, "ex_fach": { "de": "Die Anästhesie ist schon informiert.", "ar": "قسم التخدير اتبلّغ خلاص." }, "note": "{{die Anästhesie}} كمان اسم القسم نفسه. والدكاترة برضه بيقولوا {{Narkose}} كتير: {{Der Patient ist in Narkose.}}" }
+  ],
+  "phrases": [
+    { "id": "med-01-p01", "de": "Guten Tag, mein Name ist Hassan. Ich bin Assistenzarzt in der Inneren Medizin.", "ar": "نهارك سعيد، أنا اسمي حسن. أنا طبيب مقيم في قسم الباطنة.", "en": "Good day, my name is Hassan. I am a resident in internal medicine." },
+    { "id": "med-01-p02", "de": "Innere Medizin, Station 3, Hassan, guten Tag.", "ar": "باطنة، قسم 3، حسن معاك، اتفضل.", "en": "Internal medicine, ward 3, Hassan speaking, good day.", "note": "كده الألمان بيردوا على التليفون في الشغل: القسم وبعدين اسم العيلة. مافيش «ألو»." },
+    { "id": "med-01-p03", "de": "Wie kann ich Ihnen helfen?", "ar": "أقدر أخدم حضرتك بإيه؟", "en": "How can I help you?" },
+    { "id": "med-01-p04", "de": "Darf ich kurz stören?", "ar": "آسف على المقاطعة، ممكن دقيقة؟", "en": "Sorry to interrupt, do you have a moment?" },
+    { "id": "med-01-p05", "de": "Könnten Sie mir bitte kurz helfen?", "ar": "ممكن تساعدني شوية لو سمحت؟", "en": "Could you help me for a moment, please?" },
+    { "id": "med-01-p06", "de": "Ich bin neu hier. Wo finde ich die Notaufnahme?", "ar": "أنا جديد هنا. الطوارئ فين؟", "en": "I'm new here. Where can I find the emergency department?" },
+    { "id": "med-01-p07", "de": "Können Sie mir sagen, wer heute Dienst hat?", "ar": "ممكن تقولّي مين النبطشي النهارده؟", "en": "Can you tell me who is on duty today?" },
+    { "id": "med-01-p08", "de": "Einen Moment bitte, ich frage kurz nach.", "ar": "لحظة واحدة، حسأل بسرعة.", "en": "One moment please, I'll just check." },
+    { "id": "med-01-p09", "de": "Ich verbinde Sie mit dem diensthabenden Oberarzt.", "ar": "حوصّل حضرتك بالاستشاري النبطشي.", "en": "I'll put you through to the senior physician on duty." },
+    { "id": "med-01-p10", "de": "Sie erreichen mich unter der Durchwahl 2345.", "ar": "تقدر تكلمني على التحويلة 2345.", "en": "You can reach me on extension 2345." },
+    { "id": "med-01-p11", "de": "Ich übergebe Ihnen jetzt die Patienten von Zimmer 5 bis 8.", "ar": "حسلّمك دلوقتي العيانين من أوضة 5 لـ 8.", "en": "I'll now hand over the patients in rooms 5 to 8." },
+    { "id": "med-01-p12", "de": "Herr Becker, 67 Jahre, ist seit gestern bei uns auf Station.", "ar": "الأستاذ بيكر، 67 سنة، عندنا في القسم من إمبارح.", "en": "Mr Becker, 67, has been on our ward since yesterday." },
+    { "id": "med-01-p13", "de": "Bitte rufen Sie mich an, wenn sich etwas ändert.", "ar": "لو حاجة اتغيّرت كلّمني لو سمحت.", "en": "Please call me if anything changes." },
+    { "id": "med-01-p14", "de": "Sind die Angehörigen informiert?", "ar": "أهل المريض عرفوا؟", "en": "Have the relatives been informed?" },
+    { "id": "med-01-p15", "de": "Wann ist die Entlassung geplant?", "ar": "الخروج متخطط إمتى؟", "en": "When is the discharge planned?" },
+    { "id": "med-01-p16", "de": "Die Visite ist heute um halb neun.", "ar": "المرور النهارده الساعة تمانية ونص.", "en": "The ward round is at half past eight today.", "note": "{{halb neun}} = تمانية ونص، مش تسعة ونص. الألمان بيعدّوا للساعة الجاية." },
+    { "id": "med-01-p17", "de": "Gibt es noch Fragen?", "ar": "في أي أسئلة تانية؟", "en": "Are there any more questions?" }
+  ],
+  "grammar": [
+    {
+      "id": "med-01-g01",
+      "title": { "de": "Komposita von rechts lesen", "ar": "الكلمات المركبة: اقراها من اليمين" },
+      "explain": [
+        "الألماني بيلزق الكلمات في بعض ويعمل منهم كلمة واحدة طويلة. السر إنك تبدأ من آخر جزء: هو الكلمة الأساسية، واللي قبله بيوصفه.",
+        "{{Kinderheilkunde}} = {{Kinder}} (أطفال) + {{Heilkunde}} (علم العلاج)، يعني «طب الأطفال». و {{Nachtdienst}} = نبطشية بتاعة الليل.",
+        "الأداة دايماً بتاعة آخر جزء: {{die Nacht}} بس {{der Nachtdienst}}، عشان {{der Dienst}}. والجمع كمان بيتغيّر في آخر جزء بس: {{die Nachtdienste}}، {{die Operationssäle}}.",
+        "أحياناً بيدخل حرف في النص زي {{-s-}} في {{Operationssaal}} و {{Bereitschaftsdienst}}، أو {{-en-}} في {{Patientenakte}}. ده مالوش معنى، بس لازم تكتبه."
+      ],
+      "table": { "head": ["Kompositum", "erster Teil", "Grundwort"], "rows": [["die Kinderheilkunde", "Kinder", "die Heilkunde"], ["der Nachtdienst", "die Nacht", "der Dienst"], ["die Intensivstation", "intensiv", "die Station"], ["der Operationssaal", "die Operation + s", "der Saal"], ["die Notaufnahme", "die Not", "die Aufnahme"], ["die Patientenakte", "die Patienten", "die Akte"]] },
+      "contrast": "في العربي الكلمة الأساسية بتيجي الأول: «قسم الطوارئ»، «طب الأطفال». في الألماني بالعكس، الأساس في الآخر. عشان كده الغلط المشهور عند العرب إنهم ياخدوا الأداة من أول كلمة ويقولوا {{die Nachtdienst}} عشان {{die Nacht}}. اللي بيفكر بالإنجليزي ترتيبه صح ({{night shift}})، بس بيكتب الكلمتين منفصلين؛ الألماني بيكتبهم كلمة واحدة.",
+      "examples": [
+        { "de": "Der Nachtdienst beginnt um 20 Uhr.", "ar": "نبطشية الليل بتبدأ الساعة 8 بالليل.", "en": "The night shift starts at 8 pm." },
+        { "de": "Die Intensivstation ist im zweiten Stock.", "ar": "العناية المركزة في الدور التاني.", "en": "The intensive care unit is on the second floor." },
+        { "de": "Wo ist der Operationssaal?", "ar": "أوضة العمليات فين؟", "en": "Where is the operating theatre?" }
+      ]
+    },
+    {
+      "id": "med-01-g02",
+      "title": { "de": "Präpositionen im Krankenhaus", "ar": "حروف الجر مع أماكن المستشفى" },
+      "explain": [
+        "في المستشفى كل مكان ليه حرف جر ثابت. ماتحاولش تفهمها بالمنطق؛ احفظها كقطعة واحدة: {{auf Station}}، {{in der Notaufnahme}}، {{im OP}}، {{zur Visite}}.",
+        "القسم والعناية بياخدوا {{auf}}: {{auf der Station}}، {{auf der Intensivstation}}. والدكاترة كتير بيشيلوا الأداة: {{Ich bin auf Station.}}",
+        "الطوارئ والعيادة الخارجية والعمليات بياخدوا {{in}}: {{in der Notaufnahme}}، {{in der Ambulanz}}، {{im OP}} ({{im}} = {{in dem}}).",
+        "لو في حركة (رايح فين؟) الأداة بتتغير: {{in die Notaufnahme}}، {{in den OP}}، {{auf die Intensivstation}}. وللمرور ولدكتور العيلة بنستخدم {{zu}}: {{zur Visite}}، {{zum Hausarzt}}."
+      ],
+      "table": { "head": ["Wo?", "Wohin?"], "rows": [["auf der Station", "auf die Station"], ["auf der Intensivstation", "auf die Intensivstation"], ["in der Notaufnahme", "in die Notaufnahme"], ["in der Ambulanz", "in die Ambulanz"], ["im OP", "in den OP"], ["bei der Visite", "zur Visite"], ["beim Hausarzt", "zum Hausarzt"]] },
+      "contrast": "في المصري كله «في»: في القسم، في الطوارئ، في العمليات. عشان كده الغلط المشهور {{in der Station}}، والصح {{auf der Station}}. الإنجليزي هنا بيساعدك: {{on the ward}} زي {{auf Station}}. وماتنساش الأداة مع {{zu}}: مش {{zu Visite}}، الصح {{zur Visite}}.",
+      "examples": [
+        { "de": "Herr Becker liegt auf der Intensivstation.", "ar": "الأستاذ بيكر في العناية المركزة.", "en": "Mr Becker is in the intensive care unit." },
+        { "de": "Die Oberärztin ist gerade im OP.", "ar": "الاستشارية في العمليات دلوقتي.", "en": "The senior physician is in theatre right now." },
+        { "de": "Der Patient kommt gleich auf Station.", "ar": "المريض طالع القسم دلوقتي.", "en": "The patient is coming up to the ward shortly." },
+        { "de": "Um halb neun gehen wir zur Visite.", "ar": "الساعة تمانية ونص حنروح المرور.", "en": "At half past eight we go on the ward round." }
+      ]
+    },
+    {
+      "id": "med-01-g03",
+      "title": { "de": "Anrede und Hierarchie", "ar": "تنادي الناس إزاي في المستشفى" },
+      "explain": [
+        "مع المرضى والزملاء والممرضين: {{Sie}} + {{Herr}} أو {{Frau}} + اسم العيلة: {{Guten Tag, Herr Becker.}} اسم العيلة، مش الاسم الأول.",
+        "لو حد معاه دكتوراه بتقول {{Frau Dr. Wagner}} (بتتنطق {{Frau Doktor Wagner}}). والبروفيسور: {{Herr Professor Krüger}}. المسمى الوظيفي زي {{Oberarzt}} مابيتقالش في النداء.",
+        "كلمة {{Fräulein}} خلاص ماحدش بيستخدمها. أي ست، متجوزة أو لأ، اسمها {{Frau}}.",
+        "على القسم ناس كتير من الممرضين والأطباء المقيمين بيقولوا لبعض {{du}}. استنى لحد ما حد يعرض عليك. مع الاستشاري ورئيس القسم خليك على {{Sie}} لحد ما هو يقول غير كده. والمريض دايماً {{Sie}}."
+      ],
+      "table": { "head": ["Wer?", "Anrede"], "rows": [["Patient Klaus Becker", "Herr Becker"], ["Patientin Elif Yilmaz", "Frau Yilmaz"], ["Oberärztin mit Doktortitel", "Frau Dr. Wagner"], ["Chefarzt mit Professur", "Herr Professor Krüger"], ["Pflegekraft Monika Schulz", "Frau Schulz"], ["Kollege, der das Du angeboten hat", "Jan"]] },
+      "contrast": "في مصر بنقول «يا دكتور أحمد» بالاسم الأول، و«يا حاج» أو «يا أمي» للمريض. في ألمانيا ده مايمشيش: اسم العيلة بس، وقبله {{Herr}} أو {{Frau}}. وماتناديش حد بـ {{Doktor!}} لوحدها؛ لازم {{Herr}} أو {{Frau}} قبلها. واللي بيفكر بالإنجليزي بيدوّر على فرق زي {{Mrs}} و {{Miss}}؛ في الألماني مافيش، كله {{Frau}}.",
+      "examples": [
+        { "de": "Frau Dr. Wagner, haben Sie kurz Zeit?", "ar": "دكتورة فاغنر، فاضية دقيقة؟", "en": "Dr Wagner, do you have a moment?" },
+        { "de": "Guten Morgen, Herr Becker. Wie geht es Ihnen heute?", "ar": "صباح الخير يا أستاذ بيكر. إزيك النهارده؟", "en": "Good morning, Mr Becker. How are you today?" },
+        { "de": "Herr Professor Krüger, darf ich Ihnen den Patienten vorstellen?", "ar": "يا دكتور كروجر، ممكن أعرض على حضرتك الحالة؟", "en": "Professor Krüger, may I present the patient to you?" }
+      ]
+    }
+  ],
+  "drills": [
+    { "id": "med-01-d01", "type": "cloze", "g": "med-01-g01", "de": "___ Nachtdienst beginnt um 20 Uhr.", "answer": ["Der"], "options": ["Der", "Die", "Das"], "ar": "نبطشية الليل بتبدأ الساعة 8 بالليل.", "why": "الأداة من آخر جزء: {{der Dienst}}، مش {{die Nacht}}." },
+    { "id": "med-01-d02", "type": "cloze", "g": "med-01-g01", "de": "___ Patientenakte liegt auf dem Tisch.", "answer": ["Die"], "options": ["Der", "Die", "Das"], "ar": "ملف المريض على الترابيزة.", "why": "آخر جزء {{die Akte}}، يبقى {{die Patientenakte}}." },
+    { "id": "med-01-d03", "type": "choice", "g": "med-01-g01", "q": { "ar": "أنهي جملة صح؟" }, "options": ["Die Intensivstation ist voll.", "Der Intensivstation ist voll.", "Das Intensivstation ist voll."], "answer": 0, "why": "آخر جزء {{die Station}}، يبقى {{die Intensivstation}}." },
+    { "id": "med-01-d04", "type": "choice", "g": "med-01-g01", "q": { "ar": "في كلمة {{die Notaufnahme}}، أنهي جزء هو الأساس اللي بيحدد المعنى والأداة؟" }, "options": ["die Aufnahme", "die Not", "beide"], "answer": 0, "why": "آخر جزء هو الأساس: {{Aufnahme}} (استقبال)، و {{Not}} (طوارئ) بتوصفه." },
+    { "id": "med-01-d05", "type": "cloze", "g": "med-01-g02", "de": "Der Patient liegt ___ Intensivstation.", "answer": ["auf der"], "options": ["auf der", "in der", "auf die"], "ar": "المريض في العناية المركزة.", "why": "العناية والقسم بياخدوا {{auf}}، و «فين؟» يبقى {{der}}." },
+    { "id": "med-01-d06", "type": "cloze", "g": "med-01-g02", "de": "Die Oberärztin ist gerade ___ OP.", "answer": ["im"], "options": ["im", "in den", "auf dem"], "ar": "الاستشارية في العمليات دلوقتي.", "why": "هي موجودة هناك (فين؟): {{im OP}} = {{in dem OP}}." },
+    { "id": "med-01-d07", "type": "cloze", "g": "med-01-g02", "de": "Um acht Uhr gehen wir ___ Visite.", "answer": ["zur"], "options": ["zur", "zu", "bei"], "ar": "الساعة تمانية حنروح المرور.", "why": "{{zur}} = {{zu der}}، والأداة لازم تبقى موجودة." },
+    { "id": "med-01-d08", "type": "translate", "g": "med-01-g02", "ar": "المريض في الطوارئ.", "answer": ["Der Patient ist in der Notaufnahme.", "Der Patient liegt in der Notaufnahme."], "why": "الطوارئ بتاخد {{in}}: {{in der Notaufnahme}}." },
+    { "id": "med-01-d09", "type": "choice", "g": "med-01-g03", "q": { "ar": "أول يوم ليك، وعايز تكلم الاستشارية دكتورة فاغنر. تقول إيه؟" }, "options": ["Guten Morgen, Frau Dr. Wagner.", "Guten Morgen, Doktor!", "Hallo, Frau Oberärztin!"], "answer": 0, "why": "{{Frau}} + اللقب + اسم العيلة. المسمى الوظيفي مابيتقالش في النداء." },
+    { "id": "med-01-d10", "type": "choice", "g": "med-01-g03", "q": { "ar": "اسم المريض {{Klaus Becker}}. تسلّم عليه إزاي؟" }, "options": ["Guten Tag, Herr Becker.", "Guten Tag, Herr Klaus.", "Hallo, Klaus!"], "answer": 0, "why": "{{Herr}} + اسم العيلة، مش الاسم الأول." },
+    { "id": "med-01-d11", "type": "cloze", "g": "med-01-g03", "de": "Guten Tag, ___ Yilmaz. Wie geht es Ihnen?", "answer": ["Frau"], "options": ["Frau", "Fräulein", "Madame"], "ar": "نهارك سعيد يا مدام يلماز. إزي حضرتك؟", "why": "أي ست اسمها {{Frau}}؛ {{Fräulein}} خلاص ماحدش بيقولها." },
+    { "id": "med-01-d12", "type": "order", "g": "med-01-g03", "tokens": ["Frau", "Dr.", "Wagner,", "haben", "Sie", "kurz", "Zeit?"], "ar": "دكتورة فاغنر، فاضية دقيقة؟", "why": "النداء الأول، وبعده سؤال آه/لأ والفعل في الأول." },
+    { "id": "med-01-d13", "type": "choice", "q": { "ar": "المريض وقع في الشارع ومحتاج عربية إسعاف. تقول إيه؟" }, "options": ["Wir rufen einen Rettungswagen.", "Wir rufen eine Ambulanz.", "Wir rufen die Sprechstunde."], "answer": 0, "why": "{{Ambulanz}} في ألمانيا = العيادة الخارجية. عربية الإسعاف {{Rettungswagen}}." },
+    { "id": "med-01-d14", "type": "choice", "q": { "ar": "دكتور العيلة باعت المريض عشان يدخل المستشفى. الورقة اللي معاه اسمها إيه؟" }, "options": ["eine Einweisung", "eine Überweisung", "eine Entlassung"], "answer": 0, "why": "{{Einweisung}} للدخول، {{Überweisung}} لدكتور أخصائي، {{Entlassung}} للخروج." },
+    { "id": "med-01-d15", "type": "translate", "ar": "عندي نبطشية النهارده.", "answer": ["Ich habe heute Dienst.", "Heute habe ich Dienst.", "Ich bin heute im Dienst."], "why": "{{Dienst haben}} = يبقى عليك نبطشية." },
+    { "id": "med-01-d16", "type": "translate", "ar": "ممكن تقولّي مين النبطشي النهارده؟", "answer": ["Können Sie mir sagen, wer heute Dienst hat?", "Könnten Sie mir sagen, wer heute Dienst hat?"], "why": "بعد {{wer}} في الجملة الجانبية الفعل بيروح الآخر: {{wer heute Dienst hat}}." }
+  ],
+  "dialogue": {
+    "title": { "de": "Der erste Tag auf Station", "ar": "أول يوم في القسم" },
+    "voices": { "H": "m", "S": "f", "W": "f", "L": "m" },
+    "lines": [
+      { "s": "S", "de": "Guten Morgen! Kann ich Ihnen helfen?", "ar": "صباح الخير! أقدر أساعدك؟" },
+      { "s": "H", "de": "Guten Morgen. Mein Name ist Hassan. Ich bin der neue Assistenzarzt.", "ar": "صباح الخير. أنا اسمي حسن. أنا الطبيب المقيم الجديد." },
+      { "s": "S", "de": "Ach, willkommen auf Station 3! Ich bin Frau Schulz aus der Pflege.", "ar": "أهلاً، نوّرت قسم 3! أنا شولتس من التمريض." },
+      { "s": "H", "de": "Danke! Können Sie mir sagen, wann die Visite beginnt?", "ar": "متشكر! ممكن تقوليلي المرور بيبدأ إمتى؟" },
+      { "s": "S", "de": "Um halb neun. Aber zuerst ist die Übergabe vom Nachtdienst.", "ar": "الساعة تمانية ونص. بس الأول تسليم نبطشية الليل." },
+      { "s": "W", "de": "Guten Morgen, Herr Hassan. Ich bin Frau Dr. Wagner, die Oberärztin.", "ar": "صباح الخير يا دكتور حسن. أنا دكتورة فاغنر، الاستشارية." },
+      { "s": "H", "de": "Guten Morgen, Frau Dr. Wagner. Freut mich.", "ar": "صباح النور يا دكتورة فاغنر. اتشرفت." },
+      { "s": "W", "de": "Nach der Übergabe gehen wir zusammen zur Visite.", "ar": "بعد التسليم حنعمل المرور مع بعض." },
+      { "s": "H", "de": "Innere Medizin, Station 3, Hassan, guten Tag.", "ar": "باطنة، قسم 3، حسن معاك، اتفضل." },
+      { "s": "L", "de": "Hallo, hier ist Lehmann aus der Notaufnahme. Ich habe eine Aufnahme für Sie.", "ar": "أهلاً، أنا ليمان من الطوارئ. عندي حالة دخول ليكم." },
+      { "s": "H", "de": "Einen Moment bitte. Frau Dr. Wagner, die Notaufnahme hat einen Patienten für uns. Haben wir ein Bett frei?", "ar": "لحظة واحدة. دكتورة فاغنر، الطوارئ عندهم عيان لينا. عندنا سرير فاضي؟" },
+      { "s": "W", "de": "Ja. Herr Meier aus Zimmer 5 wird heute entlassen.", "ar": "أيوه. الأستاذ ماير اللي في أوضة 5 خارج النهارده." },
+      { "s": "H", "de": "Herr Lehmann? Der Patient kann in einer Stunde auf Station kommen.", "ar": "دكتور ليمان؟ العيان ممكن يطلع القسم كمان ساعة." },
+      { "s": "L", "de": "Super, danke. Die Befunde sind schon in der Patientenakte.", "ar": "تمام، شكراً. النتايج في ملف المريض خلاص." },
+      { "s": "H", "de": "Alles klar. Bis später!", "ar": "تمام. أشوفك بعدين!" },
+      { "s": "W", "de": "Gut gemacht, Herr Hassan. Jetzt fangen wir mit der Übergabe an.", "ar": "برافو يا دكتور حسن. يلا نبدأ التسليم دلوقتي." }
+    ]
+  },
+  "culture": [
+    "الترتيب في المستشفى الألماني: {{Chefarzt}} (رئيس القسم)، وبعده {{Oberarzt}}، وبعدين {{Facharzt}}، وفي الآخر {{Assistenzarzt}} اللي لسه بياخد التخصص. دكاترة كتير جايين من مصر بيبدأوا {{Assistenzarzt}}، حتى لو كانوا أخصائيين هناك، لحد ما يتعادل التخصص بتاعهم.",
+    "في الورق الألماني في {{Vorname}} (الاسم الأول) و {{Nachname}} (اسم العيلة). لو اسمك محمد أحمد حسن، حيقولولك {{Herr Hassan}}. قول اسم العيلة بوضوح وإنت بتعرّف نفسك، على القسم وعلى التليفون.",
+    "على تليفون الشغل الألمان بيردوا بالقسم والاسم على طول: {{Innere Medizin, Station 3, Hassan}}. ولما تكلم زميل في قسم تاني ابدأ نفس البداية: اسمك وقسمك، وبعدين المريض."
+  ]
+}

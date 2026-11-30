@@ -24,7 +24,10 @@ function lookup(word) {
   if (lex.has(word)) return { ...lex.get(word), head: null }
   for (let i = 1; i < word.length - 3; i++) {
     const head = cap(word.slice(i))
-    if (lex.has(head)) return { ...lex.get(head), head, prefix: word.slice(0, i) }
+    const first = word.slice(0, i)
+    // a real compound: the first part (minus a linking -s/-n/-en/-es/-e) is a known noun too
+    const firstOk = [first, first.replace(/(es|en|s|n|e)$/, '')].some(x => x.length > 2 && lex.has(x))
+    if (lex.has(head) && firstOk) return { ...lex.get(head), head, prefix: first }
   }
   return null
 }
