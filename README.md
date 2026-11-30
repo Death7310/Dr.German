@@ -19,6 +19,32 @@ publish the repository root). On a phone, open the hosted address once and choos
 *Add to Home screen*; after that it runs with no network. Settings → «نزّل كله للأوفلاين» stores every
 lesson and all audio on the device. Progress stays on the device and can be exported to a file.
 
+## Installable packages (Android, Windows, macOS)
+
+The packages are built by GitHub Actions (`.github/workflows/build-apps.yml`), not stored in the
+repository. To get them: repository → **Actions** → **Build apps** → latest green run → **Artifacts**.
+
+| File | For | First launch |
+|---|---|---|
+| `Dr.German-1.0.0.apk` | Android 7.0 or newer | allow "install unknown apps" for the browser or file manager you open it with; Play Protect may ask to confirm |
+| `Dr.German-Setup-1.0.0.exe` (installer), `Dr.German-Portable-1.0.0.exe` (no install) | Windows 10/11, 64-bit | SmartScreen: **More info → Run anyway** |
+| `Dr.German-1.0.0-arm64.dmg` (Apple silicon), `Dr.German-1.0.0-x64.dmg` (Intel) | macOS | open once, then System Settings → Privacy & Security → **Open Anyway** |
+
+- **Rebuild after content changes:** Actions → Build apps → **Run workflow**. Pushing a tag such as
+  `v1.0.1` also publishes a GitHub Release with permanent download links.
+- **Why the warnings:** the packages are not signed with paid publisher certificates (Apple Developer
+  ID, a Windows code-signing certificate, a Google Play account). The operating systems therefore
+  ask the user to confirm. Removing the warnings means buying those and adding them to the workflow.
+- **Android signing key:** `packaging/android/drgerman.keystore` is committed with a public password
+  so that every build has the same signature and installs over the previous one without losing
+  progress. Anyone with the repository can sign with it. Before distributing beyond people who get
+  the file from you directly, create a private key and keep it in GitHub secrets.
+- **What was tested:** the Windows and macOS builds were each started on GitHub's Windows and macOS
+  machines and had to show the home screen, load a unit and an audio pack and open local storage.
+  The APK was built and its signature verified, but it has **not been run on a phone or emulator**.
+- **iPhone/iPad:** there is no installable file without Apple's developer programme. Use the web
+  app in Safari and choose *Add to Home Screen*.
+
 ## The grading scale
 
 The Common European Framework of Reference for Languages (CEFR; Council of Europe 2001, Companion
@@ -77,6 +103,8 @@ tools/validate-content.mjs   schema + style checks        tools/build.mjs      c
 tools/gen-audio.mjs          German audio (Piper)         tools/test-e2e.mjs   browser test incl. offline
 tools/check-german.mjs       gender/plural check against Wiktionary data
 tools/workflows/write-units.js   multi-agent script that drafts units
+packaging/android, packaging/desktop   wrappers for the installable packages (built in GitHub Actions)
+tools/make-dist.mjs          collects the runtime files for packaging or static hosting
 ```
 
 After any change: `node tools/validate-content.mjs && node tools/build.mjs && node tools/test-e2e.mjs`.
@@ -143,7 +171,7 @@ spending that.
 6. **Feature gaps found by the research, not yet built:** placement test; two-step feedback (hint
    before the answer); timed FSP simulations (20-minute history, documentation, case presentation);
    per-state exam notes; graded reading and listening texts; error tagging by type (gender, case,
-   verb position); Android package (Capacitor) for installing without a web host.
+   verb position).
 7. **Egyptian Arabic audio:** record native Cairene speakers under a written full-rights agreement.
 
 ### Resuming with an AI agent
