@@ -99,28 +99,41 @@ After any change: `node tools/validate-content.mjs && node tools/build.mjs && no
 
 ## Checkpoint — done, not done, next
 
-_Last updated: 2026-11-30_
+_Last updated: 2026-11-30, end of session 1_
 
 | Area | Status |
 |---|---|
 | Research dossier | Done: 9 reports, audited. Not covered: app-landscape survey and architecture survey (dropped to save budget) |
 | App shell, offline, RTL UI | Done and browser-tested (lessons, review, glossary, settings, offline) |
 | Scheduler (FSRS) | Done |
-| Content schema, validator, style lint | Done |
-| German audio pipeline | Done; audio generated for every ready unit |
+| Content schema, validator, style lint, German noun check | Done |
+| German audio pipeline | Done: 2,723 clips for all 18 ready units (18.5 MB) |
 | Curriculum plan | Done for all 76 units |
-| A1 content | In progress: a1-01 hand-written; a1-02 … a1-12 being drafted |
-| Medical content | In progress: med-03 hand-written; med-01, 02, 04, 05, 06 being drafted; med-07 … med-18 not started |
-| A2 – C2 content | Not started (plan only) |
+| **A1 content** | **Drafted, 12 of 12 units** (a1-01 hand-written, the rest machine-drafted) |
+| **Medical content** | **Drafted, 6 of 18 units**: hospital, body and organs, and the complete history-taking block (med-01 … med-06). med-07 … med-18 not started |
+| A2 – C2 content | Not started (plan only): 46 units |
 | Egyptian Arabic audio | Not started — needs recorded native speakers |
-| Native-speaker / physician review | Not started — needs humans |
+| Native-speaker / physician review | Not started — needs humans. `docs/REVIEW-NOTES.md` lists 157 points the drafting agents flagged themselves |
+
+Totals so far: 18 units, 611 vocabulary entries, 300 phrases, 54 grammar notes, 308 authored drills.
+
+Quality gates the drafted units have passed: schema and style validator (no Modern Standard Arabic
+function words), 422 nouns checked against Wiktionary data with no gender or plural mismatch, and a
+manual spot check. The browser test (`node tools/test-e2e.mjs`) plays every lesson of every ready
+unit; it passed in full for the first two units and was still running over all 18 when this line
+was written — run it before relying on that. None of this is a substitute for human review.
+
+Cost guide: drafting 16 units took about 2.2 million model tokens (roughly 140 thousand per unit).
+The remaining 58 units would take about 8 million at the same rate. Review what exists before
+spending that.
 
 ### Next steps, in priority order
 
 1. **Review what exists.** Native Egyptian reviewer for all Arabic; physician in Germany for the
    medical units. Each drafting agent listed its own doubts; collect them per unit first.
-2. **Finish the medical module** (med-07 … med-18): write briefs in `content/briefs.json`, then run
-   the workflow in `tools/workflows/write-units.js` with those unit ids.
+2. **Finish the medical module** (med-07 … med-18): write briefs in `content/briefs.json` (the existing
+   16 briefs show the level of detail), then run the workflow in `tools/workflows/write-units.js`
+   with those unit ids.
 3. **A2, then B1, then B2** the same way (12 + 12 + 10 units). C1/C2 last; they are outside the
    licensing requirement.
 4. **After each batch:** `node tools/validate-content.mjs`, `node tools/check-german.mjs`,
