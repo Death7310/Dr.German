@@ -320,8 +320,19 @@ export async function settings(root) {
     h('div', { class: 'card form' },
       h('p', { class: 'muted' }, 'كل حاجة محفوظة على جهازك بس. اعمل نسخة احتياطية كل فترة.'),
       h('button', { class: 'btn ghost', type: 'button', onclick: async () => {
-        const blob = new Blob([JSON.stringify(await exportAll())], { type: 'application/json' })
-        const a = h('a', { href: URL.createObjectURL(blob), download: `drgerman-backup-${new Date().toISOString().slice(0, 10)}.json` })
+        const json = JSON.stringify(await exportAll())
+        const name = `drgerman-backup-${new Date().toISOString().slice(0, 10)}.json`
+        const cap = window.Capacitor
+        if (cap?.isNativePlatform?.() && cap.Plugins?.Filesystem && cap.Plugins?.Share) {
+          // Android app: a web download link does nothing inside the app's web view, so write a file and open the share sheet.
+          try {
+            const r = await cap.Plugins.Filesystem.writeFile({ path: name, data: json, directory: 'CACHE', encoding: 'utf8' })
+            await cap.Plugins.Share.share({ title: name, url: r.uri })
+          } catch (e) { toast('ماعرفتش أحفظ النسخة') }
+          return
+        }
+        const blob = new Blob([json], { type: 'application/json' })
+        const a = h('a', { href: URL.createObjectURL(blob), download: name })
         document.body.append(a); a.click(); a.remove()
       } }, '⬇ نسخة احتياطية'),
       h('button', { class: 'btn ghost', type: 'button', onclick: () => file.click() }, '⬆ رجّع نسخة'), file,

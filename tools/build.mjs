@@ -51,7 +51,7 @@ writeFileSync(join(ROOT, 'content/index.json'), JSON.stringify({ generated: 'by 
 // ---- precache list
 const shell = [
   'index.html', 'manifest.webmanifest',
-  ...walk('css'), ...walk('js'), ...walk('vendor', f => f.endsWith('.mjs')),
+  ...walk('css'), ...walk('js'), ...walk('vendor', f => f.endsWith('.js')),
   ...walk('fonts', f => f.endsWith('.woff2')), ...walk('icons'),
   'content/index.json',
   ...levels.flatMap(l => l.units.filter(u => u.ready).map(u => 'content/' + u.file)),

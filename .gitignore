@@ -7,3 +7,9 @@ node_modules/
 .voices/
 .audio-cache/
 .cache/
+dist/
+packaging/android/android/
+packaging/android/www/
+packaging/desktop/www/
+packaging/desktop/out/
+package-lock.json

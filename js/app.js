@@ -46,7 +46,9 @@ async function boot() {
   $('#back').addEventListener('click', () => (history.length > 1 ? history.back() : (location.hash = '#/')))
   window.addEventListener('hashchange', route)
   await route()
-  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  // Packaged builds (Android wrapper, desktop wrapper) ship every file locally: no service worker needed there.
+  const packaged = !!window.Capacitor?.isNativePlatform?.() || /Electron/i.test(navigator.userAgent)
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http') && !packaged) {
     try {
       const reg = await navigator.serviceWorker.register('sw.js')
       reg.addEventListener('updatefound', () => {

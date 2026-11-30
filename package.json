@@ -1,0 +1,13 @@
+{
+  "name": "dr-german",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Offline German course for Egyptian Arabic speakers (A1-C2) with a medical German module. No runtime dependencies; this file only tells Node that the .js files are ES modules.",
+  "scripts": {
+    "start": "node tools/serve.mjs",
+    "validate": "node tools/validate-content.mjs",
+    "build": "node tools/build.mjs",
+    "test": "node tools/test-e2e.mjs"
+  }
+}

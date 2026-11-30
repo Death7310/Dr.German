@@ -65,7 +65,7 @@ primary source supported them. Read the verification log at the end of each repo
 ```
 index.html, css/, js/        the app (plain ES modules)
 sw.js, precache.json         offline support (precache.json and the sw.js version are generated)
-vendor/ts-fsrs.mjs           scheduler library (MIT)
+vendor/ts-fsrs.js            scheduler library (MIT)
 fonts/                       Noto Sans Arabic (SIL OFL 1.1)
 content/curriculum.json      plan of all 76 units (A1–C2 + medical): ids, titles, grammar focus
 content/briefs.json          scope note per unit for authors

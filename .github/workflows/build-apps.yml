@@ -1,0 +1,154 @@
+name: Build apps
+
+# Builds the installable packages on GitHub's own machines:
+#   Android APK, Windows EXE (installer + portable), macOS DMG (Apple silicon + Intel).
+# Runs when the packaging setup changes, when started by hand (Actions tab > Build apps > Run workflow),
+# and when a version tag such as v1.0.1 is pushed (then the files are also attached to a GitHub Release).
+# After content changes, start it by hand to get fresh packages.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['**']
+    tags: ['v*']
+    paths:
+      - 'packaging/**'
+      - '.github/workflows/build-apps.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-apps-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  android:
+    name: Android APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Collect app files
+        run: node tools/make-dist.mjs packaging/android/www
+      - name: Generate Android project
+        working-directory: packaging/android
+        run: |
+          npm install --no-audit --no-fund
+          npx cap add android
+          node postadd.mjs
+          npx cap sync android
+      - name: App icon
+        working-directory: packaging/android
+        continue-on-error: true
+        run: npx capacitor-assets generate --android --assetPath resources --iconBackgroundColor '#0f766e' --iconBackgroundColorDark '#0f766e' --splashBackgroundColor '#0f766e' --splashBackgroundColorDark '#0f766e'
+      - name: Build APK
+        working-directory: packaging/android/android
+        run: ./gradlew --no-daemon assembleRelease
+      - name: Verify signature and collect
+        run: |
+          mkdir -p artifacts
+          cp packaging/android/android/app/build/outputs/apk/release/app-release.apk artifacts/Dr.German-1.0.0.apk
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/*/ | sort -V | tail -1)
+          "${BT}apksigner" verify --print-certs artifacts/Dr.German-1.0.0.apk | head -3
+          "${BT}aapt2" dump badging artifacts/Dr.German-1.0.0.apk | head -4
+          ls -la artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dr.German-Android
+          path: artifacts/*.apk
+          if-no-files-found: error
+
+  windows:
+    name: Windows EXE
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collect app files
+        run: node tools/make-dist.mjs packaging/desktop/www
+      - name: Build installer and portable EXE
+        working-directory: packaging/desktop
+        run: |
+          npm install --no-audit --no-fund
+          npx electron-builder --win --x64 --publish never
+      - name: Start the packaged app once (smoke test)
+        working-directory: packaging/desktop
+        shell: bash
+        env:
+          DRG_SMOKE: '1'
+          DRG_SMOKE_OUT: smoke.txt
+        run: |
+          timeout 150 "./out/win-unpacked/Dr.German.exe" || true
+          cat smoke.txt
+          grep -q "SMOKE OK" smoke.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dr.German-Windows
+          path: packaging/desktop/out/*.exe
+          if-no-files-found: error
+
+  macos:
+    name: macOS DMG
+    runs-on: macos-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Collect app files
+        run: node tools/make-dist.mjs packaging/desktop/www
+      - name: Build DMGs (Apple silicon and Intel)
+        working-directory: packaging/desktop
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: |
+          npm install --no-audit --no-fund
+          npx electron-builder --mac --arm64 --x64 --publish never
+      - name: Start the packaged app once (smoke test)
+        working-directory: packaging/desktop
+        env:
+          DRG_SMOKE: '1'
+          DRG_SMOKE_OUT: smoke.txt
+        run: |
+          APP=out/mac-arm64/Dr.German.app
+          [ "$(uname -m)" = "arm64" ] || APP=out/mac/Dr.German.app
+          codesign -dv "$APP" 2>&1 | head -5
+          "$APP/Contents/MacOS/Dr.German" & PID=$!
+          ( sleep 150; kill -9 $PID 2>/dev/null ) &
+          wait $PID || true
+          cat smoke.txt
+          grep -q "SMOKE OK" smoke.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dr.German-macOS
+          path: packaging/desktop/out/*.dmg
+          if-no-files-found: error
+
+  release:
+    name: Publish release (tags only)
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [android, windows, macos]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: files
+          merge-multiple: true
+      - name: Create release with the packages attached
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${{ github.ref_name }}" files/* --repo "${{ github.repository }}" --title "Dr.German ${{ github.ref_name }}" --notes "Android APK, Windows installer and portable EXE, macOS DMG for Apple silicon and Intel. Unsigned test builds - see README, Installing."

@@ -7,7 +7,7 @@
 //   reg  = register     (medical technical term <-> patient-language term)
 //   drill= an authored grammar drill
 
-import { fsrs, generatorParameters, createEmptyCard, Rating, State } from '../vendor/ts-fsrs.mjs'
+import { fsrs, generatorParameters, createEmptyCard, Rating, State } from '../vendor/ts-fsrs.js'
 import { db } from './db.js'
 
 export { Rating, State }

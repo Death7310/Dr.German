@@ -1,5 +1,5 @@
 {
- "version": "ac3c147569",
+ "version": "0fec07c178",
  "files": [
   "index.html",
   "manifest.webmanifest",
@@ -15,7 +15,7 @@
   "js/srs.js",
   "js/ui.js",
   "js/views.js",
-  "vendor/ts-fsrs.mjs",
+  "vendor/ts-fsrs.js",
   "fonts/NotoSansArabic-arabic.woff2",
   "icons/icon-192.png",
   "icons/icon-512.png",

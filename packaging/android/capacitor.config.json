@@ -1,0 +1,6 @@
+{
+  "appId": "com.drgerman.app",
+  "appName": "Dr.German",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}

@@ -89,7 +89,9 @@ try {
   check(cards >= 12, `lesson created ${cards} review cards`)
 
   console.log('every lesson part of every ready unit builds and plays')
-  const units = await page.evaluate(async () => (await (await fetch('content/index.json')).json()).levels.flatMap(l => l.units.filter(u => u.ready).map(u => [u.id, u.parts])))
+  // E2E_UNITS=a1-01,med-03 limits the long part of the test to those units
+  const onlyUnits = (process.env.E2E_UNITS || '').split(',').filter(Boolean)
+  const units = (await page.evaluate(async () => (await (await fetch('content/index.json')).json()).levels.flatMap(l => l.units.filter(u => u.ready).map(u => [u.id, u.parts])))).filter(([id]) => !onlyUnits.length || onlyUnits.includes(id))
   for (const [id, parts] of units) {
     for (let p = 0; p < parts; p++) {
       await page.goto(BASE + '#/'); await page.waitForSelector('.item.level') // same-hash navigation would not re-route
