@@ -119,9 +119,9 @@ Totals so far: 18 units, 611 vocabulary entries, 300 phrases, 54 grammar notes, 
 
 Quality gates the drafted units have passed: schema and style validator (no Modern Standard Arabic
 function words), 422 nouns checked against Wiktionary data with no gender or plural mismatch, and a
-manual spot check. The browser test (`node tools/test-e2e.mjs`) plays every lesson of every ready
-unit; it passed in full for the first two units and was still running over all 18 when this line
-was written — run it before relying on that. None of this is a substitute for human review.
+manual spot check. The browser test (`node tools/test-e2e.mjs`) played every lesson of all 18 units
+(about 170 lessons), the review queue, the glossary and offline mode with no failures. None of this
+is a substitute for human review.
 
 Cost guide: drafting 16 units took about 2.2 million model tokens (roughly 140 thousand per unit).
 The remaining 58 units would take about 8 million at the same rate. Review what exists before
