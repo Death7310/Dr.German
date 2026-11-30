@@ -6,7 +6,7 @@ Status: research report, run date 2026-11-29. Citation keys in [brackets] point 
 
 - **Contrastive work on this pairing is thin.** The descriptive linguistics on Cairene Arabic is strong [Woidich2006; Watson2002; Broselow1992; AbdelMassih1978]. The DaF literature on Arabic-speaking learners is mostly contrastive analyses based on Modern Standard Arabic (MSA): [Hirschfeld-Reinke2016], the ProDaZ description [ElBaghdadi2013] and the Krifka volume chapter [Zeldes-Kanbar2014]. The rest is unpublished or locally published theses from Egypt, Iraq and Tunisia [Mahmood2014; Toufahi2022; Nasef2019; ASU-2019-thesis]. There are almost no peer-reviewed, quantitative error corpora of Egyptian learners of German. Most difficulty predictions below are therefore **contrastive predictions plus small-sample evidence**, not established acquisition findings. The table labels each one.
 - **Hardest areas, with the best evidence:**
-  - the front rounded vowels /yː ʏ øː œ/. This is the one acoustic study found: [Adem2025], n = 9 Arabic L1 against 9 German L1 speakers.
+  - the front rounded vowels /yː ʏ øː œ/. The one acoustic study found, [Adem2025] (n = 9 Arabic L1 against 9 German L1 speakers), measured only /yː ʏ/ and /uː ʊ/; /øː œ/ rest on contrastive prediction alone [checker correction].
   - the e/i and o/u contrasts in short vowels [ElBaghdadi2013; Hirschfeld-Reinke2016].
   - p/b and f/v.
   - the ich-Laut [ç].
@@ -140,7 +140,7 @@ Evidence key:
 
 | Feature | German | Egyptian Arabic | Difficulty (evidence) | Typical error | App tactic | CEFR |
 |---|---|---|---|---|---|---|
-| Front rounded vowels | /yː ʏ øː œ/ | absent | High (E: Adem2025; C) | Tür as "Tier"/"Tur"; schön as "schen" | Minimal-pair perception drills (Tür/Tier/Tor) with bundled audio; lip-rounding video cue; spaced repetition across A1 to B1 | A1 |
+| Front rounded vowels | /yː ʏ øː œ/ | absent | High (E: Adem2025 for /yː ʏ/ only; C for /øː œ/) | Tür as "Tier"/"Tur"; schön as "schen" | Minimal-pair perception drills (Tür/Tier/Tor) with bundled audio; lip-rounding video cue; spaced repetition across A1 to B1 | A1 |
 | Short e/i and o/u | /ɛ ɪ ɔ ʊ/ | allophonic only | High (C: ElBaghdadi2013) | Bett/bitte, Sonne/Sünde confusions | Perception-first minimal pairs; spelling-to-sound cards | A1 |
 | Vowel length or tenseness | phonemic | phonemic length | Low to medium (P) | Staat/Stadt | Exploit Arabic length awareness; show Arabic ā vs a analogy | A1 |
 | Schwa and vocalised r | [ə], [ɐ] | absent | Medium (C) | "Lehrer" as [leːrer] | Audio shadowing of -e, -en, -er endings | A1 |
@@ -231,7 +231,7 @@ Evidence key:
 ## References
 
 - [AbdelMassih1978] Abdel-Massih, E. T., Abdel-Malek, Z. N., & Badawi, E. M. (1978–1979). A Comprehensive Study of Egyptian Arabic (4 vols). Ann Arbor: Center for Near Eastern and North African Studies, University of Michigan. HathiTrust https://catalog.hathitrust.org/Record/000140646 [VERIFIED]. The author list varies across catalogues.
-- [Adem2025] Adem, H. (2025). The production of German vowels by Arabic-speaking L2 learners. ITL – International Journal of Applied Linguistics. https://doi.org/10.1075/itl.24004.ade [VERIFIED]
+- [Adem2025] Adem, H. (2025). The production of German vowels by Arabic-speaking L2 learners. *ITL – International Journal of Applied Linguistics*, 176(2), 244–273. https://doi.org/10.1075/itl.24004.ade [VERIFIED by checker: Crossref and abstract; vowels studied /uː ʊ ʏ yː/]
 - [ASU-2016-thesis] Ain Shams University MA thesis on oral error correction with Egyptian DaF learners (2016). https://research.asu.edu.eg/bitstream/12345678/26116/1/G12230.pdf [VERIFIED as search result; author not captured; thesis, not peer-reviewed]
 - [ASU-2019-thesis] Ain Shams University / Universität Leipzig MA thesis on phonetic deviations of Egyptian B1 learners (2019). https://research.asu.edu.eg/bitstream/123456789/208589/1/BB10119.pdf [VERIFIED as search result; author not captured; thesis]
 - [BAMF2018] Bundesamt für Migration und Flüchtlinge (2018). Kurzanalyse 01/2018: IAB-BAMF-SOEP-Befragung von Geflüchteten: Alphabetisierung und Deutscherwerb. https://www.bamf.de/SharedDocs/Anlagen/DE/Forschung/Kurzanalysen/kurzanalyse10_iab-bamf-soep-befragung-gefluechtete-alphabetisierung.pdf [VERIFIED]
@@ -255,3 +255,12 @@ Evidence key:
 - [Woidich2006] Woidich, M. (2006). Das Kairenisch-Arabische: Eine Grammatik. Porta Linguarum Orientalium NS 22. Wiesbaden: Harrassowitz. ISBN 3-447-05315-1. https://openlibrary.org/books/OL19689820M [VERIFIED]
 - [Zeldes-Kanbar2014] Zeldes, A., & Kanbar, G. (2014). Das Arabische und das Hebräische. In M. Krifka et al. (eds.), Das mehrsprachige Klassenzimmer, Springer VS, pp. 135ff. https://doi.org/10.1007/978-3-642-34315-5_7 [VERIFIED]
 - [ZIF-prepositions lead] Article contrasting German and Arabic prepositions for Egyptian learners, Zeitschrift für Interkulturellen Fremdsprachenunterricht. https://zif.tujournals.ulb.tu-darmstadt.de/article/3360/galley/3291/download [VERIFIED as search result; author and year not captured]
+
+---
+
+## Verification log (independent checker, 2026-11-29)
+
+Method: Crossref REST API for every DOI in this file (all resolved to the cited works), plus the Crossref abstract of Adem (2025). WebSearch was unavailable to the checker, so the contrastive claims without DOIs (Woidich, Abdel-Massih, ElBaghdadi, theses) were not re-checked.
+
+- **Corrected:** Adem (2025) measured /uː ʊ ʏ yː/ only. The claim that it provides evidence for /øː œ/ was removed; volume and pages were added.
+- **Confirmed by Crossref:** Bardel & Falk 2007, Rothman 2010/2011, Rothman et al. 2019, Bouchara 2002, Broselow 1992 (CILT 85, pp. 7–46), Mahmood 2014, Nasef 2019 (25(4), 89–113), Sabbour et al. 2010, Watson 2002, Zeldes & Kanbar 2014 (pp. 135–174), Darwish et al. 2026 (AMEP 17, 1–15). The Hinds & Badawi, Wiese and Hirschfeld & Reinke records are reviews only, confirming the books exist.

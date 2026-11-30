@@ -226,3 +226,25 @@ NLLB-200 model weights are CC BY-NC 4.0 (Hugging Face model card checked). They 
 - [UMD-about] WHO EMRO. Unified Medical Dictionary, About Us. https://umd.emro.who.int/WHODictionary/Home/AboutUs [VERIFIED; no licence terms found]
 - CAMeL Tools v1.6.0, MIT licence. https://pypi.org/project/camel-tools/ [VERIFIED]
 - Noto Naskh Arabic, Noto Sans Arabic, Cairo fonts: SIL OFL 1.1 (@fontsource v5.3.0, npm). [VERIFIED]
+
+---
+
+## Verification log (independent checker, 2026-11-29)
+
+Method: Crossref REST API for every Crossref DOI and a bibliographic query for CODA. DataCite (Mendeley), ACL Anthology and Hugging Face gated cards were not reachable or not readable. WebSearch was unavailable.
+
+- **Confirmed by Crossref:**
+  - Abdul-Mageed et al. 2024 (NADI, pp. 709–728)
+  - Alshahrani et al. 2022 (pp. 361–371)
+  - Bassiouney 2009 and 2020 editions
+  - Darwish et al. 2026
+  - Ferguson 1959 (WORD 15(2), 325–340)
+  - Hamed et al. 2022 (pp. 119–130)
+  - Kadaoui et al. 2023 (pp. 52–75)
+  - Mitchell 1986 (IJSL 61, 7–32)
+  - Robinson et al. 2025 (pp. 22048–22065)
+  - Sabbour et al. 2010
+  - Habash, Diab & Rambow 2012 (LREC, pp. 711–718)
+  - The Hinds & Badawi dictionary (via the Cachia 1989 review).
+- **COULD-NOT-VERIFY:** the Al-Sabbagh 2023 Mendeley DOI (DataCite blocked), Habash et al. 2018 (CODA*), the FLORES+ licence, the Common Voice Arabic dialect-label claim, NLLB 2022 and Spiro 1895.
+- No bibliographic errors were found. The CODA rule-level summaries are still unverified, as the report already states.

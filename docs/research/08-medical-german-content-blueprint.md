@@ -75,7 +75,7 @@ No Kammer publishes an official case list (gap). Preparation books and Kammer sa
 
 ### (k) Evidence on L2 medical communication training
 - Communication skills can be taught; experiential (role-play, simulated patient, feedback) beats didactic; decay without practice; long-term follow-up scarce [Aspegren1999].
-- Basel consensus (Kiessling et al. 2010) sets learning objectives for communication in German-speaking curricula [Kiessling2010] (snippet).
+- Basel consensus (Kiessling et al. 2010) sets learning objectives for communication in German-speaking curricula [Kiessling2010].
 - A German hospital training with external observation found no significant improvement in interaction quality [Casar-Diss] (dissertation, low weight).
 - PKT pilot: OSCE-style communication testing with actor patients is feasible (639 candidates, 72.14 % first-pass) [PKT2015]. SAM pilot showed objective structured language testing at C1 is feasible [PaikRoche2019].
 - No study found of a self-study app for IMG medical German. Plausible app contributions: vocabulary retention (spaced repetition), listening to lay speech, scripted dialogue rehearsal, timed writing with model answers, pronunciation drills. Not reproducible: real-time, adaptive simulated-patient interaction and expert rubric feedback (partial substitute: LLM role-play, which is unvalidated and must be labelled as such).
@@ -161,7 +161,7 @@ These lay equivalents are standard German usage [UNVERIFIED-MEMORY as a set; ind
 - [AEKB-Aufgabe] Aerztekammer Berlin. FSP Aufgabenstellung. https://www.aerztekammer-berlin.de/fileadmin/migration/pdf/FSP_Aufgabenstellung.pdf [VERIFIED]
 - [AEKB-BB] Aerztekammer Berlin. Bewertungsbogen APG/SD/AAG. https://www.aerztekammer-berlin.de/fileadmin/migration/pdf/Bewertungsbogen-APG.pdf [VERIFIED]
 - [AEKNo-2017] Rheinisches Aerzteblatt 12/2017, p. 23 (FSP, Anamnesebogen). https://www.aekno.de/fileadmin/user_upload/RheinischesAerzteblatt/Ausgaben/2017/2017.12.023.pdf [VERIFIED]
-- [Aspegren1999] Aspegren, K. (1999). BEME Guide No. 2: Teaching and learning communication skills in medicine - a review with quality grading of articles. Medical Teacher 21(6): 563-570. https://doi.org/10.1080/01421599978979 [VERIFIED]
+- [Aspegren1999] Aspegren, K. (1999). BEME Guide No. 2: Teaching and learning communication skills in medicine - a review with quality grading of articles. Medical Teacher 21(6): 563-570. https://doi.org/10.1080/01421599978979 [VERIFIED by checker: Crossref; the 31 RCT / 38 / 14 study counts COULD-NOT-VERIFY, no abstract]
 - [BAEK-Orient] Bundesaerztekammer. Orientierungshilfe mit Fachglossar (DE/AR). https://www.bundesaerztekammer.de/fileadmin/user_upload/BAEK/Themen/Internationales/Orientierungshilfe_mit_Fachglossar_DE_220302.pdf [VERIFIED]
 - [BfArM-ICD] BfArM. ICD-10-GM and Downloads (download conditions). https://www.bfarm.de/EN/Code-systems/Classifications/ICD/ICD-10-GM/_node.html ; https://bfarm.de/EN/Code-systems/Services/Downloads/_node.html [VERIFIED]
 - [BGB630e] Buergerliches Gesetzbuch section 630e Aufklaerungspflichten. https://www.gesetze-im-internet.de/bgb/__630e.html [VERIFIED]
@@ -170,12 +170,12 @@ These lay equivalents are standard German usage [UNVERIFIED-MEMORY as a set; ind
 - [DocCheck-Copyright] DocCheck Flexikon: Copyright. https://flexikon.doccheck.com/de/Flexikon:Copyright [VERIFIED]
 - [DocCheck-ToU] DocCheck Flexikon: Nutzungsbedingungen. https://flexikon.doccheck.com/de/Flexikon:Nutzungsbedingungen [VERIFIED]
 - [FarhanWirsching2020] Farhan, N.; Wirsching, M. (eds.) (2020). Kommunikation fuer auslaendische Aerzte, 2nd ed. Elsevier. https://doi.org/10.1016/c2018-0-04267-x [VERIFIED, Crossref]
-- [Fliegenschmidt2023] Fliegenschmidt et al. (2023). Structured patient handover / SBAR recommendations. Die Anaesthesiologie. https://doi.org/10.1007/s00101-022-01249-x [VERIFIED; exact title and full author list not confirmed]
+- [Fliegenschmidt2023] Fliegenschmidt, J., Merkel, M., von Dossow, V., Zwißler, B., et al. (2023). Strukturierte Patientenübergabe in Hochrisikobereichen. Die Anaesthesiologie. https://doi.org/10.1007/s00101-022-01249-x [VERIFIED by checker: Crossref title and first four authors; initials not checked]
 - [Handbuch2015] Busch, A.; Spranz-Fogasy, T. (eds.) (2015). Handbuch Sprache in der Medizin. De Gruyter. https://doi.org/10.1515/9783110296174 [VERIFIED, Crossref]
 - [Hueber-MiB] Thommes, D.; Schmidt, A. Menschen im Beruf - Medizin B2/C1. Hueber (2016; 2024 ed.). Contents PDF: https://edit.hueber.de/media/36/978-3-19-701190-5_Inhalt.pdf [VERIFIED]
 - [IQWiG] IQWiG. Health information (gesundheitsinformation.de). https://iqwig.de/en/about-us/methods/results/health-information [VERIFIED; no licence found]
 - [Karenberg2026] Karenberg, A.; Seidler; Starke. Fachsprache Medizin im Schnellkurs. Thieme (ed. 2026). https://doi.org/10.1055/b000001159 [VERIFIED, Crossref]
-- [Kiessling2010] Kiessling, C. et al. (2010). Basler Consensus Statement on communicative and social competencies in medical education. Patient Education and Counseling. [VERIFIED as cited in search snippet; DOI not confirmed]
+- [Kiessling2010] Kiessling, C., Dieterich, A., Fabry, G., Hölzer, H., Langewitz, W., et al. (2010). Communication and social competencies in medical education in German-speaking countries: The Basel consensus statement. Patient Education and Counseling 81(2): 259-266. https://doi.org/10.1016/j.pec.2010.01.017 [VERIFIED by checker: Crossref; title CORRECTED]
 - [KM2016] Klingler, C.; Marckmann, G. (2016). Difficulties experienced by migrant physicians working in German hospitals. Human Resources for Health 14:57. https://doi.org/10.1186/s12960-016-0153-4 [VERIFIED, Crossref]
 - [Klett-DiK] Firnhaber-Sensen, U.; Rodi, M. Deutsch im Krankenhaus Neu (A2-B2). Klett. https://www.klett-sprachen.de/deutsch-im-krankenhaus-neu/t-1/9783126061797 [VERIFIED]
 - [Koch-Uebungen] Koch, H. Uebungen fuer die Fachsprachpruefung Medizin. Elsevier. https://shop.elsevier.com/books/ubungen-fur-die-fachsprachprufung-medizin-mit-audios-und-rollenspielkarten/koch/978-3-437-21314-4 [VERIFIED]
@@ -185,9 +185,9 @@ These lay equivalents are standard German usage [UNVERIFIED-MEMORY as a set; ind
 - [Lippert2024] Lippert-Burmester, W. (2024). Medizinische Fachsprache - leicht gemacht. Thieme. https://doi.org/10.1055/b000001478 [VERIFIED, Crossref]
 - [Menz2011] Menz, F. (2011). Doctor-Patient Communication. In The SAGE Handbook of Sociolinguistics. https://doi.org/10.4135/9781446200957.n24 [VERIFIED, Crossref]
 - [Michalski2017] Michalski, K. et al. (2017). Dealing with foreign cultural paradigms. PLoS ONE 12(7): e0181330. https://doi.org/10.1371/journal.pone.0181330 [VERIFIED]
-- [Mueller2018] Mueller, M. et al. (2018). Impact of the communication and patient hand-off tool SBAR on patient safety: a systematic review. BMJ Open. https://pmc.ncbi.nlm.nih.gov/articles/PMC6112409 [VERIFIED PMC record; title/authors from memory]
-- [PaikRoche2019] Paik, Roche (2019). Language Matters: objective structured language test for foreign physicians. GMS J Med Educ 36(1). https://doi.org/10.3205/zma001210 [VERIFIED]
-- [PKT2015] Patientenkommunikationstest. Das Gesundheitswesen (2015). https://doi.org/10.1055/s-0035-1564181 [VERIFIED; authors not confirmed]
+- [Mueller2018] Müller, M., Jürgens, J., Redaèlli, M., Klingberg, K., Hautz, W. E., et al. (2018). Impact of the communication and patient hand-off tool SBAR on patient safety: a systematic review. BMJ Open 8(8): e022202. https://doi.org/10.1136/bmjopen-2018-022202 [VERIFIED by checker: Crossref]
+- [PaikRoche2019] Paik, Roche (2019). Language Matters: objective structured language test for foreign physicians. GMS J Med Educ 36(1). https://doi.org/10.3205/zma001210 [COULD-NOT-VERIFY by checker: DOI not in Crossref, egms.de and DataCite blocked]
+- [PKT2015] Farhan, N., Leonhart, R., Puffe, M., Boeker, M., & Wirsching, M. (2016; online 2015). Kommunikationspruefung auslaendischer Aerzte in Deutschland: Patientenkommunikationstest. Das Gesundheitswesen 78(4): 215-220. https://doi.org/10.1055/s-0035-1564181 [VERIFIED by checker: Crossref; 639 candidates / 72.14% COULD-NOT-VERIFY, no abstract]
 - [Roelcke-review] Busch-Lauer, I. (2022). Review of Thorsten Roelcke: Fachsprachen. Deutsch als Fremdsprache. https://doi.org/10.37307/j.2198-2430.2022.04.09 [VERIFIED, Crossref]; Roelcke, T. Fachsprachen (Erich Schmidt, 4th ed. 2020) [UNVERIFIED-MEMORY for edition]
 - [Rogoveanu2025] Rogoveanu, S.-C. Fachsprachpruefung erfolgreich bestehen! 2nd ed., Elsevier 2025. https://shop.elsevier.com/books/fachsprachprufung-erfolgreich-bestehen/rogoveanu/978-3-437-21349-6 [VERIFIED]
 - [SchrimpfBahnemann2015] Schrimpf, U.; Bahnemann, M. (2015). Deutsch fuer Aerztinnen und Aerzte. Springer. https://doi.org/10.1007/978-3-662-44101-5 [VERIFIED, Crossref]
@@ -198,3 +198,13 @@ These lay equivalents are standard German usage [UNVERIFIED-MEMORY as a set; ind
 - [WasHabIch-Study] TU Dresden news (2022). Patientenbrief evaluation (more than 1,300 participants). https://tu-dresden.de/med/mf/die-fakultaet/newsuebersicht/damit-mediziner-und-patienten-die-gleiche-sprache-sprechen [VERIFIED; non-peer-reviewed summary]
 - [WHO-UMD] WHO EMRO. Unified Medical Dictionary, About. https://umd.emro.who.int/WHODictionary/Home/AboutUs [VERIFIED]
 - [ZBMED-MeSH] ZB MED. Deutscher MeSH (CC BY 4.0). https://zbmed.de/en/open-science/terminologies/german-mesh [VERIFIED]
+
+---
+
+## Verification log (independent checker, 2026-11-29)
+
+Method: Crossref REST API for every DOI and for bibliographic queries. WebSearch was unavailable to the checker; licence pages (ZB MED MeSH, BfArM, DocCheck, UMLS) and BGB §630e could not be fetched (403), so those claims keep the original author's tags.
+
+- **Corrected:** Kiessling et al. 2010 title, volume, pages and DOI; Fliegenschmidt et al. 2023 real title and authors; Müller et al. 2018 authors and DOI; PKT authors (Farhan et al.) and volume, with print year 2016.
+- **Downgraded:** Paik & Roche 2019 (DOI not resolvable by checker); Aspegren study counts; PKT 639 candidates / 72.14% (no abstract).
+- **Confirmed by Crossref:** Aspegren 1999, Farhan & Wirsching 2020, Handbuch Sprache in der Medizin 2015 and chapters (Spranz-Fogasy & Becker pp. 93–115; Koerfer & Albus pp. 116–134), Karenberg et al. 2026, Lippert-Burmester 2024, Klingler & Marckmann 2016, Kraft & Roelcke 2019, Lalouschek & Menz 1990, Menz 2011, Michalski et al. 2017, Schrimpf & Bahnemann 2015, Busch-Lauer 2022.

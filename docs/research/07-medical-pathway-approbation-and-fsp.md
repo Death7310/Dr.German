@@ -97,7 +97,7 @@ Clinical correctness per se, guideline knowledge, physical-examination skills. H
 
 - General B2: Goethe-Zertifikat B2, telc Deutsch B2, OeSD B2, TestDaF (TDN 4) are the usual set; the Bezirksregierung Muenster publishes a list of accepted B2 proofs [BezReg-MS] (snippet). Exact acceptance is Land-specific.
 - telc Deutsch B2-C1 Medizin: written (about 3 h) + oral part; certificate reports C1, B2 or below B2 [telc-Medizin] (snippet). telc Deutsch B2-C1 Medizin Fachsprachpruefung: designed as an FSP equivalent; accepted e.g. in Baden-Wuerttemberg [telc-FSP; RP-BW]. telc Deutsch B2 Medizin Zugangspruefung is preparation only.
-- Patientenkommunikationstest (PKT, Freiburg, Farhan): 3 OSCE stations (history, case presentation, patient information); 2013: 639 candidates, 72.14 % first-attempt pass [PKT2015]. Acceptance today was not confirmed.
+- Patientenkommunikationstest (PKT, Freiburg, Farhan et al.): 3 OSCE stations (history, case presentation, patient information); 2013: 639 candidates, 72.14 % first-attempt pass [PKT2015; figures COULD-NOT-VERIFY by checker]. Acceptance today was not confirmed.
 
 ## 5. Kenntnispruefung and its language demands
 Oral-practical, German-medium, with a real or simulated patient, history and examination, then a written case report (Anamnese, Diagnose, Prognose, Behandlungsplan, Epikrise) and examiner questioning on Innere Medizin and Chirurgie plus cross-cutting topics [AEApprO37; AEKSaar-KP]. Linguistically it reuses FSP genres at greater speed and depth; it is where weak C1 candidates who passed the FSP struggle (plausible, not evidenced).
@@ -188,18 +188,28 @@ Arabic L1 speakers face no Latin-script advantage in reading speed and must acqu
 - [GMK2014] 87. Gesundheitsministerkonferenz (2014), reported in Deutsches Aerzteblatt. https://www.aerzteblatt.de/archiv/161121 [VERIFIED]
 - [Goethe-B2] Goethe-Institut. Goethe-Zertifikat B2, Weitere Informationen (600-800 UE). https://www.goethe.de/ins/ee/de/spr/prf/gzb2/wi9.html [VERIFIED]
 - [KM2016] Klingler, C.; Marckmann, G. (2016). Difficulties experienced by migrant physicians working in German hospitals: a qualitative interview study. Human Resources for Health 14:57. https://doi.org/10.1186/s12960-016-0153-4 [VERIFIED, Crossref]
-- [Klingler2018] Klingler, C. et al. (2018). Medical professionalism of foreign-born and foreign-trained physicians under close scrutiny: a qualitative study with stakeholders in Germany. PLoS ONE 13(2): e0193010. https://doi.org/10.1371/journal.pone.0193010 [VERIFIED] (co-author list not confirmed)
+- [Klingler2018] Klingler, C., Ismail, F., Marckmann, G., & Kuehlmeyer, K. (2018). Medical professionalism of foreign-born and foreign-trained physicians under close scrutiny: a qualitative study with stakeholders in Germany. PLoS ONE 13(2): e0193010. https://doi.org/10.1371/journal.pone.0193010 [VERIFIED by checker: Crossref authors]
 - [LAEKH-Merkblatt] Landesaerztekammer Hessen. Merkblatt Fachsprachpruefungen. https://laekh.de/fileadmin/user_upload/Aerzte/Fachsprach_Kenntnispruefungen/Merkblatt_Fachsprachpruefungen.pdf [VERIFIED]
 - [LAEKH-2026] Hessisches Aerzteblatt 02/2026. Abt. Fachsprach- und Kenntnispruefungen. https://www.laekh.de/fileadmin/user_upload/Heftarchiv/Einzelartikel/2026/02_2026/Abt_Fachsprach_und_Kenntnispruefungen.pdf [VERIFIED]
 - [LobbyReg-2024] Lobbyregister RV0010521 (quality assurance FSP; EU procedure 2018/2171). https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/regelungsvorhabensuche/RV0010521/17672 [VERIFIED]
 - [Mainz-FSP] Bezirksaerztekammer Rheinhessen. FSP-Ablaufhinweise 2024; Aerztliche Fachsprachenpruefung (fee 470 EUR). https://aerztekammer-mainz.de/wbKenntnispruefung.php [VERIFIED]
 - [Michalski2017] Michalski, K.; Farhan, N.; Motschall, E.; Vach, W.; Boeker, M. (2017). Dealing with foreign cultural paradigms: a systematic review on intercultural challenges of international medical graduates. PLoS ONE 12(7): e0181330. https://doi.org/10.1371/journal.pone.0181330 [VERIFIED]
 - [NiZzA] NiZzA Niedersachsen. Aerztin/Arzt Informationsblatt Fachsprachpruefung. https://www.nizza.niedersachsen.de/download/221522/Aerztin_Arzt_Informationsblatt_Fachsprachpruefung.pdf [VERIFIED]
-- [PaikRoche2019] Paik, Y.; Roche, J. (2019). Language Matters: Development of an Objective Structured Language Test for Foreign Physicians - Results of a Pilot Study in Germany. GMS Journal for Medical Education 36(1): Doc10. https://doi.org/10.3205/zma001210 [VERIFIED] (author initials from memory)
-- [PKT2015] Kommunikationspruefung auslaendischer Aerzte in Deutschland: Patientenkommunikationstest. Das Gesundheitswesen (2015, online 2 Dec). https://doi.org/10.1055/s-0035-1564181 [VERIFIED title/DOI; authors not confirmed]
+- [PaikRoche2019] Paik, Y.; Roche, J. (2019). Language Matters: Development of an Objective Structured Language Test for Foreign Physicians - Results of a Pilot Study in Germany. GMS Journal for Medical Education 36(1): Doc10. https://doi.org/10.3205/zma001210 [COULD-NOT-VERIFY by checker: DOI not in Crossref; egms.de and DataCite blocked] (author initials from memory)
+- [PKT2015] Farhan, N., Leonhart, R., Puffe, M., Boeker, M., & Wirsching, M. (2016; online 2015). Kommunikationspruefung auslaendischer Aerzte in Deutschland: Patientenkommunikationstest. Das Gesundheitswesen 78(4): 215-220. https://doi.org/10.1055/s-0035-1564181 [VERIFIED by checker: Crossref; 639 candidates / 72.14% COULD-NOT-VERIFY, no abstract]
 - [PZ2014] Pharmazeutische Zeitung 27/2014. Minister regeln Sprachtests. https://www.pharmazeutische-zeitung.de/ausgabe-272014/minister-regeln-sprachtests/ [VERIFIED]
 - [RP-BW] Regierungspraesidium Stuttgart. Fachsprachenpruefung Arzt; FAQ Sprachkenntnisse. https://rp.baden-wuerttemberg.de/themen/bildung/ausbildung/seiten/fachsprachenpruefung-arzt/ [VERIFIED]
-- [Schoen2022] Schoen (2022). DaF und die Fachsprachenpruefungen fuer Aerzte, Apotheker und Pflegekraefte. Informationen Deutsch als Fremdsprache. https://doi.org/10.1515/infodaf-2022-0069 [VERIFIED, Crossref]
+- [Schoen2022] Schön (2022), Informationen Deutsch als Fremdsprache 49(5): 514-535. DaF und die Fachsprachenpruefungen fuer Aerzte, Apotheker und Pflegekraefte. Informationen Deutsch als Fremdsprache. https://doi.org/10.1515/infodaf-2022-0069 [VERIFIED, Crossref]
 - [SLAEK] Saechsische Landesaerztekammer. Anerkennungsverfahren fuer Aerzte in Sachsen. https://www.slaek.de/media/dokumente/arzt/auslaendischeaerzte/Anerkennungsverfahren-fuer-Aerzte-in-Sachsen.pdf [VERIFIED]
 - [telc-Medizin] telc gGmbH. telc Deutsch B2-C1 Medizin. https://www.telc.net/en/language-examinations/certificate-exams/german/telc-german-b2-c1-medical/ [VERIFIED]
 - [telc-FSP] telc gGmbH. telc Deutsch B2-C1 Medizin Fachsprachpruefung. https://www.telc.net/en/language-examinations/certificate-exams/german/telc-german-b2c1-specialized-language-examination/ [VERIFIED]
+
+---
+
+## Verification log (independent checker, 2026-11-29)
+
+Method: Crossref REST API for every DOI. gesetze-im-internet.de, bundesaerztekammer.de, the Kammer sites, egms.de and recht.bund.de returned 403 to the checker, and WebSearch was unavailable. **The 2026 reform facts (BGBl. 2026 I Nr. 225; in force 1 Nov 2026), BÄO/ApprO provisions, pass rates, fees and BÄK statistics were therefore not independently re-verified.** They keep the original tags and must be re-checked against primary texts before release.
+
+- **Corrected:** PKT2015 authors (Farhan, Leonhart, Puffe, Boeker, Wirsching), Gesundheitswesen 78(4) 215–220; Klingler et al. 2018 co-authors; Schön 2022 volume and pages.
+- **Downgraded:** Paik & Roche 2019 (DOI not resolvable by the checker); PKT 2013 candidate figures.
+- **Cross-report inconsistency:** report 01 gives a €490 Niedersachsen FSP fee that this report could not find. It is treated as unverified.

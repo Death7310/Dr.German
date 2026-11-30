@@ -60,7 +60,7 @@ Series level coverage is drawn from publisher catalogues as remembered [UNVERIFI
 - **GerVLPro** (Michael, Hülsing, Horbach, LREC 2026) is a productive CEFR-graded German list built from CEFR-annotated learner corpora (e.g. MERLIN, which I recall is CC BY-SA 4.0 [UNVERIFIED-MEMORY]). Its licence was not verified. It is a **high-priority check**, because it may be the only openly available CEFR-graded German list not derived from proprietary textbooks [GERVLPRO].
 - **Leipzig Corpora Collection / Wortschatz**: per the terms of usage, data and applications are free for private and scientific use under **CC BY-NC**, but the **text corpora offered for download are CC BY**. Cite Goldhahn, Eckart and Quasthoff (LREC 2012). Large volumes are available on request [LCC-USAGE; LCC-DOWNLOAD].
 - **SUBTLEX-DE** (Brysbaert, Buchmeier, Conrad, Jacobs, Bölte and Böhl 2011, *Experimental Psychology* 58:412–424) is based on 25.4 M words from subtitles of 4,610 films/series. It predicts lexical-decision latencies better than CELEX and dlexDB. Licence: **CC BY-NC-ND 3.0**, "free for educational purposes" [SUBTLEX-DE; SUBTLEX-OSF].
-- **wordfreq** (R. Speer): code Apache-2.0, **data CC BY-SA 4.0**. The German data blends sources including SUBTLEX-DE and OpenSubtitles 2018 (attribution required), Wikipedia and others. It has been **frozen since 2021/2024** (SUNSET.md) because generative-AI text polluted web sources [WORDFREQ; WORDFREQ-SUNSET]. *Risk:* wordfreq's data includes SUBTLEX-DE, which is NC-ND. wordfreq states that SUBTLEX terms are "similar to CC BY-SA" and requires credit to the SUBTLEX authors. This upstream licence tension is unresolved, so use wordfreq only as an internal ranking signal and do not redistribute its tables.
+- **wordfreq** (R. Speer): code Apache-2.0, **data CC BY-SA 4.0**. The German data blends sources including SUBTLEX-DE and OpenSubtitles 2018 (attribution required), Wikipedia and others. Its data is a snapshot up to 2021 and will not be updated (SUNSET.md, note dated September 2024) because generative-AI text polluted web sources [WORDFREQ; WORDFREQ-SUNSET]. *Risk:* wordfreq's data includes SUBTLEX-DE, which is NC-ND. wordfreq states that SUBTLEX terms are "similar to CC BY-SA" and requires credit to the SUBTLEX authors. The wordfreq README states that Robyn Speer obtained e-mail permission from Marc Brysbaert to distribute the SUBTLEX lists in wordfreq "for any purpose, not just for academic use", on condition that SUBTLEX authors are credited [VERIFIED by checker, PyPI README]. That permission is reported second-hand, not as a licence from all rights holders, so the conservative rule stands: use wordfreq only as an internal ranking signal and do not redistribute its tables.
 - **Jones and Tschirner (2006) / Tschirner and Möhring (2019)** frequency dictionaries (Routledge): © publisher, reference-only [TM2019].
 
 ### 4. Free and open content: exact terms
@@ -72,7 +72,7 @@ Series level coverage is drawn from publisher catalogues as remembered [UNVERIFI
 - **Grenzenlos Deutsch**: a free online A1–A2 course for university learners. Licence **not verified** in this run; I recall CC BY-NC-SA [UNVERIFIED-MEMORY]. Do not bundle until confirmed.
 - **Wikibooks** (e.g. "German" textbook): CC BY-SA 4.0 (Wikimedia default) [UNVERIFIED-MEMORY].
 - **Wiktionary** (en/de): text under CC BY-SA 4.0 (Wikimedia switched from 3.0 to 4.0 in 2023) plus GFDL legacy [UNVERIFIED-MEMORY]. **kaikki.org** provides wiktextract JSONL extracts of all Wiktionary editions; derived data inherits the Wiktionary licence [KAIKKI; WIKTEXTRACT-LREC2022]. The wiktextract code licence is "other" (check its LICENSE file) [WIKTEXTRACT-GH]. Good for lemma, POS, gender, plural, genitive, IPA, inflection tables, glosses and example sentences. English and German glosses only, with no Egyptian Arabic.
-- **Tatoeba**: sentences are **CC BY 2.0 FR** by default, and some contributors choose **CC0**. **Audio licences vary per contributor** (CC BY, CC BY-SA, CC BY-NC, or none). The per-audio licence is listed in the "Sentences with audio" export. Downloads are updated weekly. Individual audio is fetched at `audio.tatoeba.org/sentences/{lang}/{id}.mp3`, with no bulk audio zip. Tatoeba asks reusers to credit each audio contributor's username and licence [TATOEBA-WIKI; TATOEBA-DL]. Quality is uneven, and German–Arabic pairs are sparse and in MSA.
+- **Tatoeba**: sentences are **CC BY 2.0 FR** by default, and some contributors choose **CC0**. **Audio licences vary per contributor.** The downloads page states that if the licence field is empty the audio may not be reused outside Tatoeba [VERIFIED by checker]. Report 09's count of the export found, for German, only 5,334 CC BY 4.0, 11,262 CC BY-NC 4.0 and 16,344 unlicensed recordings (no CC BY-SA). The per-audio licence is listed in the "Sentences with audio" export. Downloads are updated weekly. Individual audio is fetched at `audio.tatoeba.org/sentences/{lang}/{id}.mp3`, with no bulk audio zip. Tatoeba asks reusers to credit each audio contributor's username and licence [TATOEBA-WIKI; TATOEBA-DL]. Quality is uneven, and German–Arabic pairs are sparse and in MSA.
 - **OpenThesaurus**: LGPL, or by choice CC BY-SA 4.0, per the LibreOffice/OpenOffice package README [OT-README; OT-DEBIAN].
 - **FreeDict**: most dictionaries are GPL (e.g. eng-ara GPL-2+, deu-eng GPL-3+). deu-ara was not confirmed [FREEDICT-DOC; FREEDICT-DEBIAN]. Including GPL *data* in an app raises copyleft questions, so ship it as a separate downloadable data pack if used at all.
 - **Wikimedia Commons / Lingua Libre audio**: Lingua Libre recordings are CC BY-SA 4.0 and uploaded to Commons. Many German pronunciation files (e.g. *De-Molekül.ogg*) are CC BY-SA 4.0, but some are CC BY 2.0 FR or CC BY-SA 3.0. **Check each file's licence template** [LINGUALIBRE; COMMONS-FILE].
@@ -104,7 +104,7 @@ Series level coverage is drawn from publisher catalogues as remembered [UNVERIFI
 | Leipzig corpora downloads | — | Sentences/corpora | CC BY (corpora); CC BY-NC (other data/apps) | **Yes**, derived counts and sentences from CC BY corpora | Yes (Goldhahn et al. 2012) |
 | Wiktionary / kaikki.org | all | Dictionary data | CC BY-SA 4.0 (+GFDL) | **Yes**, as BY-SA data pack | Yes, plus share-alike |
 | Tatoeba sentences | all | Parallel sentences | CC BY 2.0 FR / CC0 | **Yes** | Yes (sentence IDs/authors) |
-| Tatoeba audio | all | Audio | Per contributor | **Only** CC BY / CC BY-SA / CC0 files | Per-contributor username + licence |
+| Tatoeba audio | all | Audio | Per contributor (German: CC BY 4.0, CC BY-NC 4.0 or none; see report 09) | **Only** CC BY files (about 5,300 German recordings) | Per-contributor username + licence |
 | Lingua Libre / Commons audio | all | Word audio | Mostly CC BY-SA 4.0; per-file | **Yes**, per-file filtered | Per-file author + licence |
 | OpenThesaurus | B1+ | Synonyms | LGPL or CC BY-SA 4.0 | **Yes** (choose CC BY-SA) | Yes |
 | FreeDict | all | Bilingual dicts | Mostly GPL | Separate optional pack only | Yes |
@@ -170,11 +170,11 @@ Series level coverage is drawn from publisher catalogues as remembered [UNVERIFI
 - [GERVLPRO] Michael, N.-M., Hülsing, A., & Horbach, A. (2026). GerVLPro: A CEFR-graded vocabulary list of L2 learners' productive vocabulary in German. *LREC 2026.* https://aclanthology.org/2026.lrec-1.935/ [VERIFIED]
 - [LCC-USAGE] Leipzig Wortschatz. *Terms of Usage.* https://wortschatz.uni-leipzig.de/en/usage [VERIFIED]
 - [LCC-DOWNLOAD] Leipzig Wortschatz. *Download.* https://wortschatz.uni-leipzig.de/en/download [VERIFIED]
-- [GOLDHAHN2012] Goldhahn, D., Eckart, T., & Quasthoff, U. (2012). Building large monolingual dictionaries at the Leipzig Corpora Collection: From 100 to 200 languages. *Proceedings of LREC 2012*, 759–765. [UNVERIFIED-MEMORY (title); citation requirement VERIFIED via LCC publications page]
-- [SUBTLEX-DE] Brysbaert, M., Buchmeier, M., Conrad, M., Jacobs, A. M., Bölte, J., & Böhl, A. (2011). The word frequency effect: A review of recent developments and implications for the choice of frequency estimates in German. *Experimental Psychology*, 58(5), 412–424. https://doi.org/10.1027/1618-3169/a000123 [VERIFIED]
+- [GOLDHAHN2012] Goldhahn, D., Eckart, T., & Quasthoff, U. (2012). Building large monolingual dictionaries at the Leipzig Corpora Collection: From 100 to 200 languages. *Proceedings of LREC 2012*, 759–765. [COULD-NOT-VERIFY title/pages; citation requirement VERIFIED via LCC publications page by original author]
+- [SUBTLEX-DE] Brysbaert, M., Buchmeier, M., Conrad, M., Jacobs, A. M., Bölte, J., & Böhl, A. (2011). The word frequency effect: A review of recent developments and implications for the choice of frequency estimates in German. *Experimental Psychology*, 58(5), 412–424. https://doi.org/10.1027/1618-3169/a000123 [VERIFIED by checker: Crossref]
 - [SUBTLEX-OSF] SUBTLEX-DE distribution wiki (CC BY-NC-ND 3.0). https://osf.io/479um/wiki [VERIFIED]
-- [WORDFREQ] Speer, R. *wordfreq* (PyPI; README licence section). https://pypi.org/project/wordfreq [VERIFIED]
-- [WORDFREQ-SUNSET] Speer, R. *SUNSET.md.* https://github.com/rspeer/wordfreq/blob/master/SUNSET.md [VERIFIED]
+- [WORDFREQ] Speer, R. *wordfreq* 3.1.1 (PyPI; README licence section). https://pypi.org/project/wordfreq [VERIFIED by checker: code Apache, data CC BY-SA 4.0]
+- [WORDFREQ-SUNSET] Speer, R. *SUNSET.md.* https://github.com/rspeer/wordfreq/blob/master/SUNSET.md [VERIFIED by checker: data is a snapshot up to 2021; note dated Sept 2024]
 - [TM2019] Tschirner, E., & Möhring, J. (2019). *A Frequency Dictionary of German* (2nd ed.). Routledge. https://www.routledge.com/A-Frequency-Dictionary-of-German-Core-Vocabulary-for-Learners/Tschirner-Mohring/p/book/9781138659780 [VERIFIED]
 - [EPALE-DW] EPALE (European Commission). *Kostenlos Deutsch lernen: das Angebot der Deutschen Welle.* https://epale.ec.europa.eu/de/resource-centre/content/kostenlos-deutsch-lernen-das-angebot-der-deutschen-welle-fuer-deutschlerner [VERIFIED]
 - [DW-LEGAL] MTR Legal. *Legal lexicon: Deutsche Welle* (copyright status). https://www.mtrlegal.com/en/wiki/deutsche-welle [VERIFIED; non-scholarly lead, needs DW imprint confirmation]
@@ -185,7 +185,7 @@ Series level coverage is drawn from publisher catalogues as remembered [UNVERIFI
 - [WIKTEXTRACT-LREC2022] Ylonen, T. (2022). Wiktextract: Wiktionary as machine-readable structured data. *Proceedings of LREC 2022*, 1317–1325. https://aclanthology.org/2022.lrec-1.140/ [VERIFIED (title/venue); pages UNVERIFIED-MEMORY]
 - [WIKTEXTRACT-GH] tatuylonen/wiktextract. https://www.github.com/tatuylonen/wiktextract [VERIFIED]
 - [TATOEBA-WIKI] Tatoeba wiki: *Using the Tatoeba corpus / licences.* https://en.wiki.tatoeba.org/history/show-version/3365 [VERIFIED]
-- [TATOEBA-DL] Tatoeba. *Downloads.* https://tatoeba.org/ca/downloads [VERIFIED]
+- [TATOEBA-DL] Tatoeba. *Downloads.* https://tatoeba.org/en/downloads [VERIFIED by checker: sentences CC BY 2.0 FR, part CC0 1.0; audio licence chosen per contributor; empty field = no reuse outside Tatoeba]
 - [OT-README] OpenThesaurus – README (LibreOffice/OpenOffice package; LGPL or CC BY-SA 4.0). https://git.stg.centos.org/source-git/mythes-de/raw/c8/f/README.txt [VERIFIED]
 - [OT-DEBIAN] Debian. *openthesaurus copyright.* https://metadata-backend.ftp-master.debian.org/changelogs/main/o/openthesaurus/stable_copyright [VERIFIED]
 - [FREEDICT-DOC] FreeDict documentation. https://freedict.org/documentation/ [VERIFIED]
@@ -201,3 +201,14 @@ Series level coverage is drawn from publisher catalogues as remembered [UNVERIFI
 - [HAUFE-HITBILANZ] BGH, Urteil v. 21.07.2005 – I ZR 290/02 (*HIT BILANZ*). https://www.haufe.de/id/entscheidung/bgh-urteil-vom-21072005-i-zr-29002-HI1406401.html [VERIFIED]
 - [BGH-GEDICHT] BGH, Teilurteil v. 24.05.2007 – I ZR 130/04 (*Gedichttitelliste I*). https://www.haufe.de/id/entscheidungen/bgh-teilurteil-vom-24052007-i-zr-13004-HI1768155.html [VERIFIED]
 - [DSM-44B] §44b UrhG (Text und Data Mining), implementing Directive (EU) 2019/790 Art. 4. https://www.gesetze-im-internet.de/urhg/__44b.html [UNVERIFIED-MEMORY]
+
+---
+
+## Verification log (independent checker, 2026-11-29)
+
+Method: direct fetch of the Tatoeba downloads page and the wordfreq PyPI metadata and SUNSET.md (all reachable), Crossref for SUBTLEX-DE. Leipzig, CENTAL (DAFlex/FLELex), OSF (SUBTLEX licence), ACL Anthology (GerVLPro), Open Textbook Library and goethe.de returned 403 to the checker; WebSearch was unavailable. Those licence claims keep the original author's tags and remain open.
+
+- **Corrected:** Tatoeba audio licences. No CC BY-SA was observed for German; empty-licence recordings may not be reused outside Tatoeba, so only about 5,300 German recordings (CC BY) are bundleable.
+- **Clarified:** wordfreq/SUBTLEX: wordfreq reports a permission from Brysbaert for any-purpose use with credit; the conservative recommendation is unchanged.
+- **Confirmed:** Tatoeba sentences CC BY 2.0 FR with some CC0; wordfreq code Apache and data CC BY-SA 4.0; wordfreq frozen at 2021 data; SUBTLEX-DE citation.
+- **Still unverified (high priority before any import):** DAFlex and GerVLPro licences, Leipzig per-corpus CC BY, SUBTLEX-DE CC BY-NC-ND 3.0, Deutsch im Blick CC BY 4.0, Goethe terms of use.

@@ -388,3 +388,27 @@ Non-scholarly leads (Tier 3)
 - [CANIUSE-OPUS] caniuse "Opus"; WebKit bugs 238546 and 245428; frequal.com "OggOpusStillNotWorkingInSafari18_4". https://caniuse.com/opus [VERIFIED as existing]
 - rhasspy/piper discussion #271 on voice licensing. https://github.com/rhasspy/piper/discussions/271 [VERIFIED as existing]
 - voxkitchen docs on the Thorsten 2022.10 licence tag. https://voxkitchen.readthedocs.io/en/latest/datasets/thorsten_voice/ [VERIFIED as existing]
+
+---
+
+## Verification log (independent checker, 2026-11-29)
+
+Method: direct re-fetch of Hugging Face model cards and API metadata, PyPI metadata, the Tatoeba downloads page, plus Crossref for every Crossref DOI. arXiv, Zenodo and Mendeley DOIs are DataCite-registered and the DataCite API was blocked; Wikimedia Commons rate-limited the checker. WebSearch was unavailable.
+
+- **Re-confirmed [VERIFIED by checker]:**
+  - Piper voice datasets: thorsten (high), thorsten_emotional and kerstin are CC0; pavoque is CC BY-NC-SA 4.0; ar_JO-kareem is "See URL".
+  - piper-tts 1.8.0 is GPL-3.0-or-later (OHF-Voice/piper1-gpl).
+  - mms-tts-deu and mms-tts-ara are CC-BY-NC-4.0, and mms-tts-arz does not exist.
+  - F5-TTS is CC-BY-NC-4.0.
+  - The XTTS-v2 licence is non-commercial, outputs included.
+  - Kokoro-82M is Apache-2.0, and its VOICES.md has no German voice.
+  - Thorsten-Voice/Kokoro is Apache-2.0 (created 2026-07-25).
+  - Chatterbox is MIT.
+  - MLS is CC BY 4.0 on Hugging Face.
+  - On Tatoeba, an empty audio licence means no reuse outside Tatoeba.
+- **Confirmed by Crossref:** HUI-Audio-Corpus (LNCS, pp. 204–216), MASC, MGB-3, Amrate & Tsai (ReCALL 37(1), 22–42), Bione & Cardoso (LLT 24(1), 169–186), Cardoso et al. 2015, XTTS (Interspeech 2024, pp. 4978–4982), F5-TTS (ACL 2025, pp. 6255–6271), Grimshaw et al. 2018, ArzEn-ST, Liakin et al. 2017, Ngo et al., MLS, Thomson 2018, Uchihara 2024/2025.
+- **COULD-NOT-VERIFY:**
+  - arXiv DOIs (Common Voice, VITS, MMS) and the Thorsten Zenodo DOI: not resolvable through DataCite here.
+  - The Common Voice 25.0 figures, the Lingua Libre file count and its default licence.
+  - The German MLS hours and the M-AILABS licence.
+- No errors were found in this file's bibliographic details.
