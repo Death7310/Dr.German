@@ -2,79 +2,146 @@
 
 An offline-first app that teaches **German to native speakers of Egyptian Arabic**, graded on the
 CEFR scale (A1 → C2), with a separate **medical German module** for physicians preparing for the
-German *Fachsprachprüfung* (FSP) and clinical work.
+German *Fachsprachprüfung* (FSP) and for clinical work.
 
-> This file doubles as the project **checkpoint**: the section [Checkpoint](#checkpoint--what-is-done-and-what-is-not)
-> is kept current so that anyone (human or AI) can resume the work from the repository alone.
+> This file is also the project **checkpoint**. The section
+> [Checkpoint](#checkpoint--done-not-done-next) is kept current so that anyone, human or AI, can
+> resume the work from the repository alone.
 
-## The grading scale in one paragraph
+## Run it
 
-The Common European Framework of Reference for Languages (CEFR, Council of Europe 2001; Companion
-Volume 2020) has six levels. **A1 is the bottom**, then A2, B1, B2, C1, and **C2 is the top**.
-A = basic user, B = independent user, C = proficient user. A physician trained outside the EU needs,
-for the German licence to practise (*Approbation*), general German at **B2** plus medical German at
-**C1**, proven in the *Fachsprachprüfung* of the regional medical chamber. So the realistic target
-for the doctor persona is **A1 → B2 general German, then the medical module**; C1/C2 general German
-is beyond what licensing requires.
+```
+node tools/serve.mjs          # then open http://localhost:8080
+```
 
-## Design principles (and the evidence they rest on)
+No build step, no dependencies, no backend. Any static web host works (for example GitHub Pages:
+publish the repository root). On a phone, open the hosted address once and choose
+*Add to Home screen*; after that it runs with no network. Settings → «نزّل كله للأوفلاين» stores every
+lesson and all audio on the device. Progress stays on the device and can be exported to a file.
 
-| Principle | What the app does | Basis |
+## The grading scale
+
+The Common European Framework of Reference for Languages (CEFR; Council of Europe 2001, Companion
+Volume 2020) has six levels. **A1 is the bottom**, then A2, B1, B2, C1, and **C2 is the top**
+(A = basic user, B = independent user, C = proficient user).
+
+| Level | Typical requirement in Germany | Main exams |
 |---|---|---|
-| Retrieval practice over re-reading | Every item is recalled, not just shown | Karpicke & Roediger 2008; Dunlosky et al. 2013 |
-| Spaced repetition | FSRS scheduler decides when each item returns | Cepeda et al. 2006; Ye, Su & Cao 2022 |
-| Explicit, contrastive grammar | Short Arabic explanations that name the Arabic–German difference | Norris & Ortega 2000; Spada & Tomita 2010 |
-| L1 glosses for vocabulary | Egyptian Arabic meaning + English bridge term | Laufer & Girsai 2008; Yanagisawa, Webb & Uchihara 2020 |
-| Sound first | Audio on every German item, listening and dictation drills | Saito & Plonsky 2019 |
-| Productive use | Typed recall, sentence building, shadowing | Swain's output hypothesis; DeKeyser's skill-acquisition theory |
-| Register switching (medical) | Technical term ↔ patient term drills, history-taking scripts | FSP assessment criteria of the Landesärztekammern |
+| A1 | spouse visa | Goethe-Zertifikat A1 (Start Deutsch 1), telc A1 |
+| A2 | — | Goethe A2, telc A2 |
+| B1 | settlement, naturalisation | Goethe B1, telc B1, DTZ |
+| B2 | general-language requirement for physicians | Goethe B2, telc B2 |
+| C1 | university study; medical language exam is set at this level | Goethe C1, telc C1, TestDaF, DSH |
+| C2 | — | Goethe C2 (Großes Deutsches Sprachdiplom) |
 
-These citations are the canonical ones recalled by the author; the verified, fully referenced
-research dossier is in `docs/research/` once that work item is complete (see checkpoint).
+A physician trained outside the EU needs general German at **B2** plus medical German at **C1**,
+proven in the *Fachsprachprüfung* of the regional medical chamber (three parts of about 20 minutes:
+taking a history from a simulated patient, written documentation, presenting the case to a
+colleague). The exam tests language, not medical knowledge. Details differ between the federal
+states and change; always check the chamber you will sit with. So the realistic route for the
+doctor persona is **A1 → B2 general German, with the medical module from about B1**. C1/C2 general
+German is beyond what licensing requires. Full detail and sources: `docs/research/01` and `07`.
 
-## Architecture decisions
+## How the app teaches, and why
 
-- **Progressive Web App, no backend, no build step.** Plain HTML/CSS/ES modules. Installable on
-  Android, iOS and desktop; works offline through a service worker; progress stays on the device
-  (IndexedDB) and can be exported/imported as a file.
-- **Content is data.** Each unit is a JSON file under `content/`, validated by `tools/validate-content.mjs`.
-  Adding or correcting content never requires touching app code.
-- **Trilingual entries**: German, Egyptian Arabic (Arabic script), English. Egyptian doctors are
-  trained in English, so the English/Latin term is a reliable anchor and a cross-check on the Arabic.
-- **Audio in layers**: pre-rendered clips bundled per unit where available; otherwise the device's
-  own German voice (Web Speech API) is used so the app is never silent.
-- **Right-to-left UI** in Arabic with German shown left-to-right inside it.
+| Principle | In the app | Evidence (see `docs/research/03`, `04`, `05`) |
+|---|---|---|
+| Retrieval practice | every item is recalled, not just re-read; missed items come back within the lesson | testing effect (Karpicke & Roediger 2008; Dunlosky et al. 2013) |
+| Spaced repetition | FSRS scheduler, 90 % target retention, separate cards for recognition and production | spacing effect (Cepeda et al. 2006; Kim & Webb 2022); FSRS (Ye, Su & Cao 2022) |
+| Explicit, contrastive grammar | short Egyptian-Arabic explanation that names the typical Arabic-speaker mistake | explicit instruction (Norris & Ortega 2000; Spada & Tomita 2010); contrastive analysis in `05` |
+| L1 glosses plus English bridge | Egyptian Arabic meaning, English term as cross-check | Laufer & Girsai 2008; Yanagisawa, Webb & Uchihara 2020 |
+| Sound first | audio on every German item, dictation, minimal-pair listening, shadowing with self-recording | pronunciation instruction (Saito & Plonsky 2019); high-variability training (Thomson 2018) |
+| Production | typed recall with articles, sentence building for verb position | skill-acquisition theory (DeKeyser); output hypothesis (Swain) |
+| Register switching (medical) | patient term ↔ technical term cards and drills, history-taking scripts | FSP assessment criteria of the chambers (`07`, `08`) |
+| No punitive gamification | a quiet day counter, no streak loss, no leaderboards | `04` |
+
+The research dossier in `docs/research/` has nine reports. An independent audit re-checked 160 of
+their references and confirmed 143; the rest were corrected, downgraded or marked
+`COULD-NOT-VERIFY` in place, and several popular effect-size figures were removed because no
+primary source supported them. Read the verification log at the end of each report before quoting it.
+
+## Repository map
+
+```
+index.html, css/, js/        the app (plain ES modules)
+sw.js, precache.json         offline support (precache.json and the sw.js version are generated)
+vendor/ts-fsrs.mjs           scheduler library (MIT)
+fonts/                       Noto Sans Arabic (SIL OFL 1.1)
+content/curriculum.json      plan of all 76 units (A1–C2 + medical): ids, titles, grammar focus
+content/briefs.json          scope note per unit for authors
+content/<level>/<id>.json    the units; content/index.json is generated
+audio/<id>.pack + .json      bundled German audio per unit (generated)
+docs/CONTENT-GUIDE.md        schema, sizes, Egyptian Arabic house style
+docs/research/               research dossier
+tools/validate-content.mjs   schema + style checks        tools/build.mjs      catalogue + offline list
+tools/gen-audio.mjs          German audio (Piper)         tools/test-e2e.mjs   browser test incl. offline
+tools/check-german.mjs       gender/plural check against Wiktionary data
+tools/workflows/write-units.js   multi-agent script that drafts units
+```
+
+After any change: `node tools/validate-content.mjs && node tools/build.mjs && node tools/test-e2e.mjs`.
 
 ## Honest limits
 
-- Egyptian Arabic has no official spelling and machine-drafted dialect text drifts toward Modern
-  Standard Arabic. **All Arabic in this repo is machine-drafted and needs review by a native
-  Egyptian speaker** before it is trusted. Medical content additionally needs review by a physician
-  who works in German.
-- A complete A1→C2 course is thousands of items. The framework is complete; content depth is
-  tracked per level in the checkpoint below.
+- **Arabic is machine-drafted.** Egyptian Arabic has no official spelling, and language models
+  drift toward Modern Standard Arabic (`docs/research/06`). The house style and the validator
+  reduce that; they do not replace a native Egyptian reviewer.
+- **Medical content is unreviewed.** It needs a physician who practises in Germany. The app is a
+  language course, not a medical reference.
+- **German audio is synthetic** (Piper voices trained on CC0 recordings). Stress in Greek/Latin
+  medical terms is corrected by rule (`tools/tts/synth.py`, `tools/tts/lexicon.json`), but nobody
+  has checked the clips by ear yet.
+- **No Egyptian Arabic audio is bundled.** No openly licensed, dialect-authentic Egyptian TTS
+  exists (`docs/research/09`); the honest route is recording native speakers. The app uses the
+  device's Arabic voice where one is installed.
+- **Not legal advice.** Licensing rules for physicians and exam formats change; the summaries here
+  are dated November 2026.
 
-## Checkpoint — what is done and what is not
+## Checkpoint — done, not done, next
 
-_Last updated: 2026-11-29 (session 1, restart after usage limit)_
+_Last updated: 2026-11-30_
 
 | Area | Status |
 |---|---|
-| Research dossier (`docs/research/`) | **In progress** — first attempt lost to a usage limit; re-running in consolidated form |
-| App shell (PWA, offline, RTL UI) | Not started |
-| Spaced-repetition engine | Not started |
-| Content schema + validator | Not started |
-| A1 content | Not started |
-| A2 – C2 content | Not started |
-| Medical module content | Not started |
-| German audio | Blocked: voice models live on hosts this cloud environment does not allow (huggingface.co) — access requested |
-| Egyptian Arabic audio | Not started (no good openly licensed Egyptian TTS confirmed yet) |
-| Native-speaker review of Arabic | Not started — needs a human |
+| Research dossier | Done: 9 reports, audited. Not covered: app-landscape survey and architecture survey (dropped to save budget) |
+| App shell, offline, RTL UI | Done and browser-tested (lessons, review, glossary, settings, offline) |
+| Scheduler (FSRS) | Done |
+| Content schema, validator, style lint | Done |
+| German audio pipeline | Done; audio generated for every ready unit |
+| Curriculum plan | Done for all 76 units |
+| A1 content | In progress: a1-01 hand-written; a1-02 … a1-12 being drafted |
+| Medical content | In progress: med-03 hand-written; med-01, 02, 04, 05, 06 being drafted; med-07 … med-18 not started |
+| A2 – C2 content | Not started (plan only) |
+| Egyptian Arabic audio | Not started — needs recorded native speakers |
+| Native-speaker / physician review | Not started — needs humans |
 
-### Next steps, in order
+### Next steps, in priority order
 
-1. Finish research dossier.
-2. Build app core, test offline in a real browser.
-3. Write gold-standard exemplar units (one general, one medical), then fill A1 and the medical core.
-4. Audio pipeline.
-5. A2 → B2, then C1/C2.
+1. **Review what exists.** Native Egyptian reviewer for all Arabic; physician in Germany for the
+   medical units. Each drafting agent listed its own doubts; collect them per unit first.
+2. **Finish the medical module** (med-07 … med-18): write briefs in `content/briefs.json`, then run
+   the workflow in `tools/workflows/write-units.js` with those unit ids.
+3. **A2, then B1, then B2** the same way (12 + 12 + 10 units). C1/C2 last; they are outside the
+   licensing requirement.
+4. **After each batch:** `node tools/validate-content.mjs`, `node tools/check-german.mjs`,
+   `node tools/gen-audio.mjs`, `node tools/build.mjs`, `node tools/test-e2e.mjs`, commit.
+5. **Listen to the audio**, especially medical terms and abbreviations; add fixes to
+   `tools/tts/lexicon.json`.
+6. **Feature gaps found by the research, not yet built:** placement test; two-step feedback (hint
+   before the answer); timed FSP simulations (20-minute history, documentation, case presentation);
+   per-state exam notes; graded reading and listening texts; error tagging by type (gender, case,
+   verb position); Android package (Capacitor) for installing without a web host.
+7. **Egyptian Arabic audio:** record native Cairene speakers under a written full-rights agreement.
+
+### Resuming with an AI agent
+
+Tell it: *"Read README.md and docs/CONTENT-GUIDE.md, add briefs for units X…Y to
+content/briefs.json, then run tools/workflows/write-units.js for those ids, validate, check German,
+generate audio, build, test, commit."* The piper setup commands are at the top of `tools/gen-audio.mjs`.
+
+## Licences
+
+App code: to be chosen by the owner. Vendored: ts-fsrs (MIT), Noto Sans Arabic (SIL OFL 1.1).
+Audio: generated with Piper (GPL-3 tool, not shipped) using voices trained on CC0 datasets
+(Thorsten-Voice; Kerstin). Content is original to this project; nothing was copied from Goethe/telc
+word lists, textbooks or medical reference sites.

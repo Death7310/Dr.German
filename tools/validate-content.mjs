@@ -21,7 +21,7 @@ function walk(dir) {
   for (const f of readdirSync(dir)) {
     const p = join(dir, f)
     if (statSync(p).isDirectory()) out.push(...walk(p))
-    else if (f.endsWith('.json') && !['index.json', 'curriculum.json'].includes(f)) out.push(p)
+    else if (f.endsWith('.json') && !['index.json', 'curriculum.json', 'briefs.json'].includes(f)) out.push(p)
   }
   return out
 }
