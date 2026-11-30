@@ -64,7 +64,7 @@
       "title": { "de": "Patientensprache und Fachsprache", "ar": "لغة المريض ولغة الدكتور" },
       "explain": [
         "في الألماني أغلب الأعراض والأمراض ليها اسمين: اسم ألماني عادي بيفهمه المريض، ومصطلح لاتيني أو يوناني بيستخدمه الدكاترة مع بعض.",
-        "مع المريض: استخدم الكلمة الألمانية العادية بس. لو قلت للمريض {{Dyspnoe}} مش هيفهمك، وفي الامتحان هتخسر درجات.",
+        "مع المريض: استخدم الكلمة الألمانية العادية بس. لو قلت للمريض {{Dyspnoe}} مش حيفهمك، وفي الامتحان حتخسر درجات.",
         "مع الزميل وفي التقرير: استخدم المصطلح. {{Der Patient klagt über Dyspnoe}}.",
         "إنت عارف المصطلح من الإنجليزي أصلاً. الشغل الحقيقي هو إنك تحفظ الكلمة الألمانية العادية المقابلة ليه."
       ],
@@ -86,7 +86,7 @@
         "خد بالك من الجمع في Dativ: بيزيد حرف {{-n}}. {{zwei Tage}} بتبقى {{seit zwei Tagen}}."
       ],
       "table": { "head": ["", "seit …"], "rows": [["1 Tag", "seit einem Tag"], ["3 Tage", "seit drei Tagen"], ["1 Woche", "seit einer Woche"], ["2 Wochen", "seit zwei Wochen"], ["1 Monat", "seit einem Monat"], ["1 Jahr", "seit einem Jahr"]] },
-      "contrast": "في المصري بنقول «بقالك أد إيه تعبان؟» بالمضارع، وده نفس منطق الألماني. الغلط بييجي من الإنجليزي: متترجمش {{I have had pain for two days}} حرفياً. الصح: {{Ich habe seit zwei Tagen Schmerzen}}.",
+      "contrast": "في المصري بنقول «بقالك أد إيه تعبان؟» بالمضارع، وده نفس منطق الألماني. الغلط بييجي من الإنجليزي: ماتترجمش {{I have had pain for two days}} حرفياً. الصح: {{Ich habe seit zwei Tagen Schmerzen}}.",
       "examples": [
         { "de": "Seit wann haben Sie Fieber?", "ar": "السخونية دي من إمتى؟", "en": "Since when have you had a fever?" },
         { "de": "Ich habe seit drei Tagen Bauchschmerzen.", "ar": "عندي وجع في بطني بقاله تلات أيام.", "en": "I have had abdominal pain for three days." },
@@ -127,6 +127,7 @@
   ],
   "dialogue": {
     "title": { "de": "In der Notaufnahme: Oberbauchschmerzen", "ar": "في الطوارئ: وجع في أعلى البطن" },
+    "voices": {"A": "m", "P": "f"},
     "lines": [
       { "s": "A", "de": "Guten Tag, Frau Schneider. Mein Name ist Hassan, ich bin der diensthabende Arzt.", "ar": "نهارك سعيد يا مدام شنايدر. أنا اسمي حسن، أنا الدكتور النبطشي." },
       { "s": "P", "de": "Guten Tag, Herr Doktor.", "ar": "نهارك سعيد يا دكتور." },
@@ -143,8 +144,8 @@
       { "s": "A", "de": "Wie stark sind die Schmerzen auf einer Skala von eins bis zehn?", "ar": "الوجع شدته أد إيه من واحد لعشرة؟" },
       { "s": "P", "de": "Etwa acht.", "ar": "حوالي تمانية." },
       { "s": "A", "de": "Ist Ihnen auch übel? Haben Sie erbrochen?", "ar": "نفسك غامّة عليكي كمان؟ رجّعتي؟" },
-      { "s": "P", "de": "Mir ist übel, aber ich habe nicht erbrochen.", "ar": "نفسي غامّة عليّا، بس مرجّعتش." },
-      { "s": "A", "de": "Vielen Dank. Ich untersuche Sie jetzt.", "ar": "شكراً جزيلاً. هكشف عليكي دلوقتي." }
+      { "s": "P", "de": "Mir ist übel, aber ich habe nicht erbrochen.", "ar": "نفسي غامّة عليّا، بس مارجّعتش." },
+      { "s": "A", "de": "Vielen Dank. Ich untersuche Sie jetzt.", "ar": "شكراً جزيلاً. حكشف عليكي دلوقتي." }
     ]
   },
   "culture": [

@@ -104,7 +104,12 @@ export function buildPart(u, idx) {
       for (const d of (u.drills || []).filter(x => x.g === g.id)) steps.push(drillStep(d))
     }
   } else {
-    for (const p of u.pron || []) steps.push({ t: 'pron', p })
+    for (const p of u.pron || []) {
+      steps.push({ t: 'pron', p })
+      // two listening trials per minimal pair, in random order
+      const trials = (p.pairs || []).flatMap(pair => pair.map(target => ({ t: 'minpair', pair, target })))
+      steps.push(...shuffle(trials))
+    }
     if (u.dialogue) {
       steps.push({ t: 'dialogue', dlg: u.dialogue })
       const short = u.dialogue.lines.filter(l => words(l.de).length <= 7 && words(l.de).length >= 2)

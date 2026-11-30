@@ -154,6 +154,7 @@ details.card summary { font-weight: 700; cursor: pointer; }
 .back { margin-top: 1rem; border-top: 1px dashed var(--line); padding-top: .6rem; }
 
 .opts { display: grid; gap: .5rem; margin-top: 1rem; }
+.opts.cols2 { grid-template-columns: repeat(2, 1fr); }
 .opts.cols3 { grid-template-columns: repeat(3, 1fr); direction: ltr; }
 .opt { border: 2px solid var(--line); background: var(--surface); border-radius: 12px; padding: .75rem 1rem; text-align: center; font-size: 1.05rem; min-height: 52px; }
 .opt:not(:disabled):hover { border-color: var(--brand); }

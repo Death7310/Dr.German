@@ -123,8 +123,18 @@ try {
   await page.goto(BASE + '#/settings'); await page.waitForSelector('.form')
   check(true, 'settings render')
 
-  console.log('offline')
+  console.log('bundled audio')
   await page.goto(BASE); await page.waitForSelector('.item.level')
+  const dur = await page.evaluate(async () => {
+    const idx = await (await fetch('audio/a1-01.json')).json()
+    const blob = await (await fetch('audio/a1-01.pack?v=' + idx.v)).blob()
+    const [off, len] = idx.de['Guten Morgen!']
+    const ac = new AudioContext()
+    return (await ac.decodeAudioData(await blob.slice(off, off + len).arrayBuffer())).duration
+  })
+  check(dur > 0.5 && dur < 4, `clip "Guten Morgen!" decodes from the pack (${dur.toFixed(2)} s)`)
+
+  console.log('offline')
   await page.evaluate(() => navigator.serviceWorker.ready)
   await sleep(1500)
   await ctx.setOffline(true)
@@ -132,6 +142,8 @@ try {
   check(true, 'home loads with the network off')
   await page.goto(BASE + '#/lesson/med-03/0'); await page.waitForSelector('.session', { timeout: 8000 })
   check(true, 'a lesson opens with the network off')
+  const packOffline = await page.evaluate(async () => { const idx = await (await fetch('audio/a1-01.json')).json(); return (await fetch('audio/a1-01.pack?v=' + idx.v)).ok })
+  check(packOffline, 'previously played audio pack is served with the network off')
   await ctx.setOffline(false)
 
   const real = errors.filter(e => !/favicon|ERR_INTERNET_DISCONNECTED|Failed to load resource/.test(e))

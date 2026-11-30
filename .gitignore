@@ -3,3 +3,6 @@ node_modules/
 *.log
 .DS_Store
 /tmp/
+.venv-tts/
+.voices/
+.audio-cache/

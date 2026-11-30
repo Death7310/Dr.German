@@ -3,7 +3,7 @@
 // - Audio packs are large, so they are cached when first used or via "download everything" in settings.
 // The VERSION line is rewritten by tools/build.mjs whenever any shell or content file changes.
 
-const VERSION = 'f57c1a086b'
+const VERSION = 'be1d7920d1'
 const SHELL = 'drg-shell-' + VERSION
 const AUDIO = 'drg-audio-v1'
 

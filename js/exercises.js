@@ -32,6 +32,7 @@ const T = {
   toPatient: 'قولها للمريض بألماني بسيط',
   toDoctor: 'المصطلح الطبي؟',
   repeat: 'اسمع وكرّر بصوت عالي',
+  whichWord: 'سمعت أنهي كلمة؟',
   record: 'سجّل صوتك', stopRec: 'وقّف', mine: 'صوتي',
   example: 'مثال',
   plural: 'الجمع',
@@ -392,6 +393,27 @@ function pron(step, ctx) {
   })
 }
 
+/** Minimal-pair listening: hear one word, decide which of two similar words it was (perception before production). */
+function minpair(step, ctx) {
+  return new Promise(resolve => {
+    let done = false
+    const buttons = step.pair.map(w => h('button', { class: 'opt', type: 'button', onclick: () => pick(w) }, de(w)))
+    function pick(w) {
+      if (done) return
+      done = true
+      const ok = w === step.target
+      buttons.forEach((b, i) => { b.disabled = true; if (step.pair[i] === step.target) b.classList.add('correct'); else if (step.pair[i] === w) b.classList.add('incorrect') })
+      conclude(ctx, ok, resolve, { detail: h('div', { class: 'row', dir: 'ltr' }, step.pair.map(x => h('button', { class: 'tok', type: 'button', onclick: () => speak(x, { unit: ctx.unit }) }, '🔊 ' + x))) })
+    }
+    clear(ctx.stage).append(h('div', { class: 'card' },
+      h('div', { class: 'qtitle' }, T.whichWord),
+      h('div', { class: 'row center' }, speakerBtn(step.target, ctx.unit, { big: true }), speakerBtn(step.target, ctx.unit, { slow: true })),
+      h('div', { class: 'opts cols2', dir: 'ltr' }, buttons)))
+    setFooter(ctx)
+    speak(step.target, { unit: ctx.unit })
+  })
+}
+
 /** Authored multiple-choice drill. d = { q:{de?,ar?}, options:[..german..], answer:idx, why } */
 function mc(step, ctx) {
   const d = step.d
@@ -401,7 +423,7 @@ function mc(step, ctx) {
 }
 
 const RENDER = {
-  present, info, choice, type, cloze, order, gender, dictation, flash, dialogue, pron, mc,
+  present, info, choice, type, cloze, order, gender, dictation, flash, dialogue, pron, minpair, mc,
   translate: (step, ctx) => type({ title: T.translate, ar: step.d.ar, en: step.d.en, answers: step.d.answer, why: step.d.why, hint: step.d.hint }, ctx),
 }
 

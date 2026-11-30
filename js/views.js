@@ -143,7 +143,7 @@ export async function lesson(root, unitId, partIdx) {
   mount(root, h('section', { class: 'hero center' },
     h('div', { class: 'big' }, '🎉'), h('h1', null, 'خلصت الدرس'),
     h('p', null, `دقة الإجابات: ${acc}%`),
-    h('p', { class: 'muted' }, 'الكلمات دي هترجعلك في المراجعة بعد شوية، وبعدين على فترات أطول كل مرة. ده اللي بيخليها تثبت.'),
+    h('p', { class: 'muted' }, 'الكلمات دي حترجعلك في المراجعة بعد شوية، وبعدين على فترات أطول كل مرة. ده اللي بيخليها تثبت.'),
     h('div', { class: 'col' },
       next ? h('button', { class: 'btn primary', type: 'button', onclick: () => go(next) }, 'الدرس اللي بعده') : null,
       h('button', { class: 'btn ghost', type: 'button', onclick: () => go('#/unit/' + unitId) }, 'ارجع للوحدة'),
@@ -165,8 +165,8 @@ export async function review(root, track) {
     const all = await db.all('cards')
     const nextDue = all.length ? Math.min(...all.map(c => c.due)) : null
     mount(root, h('section', { class: 'hero center' }, h('div', { class: 'big' }, '✅'),
-      h('h1', null, 'مفيش مراجعات دلوقتي'),
-      h('p', { class: 'muted' }, nextDue ? 'أقرب مراجعة بعد ' + fmtInterval(Math.max(60000, nextDue - Date.now())) : 'ابدأ أول درس وهتلاقي المراجعات هنا.'),
+      h('h1', null, 'مافيش مراجعات دلوقتي'),
+      h('p', { class: 'muted' }, nextDue ? 'أقرب مراجعة بعد ' + fmtInterval(Math.max(60000, nextDue - Date.now())) : 'ابدأ أول درس وحتلاقي المراجعات هنا.'),
       h('button', { class: 'btn primary', type: 'button', onclick: () => go('#/') }, 'الرئيسية')))
     return
   }
@@ -252,7 +252,7 @@ export async function method(root) {
         h('li', null, 'ألماني عام مستوى B2 (شهادة معترف بيها).'),
         h('li', null, rich('امتحان اللغة الطبية {{Fachsprachprüfung}} في نقابة الأطباء بتاعة الولاية، وده على مستوى C1 في اللغة الطبية.'))),
       h('p', null, 'الامتحان ده مش بيمتحن معلوماتك الطبية؛ بيمتحن إنك تاخد تاريخ مرضي من مريض بألماني بسيط، تكتب تقرير، وتعرض الحالة على زميل بالمصطلحات. عشان كده القسم الطبي هنا مبني على التحويل بين لغة المريض ولغة الدكتور.'),
-      h('p', { class: 'muted' }, 'التفاصيل بتختلف من ولاية للتانية؛ راجع دايماً موقع النقابة (Landesärztekammer) اللي هتمتحن فيها.')),
+      h('p', { class: 'muted' }, 'التفاصيل بتختلف من ولاية للتانية؛ راجع دايماً موقع النقابة (Landesärztekammer) اللي حتمتحن فيها.')),
     h('h2', null, 'التطبيق بيعلّمك إزاي'),
     h('div', { class: 'card' }, h('ul', null,
       h('li', null, h('b', null, 'استرجاع مش قراية: '), 'كل كلمة لازم تفتكرها بنفسك، مش بس تشوفها. الاسترجاع بيثبّت أكتر من إعادة القراية.'),
@@ -295,8 +295,8 @@ export async function settings(root) {
     h('section', { class: 'hero' }, h('h1', null, 'الإعدادات')),
     h('h2', null, 'الصوت'),
     h('div', { class: 'card form' },
-      h('label', null, 'الصوت الألماني (لما مفيش تسجيل مرفق)', voiceSel(deVoices, s.voiceDe, 'voiceDe')),
-      deVoices.length ? null : h('p', { class: 'warn' }, 'جهازك مفيهوش صوت ألماني. نزّل لغة ألمانية من إعدادات تحويل النص لكلام في الموبايل.'),
+      h('label', null, 'الصوت الألماني (لما مافيش تسجيل مرفق)', voiceSel(deVoices, s.voiceDe, 'voiceDe')),
+      deVoices.length ? null : h('p', { class: 'warn' }, 'جهازك مافيهوش صوت ألماني. نزّل لغة ألمانية من إعدادات تحويل النص لكلام في الموبايل.'),
       h('label', null, 'الصوت العربي', voiceSel(arVoices, s.voiceAr, 'voiceAr')),
       h('label', null, 'سرعة الكلام', rate),
       h('button', { class: 'btn ghost', type: 'button', onclick: () => speak('Guten Tag, ich bin Ärztin. Was führt Sie zu uns?') }, '🔊 جرّب')),
@@ -326,7 +326,7 @@ export async function settings(root) {
       } }, '⬇ نسخة احتياطية'),
       h('button', { class: 'btn ghost', type: 'button', onclick: () => file.click() }, '⬆ رجّع نسخة'), file,
       h('button', { class: 'btn danger', type: 'button', onclick: async () => {
-        if (!confirm('متأكد؟ كل التقدم هيتمسح.')) return
+        if (!confirm('متأكد؟ كل التقدم حيتمسح.')) return
         await resetAll(); toast('اتمسح'); go('#/')
       } }, 'امسح كل التقدم')),
     h('h2', null, 'عن التطبيق'),

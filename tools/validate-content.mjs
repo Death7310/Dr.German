@@ -11,6 +11,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 const AR = /[؀-ۿ]/
 const LATIN = /[A-Za-zÄÖÜäöüß]/
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'MED']
+const MSA = /(^|[^\u0600-\u06FF])(ليس|ليست|سوف|الذي|التي|الذين|لماذا|ماذا|أين|هذا|هذه|هؤلاء|نحن|لديك|لدي|أريد|تريد|الآن|أيضاً|أيضا|هل)(?![\u0600-\u06FF])/
 const ART = { m: 'der', f: 'die', n: 'das' }
 const POS = ['n', 'name', 'v', 'adj', 'adv', 'prep', 'pron', 'conj', 'num', 'det', 'part', 'interj', 'phrase']
 const TERMS = /\b(CEFR|A1|A2|B1|B2|C1|C2|FSP|EKG|CT|MRT|OP|I|II|Nominativ|Akkusativ|Dativ|Genitiv|Perfekt|Präteritum|Plusquamperfekt|Präsens|Futur|Konjunktiv|Passiv|Aktiv|Partizip|Infinitiv|Imperativ|Singular|Plural|Deklination|Goethe|telc|TestDaF|Approbation|Latein)\b/g
@@ -29,7 +30,11 @@ export function validateUnit(u, file = '') {
   const errors = [], warnings = []
   const err = m => errors.push(m), warn = m => warnings.push(m)
   const isStr = v => typeof v === 'string' && v.trim().length > 0
-  const needAr = (v, where) => { if (!isStr(v) || !AR.test(v)) err(`${where}: Arabic text missing`) }
+  const needAr = (v, where) => {
+    if (!isStr(v) || !AR.test(v)) return err(`${where}: Arabic text missing`)
+    const m = !/ar_tech$/.test(where) && v.match(MSA)
+    if (m) err(`${where}: Modern Standard Arabic word "${m[2]}" — write Egyptian Arabic (see docs/CONTENT-GUIDE.md)`)
+  }
   const needDe = (v, where) => {
     if (!isStr(v) || !LATIN.test(v)) return err(`${where}: German text missing`)
     if (AR.test(v)) err(`${where}: German field contains Arabic script`)
@@ -77,6 +82,7 @@ export function validateUnit(u, file = '') {
     if (!v.ex) err(`${w}: example sentence missing`)
     else { tri(v.ex, w + '.ex'); if (!/[.!?]$/.test(v.ex.de)) warn(`${w}: example has no final punctuation`) }
     if (v.forms !== undefined) needDe(v.forms, w + '.forms')
+    if (v.say !== undefined) needDe(v.say, w + '.say')
     if (v.fach !== undefined) { needDe(v.fach, w + '.fach'); if (v.fach === v.de) err(`${w}: fach equals the lay term`) }
     if (v.ex_fach) tri(v.ex_fach, w + '.ex_fach')
     if (v.ar_tech !== undefined) needAr(v.ar_tech, w + '.ar_tech')

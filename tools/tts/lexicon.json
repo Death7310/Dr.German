@@ -1,0 +1,17 @@
+{
+  "note": "Pronunciation overrides for German TTS. Value = replacement text, or [[espeak-style phonemes]]. Every entry should be checked by ear by a German speaker; see README checkpoint.",
+  "words": {
+    "EKG": "E K G",
+    "CT": "C T",
+    "MRT": "M R T",
+    "OP": "O P",
+    "z.B.": "zum Beispiel",
+    "V.a.": "Verdacht auf",
+    "Z.n.": "Zustand nach",
+    "o.B.": "ohne Befund",
+    "ggf.": "gegebenenfalls",
+    "tgl.": "täglich",
+    "Fatigue": "[[fatˈiːk]]",
+    "Pruritus": "[[pruːrˈiːtʊs]]"
+  }
+}
